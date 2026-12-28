@@ -18,6 +18,7 @@ const G_NAM=['Hải Đăng','Quốc Tuấn','Minh Đức','Thiện Minh','Xuân 
 const LENH=/^\s*(TÊN|KIỂU|KHUNG|NHẠC|VAI|NGƯỜI KỂ|CẢNH|KỂ|VÀO|RA|CHỮ|XOÁY|KẾT|BẢNG|NGUỒN|DẤU|NGHĨ|BÀI ĐĂNG)\s*(\([^)]*\))?\s*:/i;
 
 function docKB(s,o={}){
+ const bia=s.normalize('NFC').match(/^\s*BÌA\s*:\s*(\d+(?:\.\d+)?)\s*(?:\|\s*(.+))?$/im);s=s.replace(/^\s*BÌA\s*:.*$/gim,'');
  s=s.normalize('NFC').replace(/`{3}\w*|`|\*\*|__/g,'').replace(/[“”]/g,'"');const V_=docVe(s),kb={thieu:[],tuVe:V_.ten,ten:'',kieu:null,khung:[],nhac:'tram_lang',nguon:'',canh:[],loi:[],bao:[],bai:'',vai:{},doan:0};
  s=V_.con;kb.bao.push(...V_.loi);const bd=s.search(/^\s*BÀI ĐĂNG\s*:/im);if(bd>=0){kb.bai=s.slice(bd).replace(/^\s*BÀI ĐĂNG\s*:\s*/i,'').trim();s=s.slice(0,bd);}
  const coCanh=/^\s*CẢNH\s*(\d+)?\s*[:.]/im.test(s);if(!coCanh)s=tuChia(s,kb);
@@ -63,7 +64,7 @@ function docKB(s,o={}){
  for(const c of kb.canh)for(const x of c.muc)if(x.i!==undefined){const L=kb.loi[x.i];L.giong=x.k==='ke'?(x.ai?giongCua(x.ai):gKe):giongCua(x.ai);}
  for(const c of kb.canh){const d=new Set(c.ds);for(const x of c.muc){for(const a of[x.k==='noi'?x.ai:null,x.k==='bang'?null:x.ten,...(x.nguoi||[]).map(p=>p.ten)])if(a)d.add(a);}if(!d.size&&ke)d.add(ke);if(!d.size&&Object.keys(vai).length)d.add(Object.keys(vai)[0]);c.ds=[...d];if(c.ds.length>4)kb.bao.push(`Cảnh "${KHO[c.id].ten}" có ${c.ds.length} người, nên tối đa 3`);}
  kb.canh=kb.canh.filter(c=>c.muc.length);if(kb.doan)kb.canh=kb.canh.reduce((R,c)=>{const q=R[R.length-1];if(q&&q.id===c.id&&q.b===c.b){q.muc.push(...c.muc);q.ds=[...new Set([...q.ds,...c.ds])];}else R.push(c);return R;},[]);const kiem={};for(const[a,v]of Object.entries(vai)){if(kiem[v])kb.bao.push(`${a} và ${kiem[v]} cùng một kiểu nhân vật nên trông giống hệt nhau`);kiem[v]=a;}
- for(const c of kb.canh)if(c.dat)c.id=canhCoDo(c.id,c.dat);tachDauDay(kb);if(!kb.ten)kb.ten=(kb.loi[0]?kb.loi[0].hien.split(/\s+/).slice(0,8).join(' '):'Phim');kb.bao=[...new Set(kb.bao)];return kb;}
+ for(const c of kb.canh)if(c.dat)c.id=canhCoDo(c.id,c.dat);tachDauDay(kb);if(!kb.ten)kb.ten=(kb.loi[0]?kb.loi[0].hien.split(/\s+/).slice(0,8).join(' '):'Phim');kb.bao=[...new Set(kb.bao)];if(bia)kb.bia={giay:Number(bia[1]),chu:(bia[2]||'').trim()};return kb;}
 
 // Gọi điện: người ở đầu dây bên kia phải ở nơi của họ, không đứng chung phòng với người gọi.
 const NHA={me:'nha_que_trong',bo:'nha_que_trong',ba:'nha_que_trong',ong:'nha_que_trong',me_ngheo:'nha_que_trong',ba_chu:'nha_ba_chu',chu_quan:'quan_mi',co_giao:'van_phong',thay_giao:'van_phong',tu_van:'van_phong',bac_si:'van_phong',tong_tai:'van_phong'};
@@ -123,7 +124,7 @@ function dungKB(kb,dai){KB_=kb;const kinh={},non={};const tl={canh:[],shots:[],n
    if(x.k==='xoay'){shot(t,t+1.5,{k:'xoay',chu:x.s});am(t,'vut',1);t+=1.5;return;}
    if(x.k==='ket'){shot(t,t+3.4,{k:'ket',s:x.s});am(t,'ting',.8);t+=3.4;return;}
    // câu có tiếng
-   const v=t+(i===0||c.muc.slice(0,i).every(y=>y.i===undefined)?.22:.05),het=v+d+nghi,y0=t;tl.noi.push({t:v,i:x.i});const ph=PHAN(x.hien),tong=ph.reduce((a,p)=>a+p.length+4,0);let q=v;ph.forEach((p,k)=>{const e=k===ph.length-1?v+d+.12:q+d*(p.length+4)/tong;tl.phude.push({t0:q-(k?0:.06),t1:e,s:x.k==='noi'?(k?'':'“')+p+(k===ph.length-1?'”':''):p,noi:x.k==='noi'});q=e;});
+   const v=t+(i===0||c.muc.slice(0,i).every(y=>y.i===undefined)?.22:.05),het=v+d+nghi,y0=t;tl.noi.push({t:v,i:x.i});const ph=PHAN(x.hien),tong=ph.reduce((a,p)=>a+p.length+4,0);let q=v;ph.forEach((p,k)=>{const e=k===ph.length-1?v+d+.12:q+d*(p.length+4)/tong;tl.phude.push({i:x.i,t0:q-(k?0:.06),t1:e,s:x.k==='noi'?(k?'':'“')+p+(k===ph.length-1?'”':''):p,noi:x.k==='noi'});q=e;});
    if(x.k==='noi'){if(!P[x.ai])them(x.ai);const p=P[x.ai];if(!p.cho)xepNhom([x.ai]);p.noi.push([v,v+d]);const e=x.e||doanE(x.hien),g=x.cu&&x.cu.length?x.cu:p.ev.length&&p.ev[p.ev.length-1].t>t-1.2&&p.ev[p.ev.length-1].cu.length?null:[doanC(x.hien)||'nói'].filter(k=>!['đi','chạy','ngồi','ăn','làm việc'].includes(k));
      cu(x.ai,v-.1,{...LAY(x),e:e||'n',cu:g||[]});if(g&&g[0]!=='nói'&&!['gọi điện','quỳ','ngồi','bê bát','ăn','xem điện thoại','khoanh tay'].includes(g[0])&&d>2.4)p.ev.push({t:v+1.9,cu:['nói']});
      const giu=['gọi điện','quỳ','ngồi','bê bát','ăn','xem điện thoại','làm việc','khoanh tay'];const hienTai=[...p.ev].reverse().find(q=>q.cu.length);if(!hienTai||!giu.includes(hienTai.cu[0]))p.ev.push({t:v+d+.15,cu:[]});
@@ -163,7 +164,7 @@ function mayQuay(s,c,D,P,t){const k=mem((t-s.t0)/Math.max(.8,s.t1-s.t0)),goc={x:
  let f,sc_,Y;if(s.k==='can'&&H_.length===1){f=2150;sc_=960;Y=790;}else if(s.k==='trung'&&H_.length===1){f=1720;sc_=640;Y=700;}else{f=1560;sc_=Math.min(640,W/(xb-xa+.98));Y=740;}
  const dz=f/sc_,cy=1.28,hor=Y+(yy-cy)*sc_,lech=s.k==='can'?.07*(x>0?1:-1):0;return{x:x-lech*0,y:cy,z:z-dz,f,hor,tinh:1};}
 const hopDen=(g,a)=>{if(a<=0)return;g.save();g.globalAlpha=Math.min(1,a);g.fillStyle='#0b0616';g.fillRect(0,0,W,H);g.restore();};
-function veKB(t){const g=G0,tl=TL_;if(KN&&KN.N.g.isContextLost())throw Error('mất bộ vẽ 3D');g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;g.filter='none';const s=tl.shots.find(s=>t<s.t1)||tl.shots[tl.shots.length-1],c=tl.canh[s.ci],u=t-s.t0,Q_n=s.ben?c.hai:c,S=layCanh(Q_n.id,Q_n.b),D=KHO[Q_n.id];
+function veKB(t){t=Math.max(0,Math.floor(t*24+1e-6)/24);const g=G0,tl=TL_;if(KN&&KN.N.g.isContextLost())throw Error('mất bộ vẽ 3D');g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;g.filter='none';const s=tl.shots.find(s=>t<s.t1)||tl.shots[tl.shots.length-1],c=tl.canh[s.ci],u=t-s.t0,Q_n=s.ben?c.hai:c,S=layCanh(Q_n.id,Q_n.b),D=KHO[Q_n.id];
  const P=Object.values(c.P).filter(p=>p.cho&&(!c.hai||p.ben===(s.ben||0))&&p.hien.some(([a,b])=>a<=t+.001&&b>t)),NOISE={};
  const dongNguoi=(L,o={})=>L.map(p=>{const q=dien_(p,t),d=dien(x=>tuThe(q,x),t),v=VAI[p.vai]||VAI.nam;const cv_=q.vat&&q.vat(t),mk=(L=>{let r=0;for(const x of L){if(x[0]>t)break;r=x[1];}return r;});return{d,p,vai:p.vai,do:cv_&&cv_.id,non:mk(p.nonT)>0?1:mk(p.nonT)<0?0:undefined,balo:BALO.has(gocCanh(Q_n.id))&&/^(nam|ban_nam|nu)$/.test(p.vai),mat:()=>matCua(p,t,q.noi(t).mo,mk(p.kinhT))};});
  const phep=(cam,L)=>{for(const n of L){const k=n.d.J&&tuThe(dien_(n.p,t),t).phep;if(!k)continue;const h=raNgoai(n.d,n.d.J[8]),q=pj(cam,h);g.save();g.globalCompositeOperation='screen';for(let i=0;i<26;i++){const R=sr(i+((t*2.2+i/26)|0)*41),w=(t*2.2+i/26)%1,a=R()*6.28,r=w*(120+R()*190),X=q[0]+Math.cos(a)*r,Y=q[1]+Math.sin(a)*r+w*w*90,z=(1-w)*20+3,G=g.createRadialGradient(X,Y,0,X,Y,z*2);G.addColorStop(0,'rgba(255,250,200,.95)');G.addColorStop(.3,'rgba(255,220,110,.6)');G.addColorStop(1,'rgba(255,190,60,0)');g.fillStyle=G;g.fillRect(X-z*2,Y-z*2,z*4,z*4);}g.restore();}};
@@ -177,7 +178,7 @@ function veKB(t){const g=G0,tl=TL_;if(KN&&KN.N.g.isContextLost())throw Error('m�
  if(s.k==='ket'){g.fillStyle='rgba(14,7,32,.55)';g.fillRect(0,0,W,H);const k=1-Math.exp(-u*8)*Math.cos(u*14);g.save();g.translate(W/2,820);g.scale(k,k);const L=s.s.length>1?s.s:[s.s[0]||'',''],A=L.slice(0,-1).flatMap(x=>goiDong(g,x,84,W-150));A.forEach((x,i)=>chuVien(g,x,0,(i-(A.length-1)/2)*108,84,'#ffe9a8'));if(L[L.length-1])goiDong(g,L[L.length-1],50,W-190).forEach((x,i)=>chuVien(g,x,0,(A.length+1)/2*108+28+i*64,50,'#fff'));g.restore();if(KB_.nguon)goiDong(g,KB_.nguon,30,W-160,500).forEach((x,i)=>chuVien(g,x,W/2,1700+i*40,30,'#e8e0f0'));}
  if(s.chu&&!['hinh','xoay','bang'].includes(s.k)){const k=1-Math.exp(-u*10)*Math.cos(u*16);g.save();g.translate(W/2,1500);g.scale(k,k);goiDong(g,s.chu,78,W-140).forEach((x,i,A)=>chuVien(g,x,0,(i-(A.length-1)/2)*98,78,'#ffe27a'));g.restore();}
  if(KB_.khung.length&&s.k!=='ket'){const K=KB_.khung;K.forEach((x,i)=>{let q=58;g.font=`900 ${q}px T`;const w=g.measureText(x).width;if(w>W-120)q*=(W-120)/w;chuVien(g,x,W/2,150+i*76,q,i?'#ffe27a':'#fff');});}
- const p=tl.phude.find(p=>t>=p.t0&&t<p.t1);if(p&&s.k!=='ket'){const L=p.s.split('|'),k=mem((t-p.t0+.04)/.10);let q=66;g.font=`800 ${q}px T`;const w=Math.max(...L.map(x=>g.measureText(x).width));if(w>W-110)q*=(W-110)/w;g.save();g.globalAlpha=k;L.forEach((x,i)=>chuVien(g,x,W/2,1560+(i-(L.length-1)/2)*q*1.27,q,p.noi?'#fff':'#fff6dc',800));g.restore();}
+ const p=tl.phude.find(p=>t>=p.t0&&t<p.t1);if(p&&s.k!=='ket'){const L=p.s.split('|').flatMap(x=>goiDong(g,x,66,W-110,800)),k=mem((t-p.t0+.04)/.10);let q=66;g.font=`800 ${q}px T`;const w=Math.max(...L.map(x=>g.measureText(x).width));if(w>W-110)q*=(W-110)/w;g.save();g.globalAlpha=k;L.forEach((x,i)=>chuVien(g,x,W/2,1560+(i-(L.length-1)/2)*q*1.27,q,p.noi?'#fff':'#fff6dc',800));g.restore();}
  const dau=t-c.t0,cuoi=c.t1-t;if(s.ci&&!c.noi&&dau<.16)hopDen(g,1-dau/.16);if(!c.noiSau&&cuoi<.12)hopDen(g,1-cuoi/.12);if(tl.T-t<.45)hopDen(g,1-(tl.T-t)/.45);if(KN.N.g.isContextLost())throw Error('mất bộ vẽ 3D');return C;}
 const chuVien=(g,s,x,y,co_,mau,d=900)=>{g.font=`${d} ${co_}px T`;g.textAlign='center';g.textBaseline='middle';g.lineJoin='round';g.lineWidth=co_*.25;g.strokeStyle='#0e0826';g.strokeText(s,x,y);g.fillStyle=mau;g.fillText(s,x,y);};
 const goiDong=(g,s,co_,rong,d=900)=>{g.font=`${d} ${co_}px T`;const R=[];let l='';for(const w of s.split(/\s+/)){const q=l?l+' '+w:w;if(l&&g.measureText(q).width>rong){R.push(l);l=w;}else l=q;}if(l)R.push(l);return R;};
@@ -186,4 +187,22 @@ function bangTien(g,b,t,dau,u){const n=b.hang.length,h=Math.min(112,860/Math.max
  b.hang.forEach(([a,v],i)=>{const t0=(b.hien||[])[i];if(t0===undefined||t<t0)return;const z=mem((t-t0)/.22),y=y0+138+h*(i+.5)+14,am_=/^\s*[-−–]/.test(v),cuoi=/còn lại|tổng/i.test(a);g.save();g.globalAlpha=z;g.translate((1-z)*-60,0);if(cuoi){g.fillStyle='#ffe28a';g.fillRect(88,y-h/2+6,W-176,h-12);}let s1=Math.min(44,h*.42);g.font=`700 ${s1}px T`;g.fillStyle='#2a1c38';g.textAlign='left';const rv=Math.min(52,h*.48);g.font=`900 ${rv}px T`;const wv=g.measureText(v).width;g.font=`700 ${s1}px T`;const wa=g.measureText(a).width,mx=W-260-wv;if(wa>mx){s1*=mx/wa;g.font=`700 ${s1}px T`;}g.fillText(a,108,y);g.textAlign='right';g.font=`900 ${rv}px T`;g.fillStyle=am_?'#d0342a':'#1f8a4c';g.fillText(v,W-108,y);g.restore();});if(b.ghi){g.font='600 30px T';g.textAlign='center';g.fillStyle='#7a6a80';let s=30;const w=g.measureText(b.ghi).width;if(w>W-220)g.font=`600 ${30*(W-220)/w}px T`;g.fillText(b.ghi,W/2,y0+HH-42);}g.restore();
  if(dau){const z=1+1.2*Math.exp(-u*11);g.save();g.translate(W/2,y0+HH*.62);g.rotate(-.14);g.scale(z,z);g.font='900 74px T';const w=g.measureText(dau.toUpperCase()).width,m=Math.min(1,(W-240)/w);g.scale(m,m);g.lineWidth=10;g.strokeStyle='#d0241c';g.fillStyle='rgba(255,245,235,.9)';g.beginPath();g.roundRect(-w/2-34,-66,w+68,132,18);g.fill();g.stroke();g.fillStyle='#d0241c';g.textAlign='center';g.textBaseline='middle';g.fillText(dau.toUpperCase(),0,4);g.restore();}}
 // ảnh bìa: khung đẹp nhất + tên phim
-function biaKB(){const tl=TL_,s=tl.shots.find(s=>s.k==='nhom'&&s.t1-s.t0>1)||tl.shots.find(s=>(s.k==='can'||s.k==='tia')&&s.t1-s.t0>.8)||tl.shots[0],k=KB_.khung,p=tl.phude;KB_.khung=[];tl.phude=[];const c=s.chu;s.chu=null;veKB(Math.min(s.t1-.2,(s.t0+s.t1)/2+.1));s.chu=c;KB_.khung=k;tl.phude=p;const g=G0,G=g.createLinearGradient(0,1080,0,1920);G.addColorStop(0,'rgba(12,5,30,0)');G.addColorStop(1,'rgba(12,5,30,.85)');g.fillStyle=G;g.fillRect(0,1080,W,840);let co_=124,L;do{L=goiDong(g,KB_.ten.toUpperCase(),co_,W-130);co_-=6;}while(L.length>4&&co_>60);L.forEach((x,i)=>chuVien(g,x,W/2,1610-(L.length-1-i)*co_*1.18,co_,i%2?'#ffe27a':'#fff'));return C;}
+function biaKB(){
+ const tl=TL_,custom=KB_.bia;
+ const score=s=>{
+  if(['ket','bang','xoay','hinh'].includes(s.k)||s.t1-s.t0<.8)return -100;
+  const c=tl.canh[s.ci],people=Object.values(c.P).filter(p=>p.hien.some(([a,b])=>a<=(s.t0+s.t1)/2&&b>(s.t0+s.t1)/2));
+  const emotion=people.some(p=>p.mat.some(([t,e])=>t>=s.t0-1&&t<s.t1&&['ngac','khoc','gian'].includes(e)));
+  return ({can:6,tia:7,trung:4,nhom:3,rong:1}[s.k]||0)+(emotion?5:0)+(s.chu?2:0)-Math.max(0,people.length-2)*2;
+ };
+ const s=[...tl.shots].sort((a,b)=>score(b)-score(a)||a.t0-b.t0)[0];
+ const time=custom?Math.min(Math.max(0,custom.giay),Math.max(0,tl.T-.5)):Math.min(s.t1-.2,(s.t0+s.t1)/2);
+ const khung=KB_.khung,phude=tl.phude,chu=tl.shots.map(s=>s.chu);
+ try{KB_.khung=[];tl.phude=[];tl.shots.forEach(s=>s.chu=null);veKB(time);}
+ finally{KB_.khung=khung;tl.phude=phude;tl.shots.forEach((s,i)=>s.chu=chu[i]);}
+ const g=G0,G=g.createLinearGradient(0,1080,0,1920);G.addColorStop(0,'rgba(12,5,30,0)');G.addColorStop(1,'rgba(12,5,30,.93)');g.fillStyle=G;g.fillRect(0,1080,W,840);
+ const title=(custom&&custom.chu||KB_.ten).toUpperCase();let size=124,L;
+ do{L=goiDong(g,title,size,W-160);if(L.length<=4||size<=40)break;size-=4;}while(true);
+ L.forEach((x,i)=>chuVien(g,x,W/2,1580-(L.length-1-i)*size*1.18,size,i%2?'#ffe27a':'#fff'));
+ return C;
+}

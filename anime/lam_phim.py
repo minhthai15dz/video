@@ -38,11 +38,19 @@ def giong(job, tam):
             if not .65 <= factor <= 1.45: raise RuntimeError(f'Cần sửa độ dài kịch bản: giọng đọc phải đổi tốc độ {factor:.2f} lần để đạt {seconds} giây.')
             G = [nhanh(x, factor, D.SR) for x in G]
             log(f'Căn phim {total:.1f}s về khoảng {seconds}s, tốc độ đọc {factor:.2f} lần')
-        dai = [round(len(x) / D.SR, 3) for x in G]; tl = pg.evaluate("d=>{const t=dungKB(kb,d);return{T:t.T,noi:t.noi,am:t.am,shots:t.shots.map(s=>({t0:s.t0,t1:s.t1,co:s.co})),canh:t.canh.map(c=>({t0:c.t0,t1:c.t1,amb:c.amb}))}}", dai)
+        nhip = None
+        try:
+            if not os.environ.get('FAKE_TTS'):
+                from nhip_doc import can_phu_de
+                nhip = can_phu_de(G, kb['loi'], D.SR)
+                log('Căn phụ đề theo tiếng đọc:', sum(bool(x) for x in nhip), '/', len(G))
+        except Exception as e:
+            log('Dùng phụ đề ước lượng vì không căn được tiếng đọc:', str(e)[:160])
+        dai = [round(len(x) / D.SR, 3) for x in G]; pg.evaluate('([d,n])=>{dungKB(kb,d);ganPhuDe(n)}', [dai, nhip]); tl = pg.evaluate("d=>{const t=TL_;return{phude:t.phude,T:t.T,noi:t.noi,am:t.am,shots:t.shots.map(s=>({t0:s.t0,t1:s.t1,co:s.co})),canh:t.canh.map(c=>({t0:c.t0,t1:c.t1,amb:c.amb}))}}", dai)
         w, env = D.tron_tieng(tl, G, job.get('nhac') or kb['nhac'], float(job.get('nhac_vol', 50)), tam)
         subprocess.run([FF, '-v', 'error', '-y', '-i', w, '-af', 'loudnorm=I=-15:TP=-1.5', '-ar', '44100', '-c:a', 'aac', '-b:a', '160k', f'{tam}/tieng.m4a'], check=True)
         N = int(round(tl['T'] * FPS)); n = max(1, min(20, -(-N // int(KHUC * FPS)))); moc = [N * i // n for i in range(n + 1)]
-        json.dump({'job': job, 'dai': dai, 'env': env, 'moc': moc, 'T': tl['T'], 'kb': {k: kb[k] for k in ('ten', 'kieu', 'bao', 'bai')}, 't0': t0,
+        json.dump({'job': job, 'phude': tl['phude'], 'dai': dai, 'env': env, 'moc': moc, 'T': tl['T'], 'kb': {k: kb[k] for k in ('ten', 'kieu', 'bao', 'bai')}, 't0': t0,
                    'doc_chua_ro': [k['cau'] for k in kt if k['diem'] < .8][:20], 'cau_mat_tieng': [k['cau'] for k in kt if k.get('mat_tieng')][:20], 'chua_kiem_giong': any(k.get('chua_kiem') for k in kt)}, open(f'{tam}/du_lieu.json', 'w', encoding='utf-8'), ensure_ascii=False)
         json.dump(list(range(n)), open(f'{tam}/viec.json', 'w')); open(f'{tam}/bia_doc.jpg', 'wb').write(base64.b64decode(pg.evaluate("()=>biaKB().toDataURL('image/jpeg',.92)").split(',')[1])); b.close(); assert not loi, loi
     log(f"Tiếng xong sau {time.time() - t0:.0f}s, phim {tl['T']:.1f}s, chia {n} khúc"); return n
@@ -58,10 +66,10 @@ def phan(tam, k):
     nhip = canh_treo()
     d = json.load(open(f'{tam}/du_lieu.json', encoding='utf-8')); a, c = d['moc'][k], d['moc'][k + 1]; ra = f'{tam}/hinh_{k:03d}.mp4'; t0 = time.time()
     with sync_playwright() as p:
-        b, pg, loi = mo(p); pg.evaluate(DOC, [d['job']['script'], tuy(d['job'])]); pg.evaluate('([d,e])=>{dungKB(kb,d);ENV_=e}', [d['dai'], d['env']])
+        b, pg, loi = mo(p); pg.evaluate(DOC, [d['job']['script'], tuy(d['job'])]); pg.evaluate('([d,e,p])=>{dungKB(kb,d);if(p)TL_.phude=p;ENV_=e}', [d['dai'], d['env'], d.get('phude')])
         f = subprocess.Popen([FF, '-v', 'error', '-y', '-f', 'image2pipe', '-c:v', 'mjpeg', '-framerate', str(FPS), '-i', '-', '-vf', 'scale=out_color_matrix=bt709:out_range=tv,format=yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-c:v', 'libx264', '-crf', '20', '-preset', 'veryfast', ra + '.t.mp4'], stdin=subprocess.PIPE)
         for i in range(a, c):
-            f.stdin.write(base64.b64decode(pg.evaluate("t=>veKB(t).toDataURL('image/jpeg',.93)", i / FPS).split(',')[1])); nhip[:] = [time.time(), 45]
+            f.stdin.write(base64.b64decode(pg.evaluate("i=>veKhung(i).toDataURL('image/jpeg',.93)", i).split(',')[1])); nhip[:] = [time.time(), 45]
             if (i - a) % 24 == 0: log(f'khúc {k}: {i - a}/{c - a} ({time.time() - t0:.0f}s)')
         nhip[:] = [time.time(), 150]; f.stdin.close(); assert f.wait() == 0 and not loi, loi
     os.rename(ra + '.t.mp4', ra)
