@@ -260,6 +260,10 @@ KỂ (Tên): lời nghĩ trong đầu của nhân vật
 VÀO: Tên                 ← nhân vật bước vào giữa cảnh, tạo bất ngờ
 RA: Tên                  ← nhân vật bỏ đi
 * Tên tát Tên            ← cú tát
+CẦM: Tên | đồ vật | CHỮ TRÊN ĐỒ   ← người cầm đồ vật (chữ có thể bỏ)
+TRAO: Người đưa -> Người nhận | đồ vật | 2.2   ← trao đồ tận tay, số cuối là giây (có thể bỏ)
+ĐẶT: Tên | đồ vật        ← đặt đồ xuống, đồ nằm yên tại chỗ
+CẤT: Tên | đồ vật        ← cất đồ đi, không hiện nữa
 CHỮ: CHỮ NGẮN            ← hiện chữ to lên màn hình, dưới 5 từ
 XOÁY: 3 NĂM TRƯỚC        ← xuyên không, trọng sinh, nhảy thời gian
 KẾT: câu hỏi gay cấn | Xem tiếp tập sau
@@ -271,6 +275,7 @@ ${vaiDs()}
 BỐI CẢNH (viết đúng từng chữ): ${canhDs()}
 NÉT MẶT (chọn một): ${matDs()}
 CỬ CHỈ (chọn một, có thể bỏ): ${cuDs()}
+Đồ vật trao nhận được: ${TEN_DO.join(', ')}. Muốn ai trao đồ thì người đó phải CẦM đồ trước; đồ ở tay ai thì đi theo người đó qua các câu sau, TRAO xong mới sang tay người nhận, ĐẶT xuống thì nằm yên. Đừng viết trao đồ chỉ trong lời thoại mà thiếu dòng TRAO.
 Động tác sinh hoạt: nấu ăn có nồi và muôi khuấy; ăn cơm có bát và thìa đưa lên miệng; cầm điện thoại có máy trong tay. Ví dụ đặt dáng từ đầu cảnh: CÓ: Nam (nấu ăn). Ví dụ vừa nói vừa làm: Nam (cười, ăn cơm): Cơm ngon quá. Chọn một động tác sinh hoạt mỗi lượt.
 
 ${cuon()}
@@ -499,7 +504,7 @@ window.CANH={o:'kb',cho:'#chocanh',doi:()=>{dungchay();return doclai()},kieuXem:
  moi:c=>(c.match(/^\s*CẢNH\s*:.*$/im)||['CẢNH: biệt thự'])[0].trim()+(kieu2()?'\nKỂ: Viết câu kể mới ở đây.':'\nKỂ: Viết lời kể mới ở đây.'),
  luat:()=>(kieu2()?`- Mỗi dòng là một câu kể kèm hình: "KỂ: câu kể | Tên (nét mặt, cử chỉ); Tên (nét mặt, cử chỉ)", tối đa 18 chữ mỗi câu.
 - Thay phần hình sau dấu | bằng một trong: "HÌNH: đồ vật (CHỮ)", "NỔI BẬT: Tên (nét mặt)", "VÀO: Tên (nét mặt)", "Tên tát Tên", "XOÁY: CHỮ".
-- ĐỒ VẬT có sẵn: ${TEN_DO.join(', ')}.`:`- Dạng dòng: "CÓ: Tên (nét mặt, cử chỉ)" cho người có mặt từ đầu, "Tên (nét mặt, cử chỉ): lời thoại", "Tên (nét mặt)" khi chỉ quay mặt, "KỂ (Tên): lời kể", "VÀO: Tên", "RA: Tên", "CHỮ: chữ hiện trên hình", "* A tát B".
+- ĐỒ VẬT có sẵn: ${TEN_DO.join(', ')}.`:`- Dạng dòng: "CÓ: Tên (nét mặt, cử chỉ)" cho người có mặt từ đầu, "Tên (nét mặt, cử chỉ): lời thoại", "Tên (nét mặt)" khi chỉ quay mặt, "KỂ (Tên): lời kể", "VÀO: Tên", "RA: Tên", "CHỮ: chữ hiện trên hình", "* A tát B", "CẦM: Tên | đồ vật", "TRAO: A -> B | đồ vật | giây", "ĐẶT: Tên | đồ vật" (đồ vật: ${TEN_DO.join(', ')}; ai trao phải CẦM trước).
 - Mỗi câu thoại tối đa 20 chữ.`)+`
 - Chỉ dùng nhân vật đã khai ở dòng VAI. Cần thêm người thì thêm dòng "VAI: Tên = kiểu nhân vật" ngay trước dòng CẢNH, chọn kiểu trong: ${KHO.flatMap(x=>x[1].map(y=>y[1])).join(', ')}.
 - BỐI CẢNH có sẵn: ${canhDs()}.
