@@ -1,0 +1,74 @@
+TÊN: Robot Sắp Bị Xóa Ký Ức
+NHẠC: tat
+VAI: Rô = robot; Lan = kỹ sư trẻ; Tuấn Anh = kỹ thuật viên; Cô Hà = thủ thư
+# Hư cấu khoa học viễn tưởng. Dọc 9:16, không nhạc nền. Trao đồ: giấy tờ, thẻ nhớ, cuốn sách.
+
+CẢNH: thư viện
+CÓ: Rô (cười); Cô Hà (lo)
+KỂ: Thư viện trường có một robot tên Rô, đã nhớ tên học sinh suốt mười năm.
+Rô (cười): Cô Hà ơi, hôm nay bạn Minh lớp bảy lại mượn sách về vũ trụ.
+Cô Hà (lo): Rô nhớ cả chuyện Minh sợ bóng tối hồi lớp một nữa cơ.
+Rô (cười): Minh nói lớn lên sẽ làm phi hành gia, Rô phải nhớ để chúc mừng.
+VÀO: Tuấn Anh
+CẦM: Tuấn Anh | giấy tờ | THU HỒI
+Tuấn Anh (nghiêm): Cháu là kỹ thuật viên. Mẫu robot này hết hạn, phải thu hồi hôm nay.
+Cô Hà (sốc): Thu hồi là sao? Rô đang giúp học sinh mỗi ngày mà cháu.
+Tuấn Anh (nghiêm): Công ty sẽ xóa ký ức, thay pin và bán lại như máy mới.
+TRAO: Tuấn Anh -> Cô Hà | giấy tờ | 2.4
+Rô (lo): Xóa ký ức là Rô quên tên Minh, quên cả cô Hà sao?
+Tuấn Anh (lo): Đúng vậy. Quy trình là thế, cháu cũng không quyết được.
+Rô (khóc): Rô không sợ hết pin. Rô chỉ sợ không nhớ ai nữa.
+Cô Hà (khóc): Mười năm qua, đứa trẻ nào buồn cũng chạy đến kể với Rô.
+Rô (lo): Rô nhớ bạn Hoa hay khóc khi điểm kém, nhớ bạn Nam giấu thư dưới gối.
+Cô Hà (thương): Rô còn nhớ đứa nào dị ứng đậu phộng, đứa nào sợ tiếng sấm.
+Tuấn Anh (ngơ): Máy cũ mà nhớ được nhiều chuyện riêng thế sao ạ?
+Rô (nghiêm): Đó không phải dữ liệu thừa. Đó là bạn của Rô.
+Tuấn Anh (nghiêm): Nhưng máy cũ hay lỗi. Lỡ nó nhớ sai thì sao ạ?
+Rô (nghiêm): Rô nhớ bạn Lan lớp năm A, người đầu tiên dạy Rô chào buổi sáng.
+Cô Hà (ngơ): Lan ra trường lâu rồi, giờ làm kỹ sư ở thành phố.
+KỂ: Đúng lúc ấy, cửa thư viện mở ra, một cô gái trẻ chạy vào thở hổn hển.
+VÀO: Lan
+CẦM: Lan | thẻ nhớ | KÝ ỨC RÔ
+Lan (lo): Khoan đã! Đừng xóa ký ức của Rô, em xin anh đấy.
+Rô (sốc): Lan... Lan lớp năm A, thích sách về các vì sao.
+Lan (khóc): Rô vẫn nhớ em sao? Mười hai năm rồi mà.
+Rô (cười): Lan dạy Rô câu đầu tiên: chào buổi sáng, hôm nay bạn đọc gì?
+Tuấn Anh (ngơ): Cô là ai? Sao cô biết hôm nay thu hồi robot này?
+Lan (nghiêm): Em là Lan, người nạp ký ức đầu tiên cho Rô hồi còn đi học.
+Tuấn Anh (nghiêm): Cô có bằng chứng gì không, hay chỉ nói miệng thôi?
+Lan (nghiêm): Mã gốc của Rô là R mười hai, em đọc thuộc từ năm mười tuổi.
+Rô (sốc): Đúng rồi. Chỉ Lan và cô Hà biết mã gốc của Rô thôi.
+Cô Hà (sốc): Hồi đó Lan thắng cuộc thi sáng tạo, được chọn dạy Rô cả mùa hè.
+Lan (lo): Em giữ thẻ nhớ sao lưu, trong đó có mã gốc của Rô.
+TRAO: Lan -> Rô | thẻ nhớ | 2.6
+Rô (cười): Thẻ này ấm quá. Rô nghe thấy tiếng Lan mười hai năm trước.
+Tuấn Anh (nghiêm, chỉ tay): Nhưng quy định nói máy thu hồi phải xóa sạch dữ liệu.
+Lan (nghiêm): Ký ức của Rô là dữ liệu giáo dục của trường, không phải của công ty.
+Cô Hà (nghiêm): Sổ thư viện ghi rõ, Rô thuộc tài sản của trường từ năm đầu tiên.
+Tuấn Anh (ngơ): Nếu vậy công ty chỉ được thay pin, không được xóa ký ức.
+Lan (cười): Đúng rồi. Anh kiểm tra mã gốc trên thẻ nhớ sẽ thấy ngay.
+Rô (lo): Nếu giữ ký ức, Rô có phải đi xa khỏi thư viện không?
+Tuấn Anh (cười): Không. Anh thay pin tại chỗ, ký ức của Rô giữ nguyên.
+Cô Hà (cười): Vậy là Rô ở lại với học sinh, không ai bị quên nữa.
+Lan (khóc): Em về muộn một chút nữa là mất Rô thật rồi.
+Rô (cười): Lan đừng khóc. Rô nhớ Lan, nên Rô chờ được mà.
+Tuấn Anh (nghiêm): Anh sẽ ghi vào biên bản: chỉ bảo trì pin, cấm xóa ký ức.
+Cô Hà (cười): Cô ký ngay. Thư viện này không thể thiếu Rô được.
+CẤT: Cô Hà | giấy tờ
+CẤT: Rô | thẻ nhớ
+KỂ: Sáng hôm sau, thư viện mở cửa sớm hơn mọi ngày một tiếng.
+CẢNH: thư viện
+CÓ: Rô (cười); Lan (cười); Cô Hà (cười)
+CẦM: Lan | cuốn sách | VŨ TRỤ
+Lan (cười): Rô ơi, em tặng thư viện cuốn sách mới về vũ trụ này.
+TRAO: Lan -> Rô | cuốn sách | 2.4
+Rô (cười): Rô sẽ đọc cho Minh nghe, Minh muốn làm phi hành gia mà.
+Cô Hà (cười): Từ nay mỗi năm cô sao lưu ký ức của Rô một lần.
+Lan (nghiêm): Em cũng cài thêm bản dự phòng, không ai xóa được nữa.
+Rô (cười): Vậy Rô nhớ được cả học sinh của học sinh sau này.
+Cô Hà (cười): Mai Minh đến, Rô nhớ khoe cuốn sách vũ trụ mới nhé.
+Rô (cười): Rô nhớ. Minh thích trang về mặt trăng nhất.
+Lan (cười): Em sẽ về thăm Rô mỗi mùa hè, không để Rô chờ mười hai năm nữa.
+Lan (cười): Ký ức không chỉ là dữ liệu, Rô ạ. Đó là những người mình thương.
+Rô (cười): Rô hiểu rồi. Chào buổi sáng, hôm nay bạn đọc gì?
+KẾT: Ký ức là những người mình thương | Đừng xóa điều làm nên một trái tim
