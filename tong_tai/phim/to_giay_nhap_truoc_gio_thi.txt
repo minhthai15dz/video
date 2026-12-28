@@ -1,0 +1,87 @@
+TÊN: Tờ Giấy Nháp Trước Giờ Thi
+NHẠC: nhe_nhang
+VAI: Nam = học sinh nam; Vy = học sinh nữ; Khánh = bạn cùng bàn; Cô Lan = cô giáo
+# Hư cấu thi cử học đường. Dọc 9:16, nhạc nhẹ nhàng. Trao đồ: tờ phao, tờ giấy nháp, máy tính cầm tay, thẻ dự thi, bài thi. Không cổ vũ gian lận: phao bị bỏ, nhân vật ôn thật.
+
+CẢNH: lớp học
+CÓ: Nam (lo); Khánh (cười)
+KỂ: Chiều trước ngày thi học kỳ, Nam nhìn chồng đề toán mà đầu óc trống rỗng.
+Nam (lo): Mai thi rồi mà dạng hàm số tớ vẫn làm sai hoài.
+Khánh (cười): Yên tâm, tớ chuẩn bị sẵn đường tắt cho hai đứa rồi.
+CẦM: Khánh | tờ phao | PHAO
+Khánh (cười): Phao chép tay đây, giấu trong hộp bút là xong.
+Nam (ngơ): Cậu định mang cái này vào phòng thi thật à?
+Khánh (cười): Ai cũng có cách riêng, miễn qua môn là được.
+Nam (lo): Bị bắt là hủy bài, còn bị ghi vào học bạ nữa.
+Khánh (ngơ): Thế cậu định ngồi nhìn đề cả buổi à?
+VÀO: Vy
+Vy (cười): Hai cậu còn chưa về à? Tớ ở lại ôn ba dạng bài cuối.
+Nam (thương): Vy này, nếu chỉ còn một tối thì ôn gì trước?
+Vy (cười): Ôn dạng chắc chắn có, làm chậm mà đúng từng bước.
+TRAO: Khánh -> Nam | tờ phao | 2.4
+Khánh (lo): Cầm lấy đi, không dùng thì để trong cặp cũng được.
+Nam (nghiêm): Tớ không cầm. Tớ thà làm được nửa bài còn hơn run cả buổi.
+ĐẶT: Nam | tờ phao
+Vy (cười): Vậy ba đứa ôn chung, tớ giảng dạng một trước nhé.
+CẢNH: thư viện
+CÓ: Vy (cười); Nam (lo); Khánh (ngơ)
+KỂ: Trong thư viện, Vy chia tờ giấy nháp thành ba ô thật rõ ràng.
+CẦM: Vy | tờ giấy nháp | BA DẠNG BÀI
+Vy (cười): Mỗi dạng viết công thức, một ví dụ, một lỗi hay sai.
+Nam (lo): Tớ hay quên đổi dấu ở bước cuối lắm.
+Vy (cười): Vậy khoanh tròn chỗ đổi dấu, làm xong kiểm tra lại.
+TRAO: Vy -> Nam | tờ giấy nháp | 2.4
+Nam (cười): Nhìn thế này dễ hơn đọc cả cuốn vở thật.
+Khánh (ngơ): Ôn kiểu này có kịp trước chín giờ không?
+Vy (cười): Kịp, miễn là cậu bỏ điện thoại xuống mười phút.
+Khánh (cười): Được rồi, tớ thử làm một câu không nhìn đáp án.
+Nam (cười): Câu này tớ làm được rồi, chỉ cần thay số cẩn thận.
+Vy (thương): Mai vào thi, câu khó để sau, câu quen làm trước.
+Khánh (lo): Lỡ mai đầu óc tớ trắng xóa thì sao?
+Nam (cười): Thì hít thở, viết công thức ra giấy nháp trước.
+CẢNH: cổng trường
+CÓ: Nam (lo); Khánh (lo); Vy (cười)
+KỂ: Sáng hôm sau, sân trường đông hơn mọi ngày, ai cũng cầm thẻ dự thi.
+CẦM: Nam | thẻ dự thi | PHÒNG 12
+Nam (lo): Tớ kiểm tra ba lần rồi, thẻ, bút, thước đều đủ.
+Khánh (lo): Máy tính của tớ hết pin từ tối qua rồi.
+Vy (cười): Tớ mang máy dự phòng, hai cậu dùng chung lúc kiểm tra nhé.
+CẦM: Vy | máy tính cầm tay | DỰ PHÒNG
+TRAO: Vy -> Khánh | máy tính cầm tay | 2.4
+Khánh (thương): Cảm ơn Vy, tớ cứ tưởng phải tính tay hết.
+Nam (ngơ): Khánh này, tờ phao hôm qua cậu để đâu rồi?
+Khánh (lo): Trong cặp đây, tớ vẫn chưa dám bỏ.
+Nam (nghiêm): Bỏ đi, mang vào là cậu chỉ nghĩ đến nó thôi.
+Khánh (thương): Ừ, bỏ thật. Tớ ôn được hai dạng rồi, tự làm vậy.
+CẦM: Khánh | tờ phao | BỎ PHAO
+CẤT: Khánh | tờ phao
+Vy (cười): Vào phòng thôi, nhớ câu quen làm trước nhé.
+CẢNH: lớp học
+CÓ: Cô Lan (nghiêm); Nam (lo); Khánh (lo)
+KỂ: Trong phòng thi, cô Lan phát đề và nhắc cả lớp kiểm tra mã đề.
+CẦM: Cô Lan | bài thi | TOÁN
+Cô Lan (nghiêm): Điện thoại tắt nguồn, tài liệu để ngoài cửa lớp.
+TRAO: Cô Lan -> Nam | bài thi | 2.4
+Nam (lo): Đề có đúng dạng hàm số tối qua mình ôn.
+Cô Lan (cười): Làm bài bình tĩnh, trình bày rõ từng bước nhé.
+Khánh (lo): Câu một giống ví dụ của Vy, chỉ khác con số.
+Nam (cười): Đổi dấu ở bước cuối, mình khoanh tròn rồi.
+KỂ: Tiếng bút chạy trên giấy, không ai còn nghĩ đến tờ phao nữa.
+Khánh (cười): Tớ làm xong câu hai rồi, tự làm thật đấy.
+Nam (thương): Câu cuối khó quá, tớ viết được nửa cách giải.
+Cô Lan (nghiêm): Còn năm phút, các em kiểm tra họ tên và mã đề.
+TRAO: Nam -> Cô Lan | bài thi | 2.4
+Nam (cười): Em nộp bài ạ, câu cuối em chưa làm trọn.
+Cô Lan (cười): Trình bày rõ thế này, phần đúng vẫn được điểm.
+CẢNH: cổng trường
+CÓ: Nam (cười); Khánh (cười); Vy (cười)
+KỂ: Ra khỏi phòng thi, ba đứa đứng dưới gốc phượng thở phào.
+Khánh (cười): Tớ không giỏi nhất lớp, nhưng bài này là của tớ.
+Vy (cười): Thế là hơn điểm cao mà cứ lo bị phát hiện rồi.
+Nam (thương): Tờ giấy nháp ba ô của Vy cứu tớ thật đấy.
+Vy (cười): Không phải giấy cứu, là tối qua cậu chịu ngồi ôn.
+Nam (cười): Tối nay tớ ngủ sớm, mai đầu óc mới tỉnh được.
+Khánh (cười): Tớ cũng thế, phao bỏ rồi thì ngủ ngon hơn hẳn.
+Khánh (ngơ): Tuần sau thi văn, ba đứa lại ôn kiểu ba ô nhé?
+Nam (cười): Ừ, nhưng lần này tớ giảng phần mở bài cho.
+KẾT: Điểm thật của mình mới ngủ ngon | Giấy nháp tốt nhất là tờ giấy mình tự viết trước giờ thi
