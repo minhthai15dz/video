@@ -1,0 +1,60 @@
+# THỜI LƯỢNG: 120
+TÊN: Xóm trọ thu tiền bằng tên - Tập 5: CHỦ NHÀ MỚI
+VAI: An = An giao hàng; Vy = Vy điều dưỡng; Huy = Huy thợ điện; Bà Mận = Bà Mận chủ trọ; Nhi = Nhi áo vàng; Ông Lộc = Ông Lộc trong gương; Khâu Miệng = Khâu Miệng; Bà Đếm Bóng = Bà Đếm Bóng; Chó Giấy = Chó Giấy
+NGƯỜI KỂ: giọng Minh Đức
+NHẠC: tat
+KHUNG: XÓM TRỌ THU TIỀN BẰNG TÊN | TẬP 5
+
+
+CẢNH: Phòng giữ sổ
+CÓ: An (lạnh, cầm điện thoại); Vy (lạnh, cầm đèn pin); Khâu Miệng (lạnh, cầm kẹp sắt); Chó Giấy (rình rập)
+An (lạnh, đưa tay, cầm con dấu đỏ)
+KỂ: An chỉ có một cơ hội.
+KỂ: Khi con dấu bị giằng khỏi kẹp, Khâu Miệng buộc phải chọn: để mất cuốn sổ, hoặc dùng chính bàn tay mà nó luôn giấu kín.
+
+CẢNH: Phòng giữ sổ
+CÓ: An (lạnh, cầm điện thoại); Vy (lạnh, cầm đèn pin); Khâu Miệng (lạnh, cầm kẹp sắt)
+Khâu Miệng (lạnh, đóng dấu, cầm con dấu đỏ)
+KỂ: Quy tắc không quan tâm ai mạnh hơn, ai là quỷ hay ai bị ép.
+KỂ: Nó chỉ nhận bàn tay vừa đóng dấu.
+KỂ: Lần đầu tiên, kẻ thu nợ trở thành người bị giữ.
+An (bình thường): Sổ nhận bàn tay đóng dấu.
+An (bình thường): Ông vừa tự nhận nhà.
+Khâu Miệng (lạnh): Ngươi vẫn chưa ra khỏi đây!
+
+CẢNH: Phòng giữ sổ
+CÓ: Bà Mận (buồn, cầm sổ đỏ); Khâu Miệng (lạnh, cầm kẹp sắt); Ông Lộc (buồn, áp tay vào gương)
+Bà Mận (lạnh, châm lửa, cầm sổ đỏ)
+KỂ: Bà Mận đã chờ quá lâu để sửa một lời đồng ý.
+KỂ: Lần này bà hiểu rõ cái giá, và người phải trả không còn là những người thuê trọ không biết chuyện.
+Bà Mận (buồn): Tôi đã trả bằng tên của người khác quá lâu rồi.
+Ông Lộc (buồn): Mở cổng.
+Ông Lộc (buồn): Đừng đợi tôi.
+
+CẢNH: Hành lang mất tên
+CÓ: An (lạnh, cầm điện thoại); Vy (lạnh, cầm đèn pin); Huy (cười, cầm hai quả trứng); Bà Đếm Bóng (đếm bóng)
+KỂ: Tên trở lại trước, rồi ký ức mới trở lại theo.
+KỂ: Vy nhớ những buổi Huy sửa quạt.
+KỂ: Bà Mận nhớ người từng giúp mình chuyển tủ.
+KỂ: Xóm trọ dần có người trở lại.
+Huy (bình thường): Trần Minh Huy.
+Huy (bình thường): Tao nhớ rồi.
+Huy (bình thường): Tao vẫn nhớ!
+
+CẢNH: Cổng xóm trọ
+CÓ: An (lạnh, cầm điện thoại); Huy (cười, cầm hai quả trứng); Khâu Miệng (lạnh, cầm kẹp sắt); Ông Lộc (buồn, áp tay vào gương)
+KỂ: Giọng Huy trong loa vẫn hoàn hảo.
+KỂ: Nhưng bàn tay đang kéo An có vết chai của người sửa điện.
+KỂ: Sau tất cả, cậu nhận ra bạn mình bằng một điều rất nhỏ.
+Khâu Miệng (lạnh): An ơi, kéo tao với!
+Huy (bình thường): Tao ở đây.
+Huy (mừng, chạy): Đi thôi.
+
+CẢNH: Cổng xóm trọ
+CÓ: An (lạnh, cầm điện thoại); Vy (lạnh, cầm đèn pin); Huy (cười, cầm hai quả trứng); Nhi (buồn, cầm thỏ vải)
+KỂ: Không ai kể hết chuyện đêm ấy trong buổi sáng đầu tiên.
+KỂ: Họ kiểm tra tên nhau, đếm đủ người rồi ngồi xuống cạnh nhau.
+KỂ: Cánh cửa cuối hành lang vẫn đóng.
+Huy (bình thường): Hai quả trứng.
+Huy (bình thường): Mày vẫn chưa trả nhé.
+KẾT: Chủ nhà mới: Khâu Miệng | HẾT BỘ

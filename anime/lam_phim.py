@@ -29,6 +29,15 @@ def giong(job, tam):
         if not kb['loi']: raise RuntimeError('Kịch bản chưa có câu nào để đọc. Hãy xem kịch bản mẫu.')
         G, kt = D.doc_giong(kb['loi'], tam)
         if kb['kieu'] == 'ke': G = [nhanh(x, 1.08, D.SR) for x in G]
+        target = re.search(r'^# THỜI LƯỢNG:\s*(\d+)\s*$', job['script'], re.M)
+        if target:
+            seconds = int(target[1])
+            original = [round(len(x) / D.SR, 3) for x in G]
+            total = pg.evaluate('d=>dungKB(kb,d).T', original)
+            factor = sum(original) / (seconds - total + sum(original))
+            if not .65 <= factor <= 1.45: raise RuntimeError(f'Cần sửa độ dài kịch bản: giọng đọc phải đổi tốc độ {factor:.2f} lần để đạt {seconds} giây.')
+            G = [nhanh(x, factor, D.SR) for x in G]
+            log(f'Căn phim {total:.1f}s về khoảng {seconds}s, tốc độ đọc {factor:.2f} lần')
         dai = [round(len(x) / D.SR, 3) for x in G]; tl = pg.evaluate("d=>{const t=dungKB(kb,d);return{T:t.T,noi:t.noi,am:t.am,shots:t.shots.map(s=>({t0:s.t0,t1:s.t1,co:s.co})),canh:t.canh.map(c=>({t0:c.t0,t1:c.t1,amb:c.amb}))}}", dai)
         w, env = D.tron_tieng(tl, G, job.get('nhac') or kb['nhac'], float(job.get('nhac_vol', 50)), tam)
         subprocess.run([FF, '-v', 'error', '-y', '-i', w, '-af', 'loudnorm=I=-15:TP=-1.5', '-ar', '44100', '-c:a', 'aac', '-b:a', '160k', f'{tam}/tieng.m4a'], check=True)

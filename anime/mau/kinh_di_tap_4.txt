@@ -1,0 +1,67 @@
+# THỜI LƯỢNG: 120
+TÊN: Xóm trọ thu tiền bằng tên - Tập 4: ĐỔI MỘT NGƯỜI LẤY CẢ XÓM
+VAI: An = An giao hàng; Vy = Vy điều dưỡng; Huy = Huy thợ điện; Bà Mận = Bà Mận chủ trọ; Nhi = Nhi áo vàng; Ông Lộc = Ông Lộc trong gương; Khâu Miệng = Khâu Miệng; Bà Đếm Bóng = Bà Đếm Bóng; Chó Giấy = Chó Giấy
+NGƯỜI KỂ: giọng Minh Đức
+NHẠC: tat
+KHUNG: XÓM TRỌ THU TIỀN BẰNG TÊN | TẬP 4
+
+
+CẢNH: Hành lang mất tên
+CÓ: An (lạnh, cầm điện thoại); Vy (lạnh, cầm đèn pin); Huy (cười, cầm hai quả trứng); Nhi (buồn, cầm thỏ vải)
+KỂ: Huy không biết mình đã ở sau cánh cửa bao lâu.
+KỂ: Ở đó không có sáng và tối.
+KỂ: Cậu chỉ đánh dấu thời gian bằng những điều về bản thân đang quên mất.
+Huy (bình thường): An!
+Huy (bình thường): Tao vẫn nhớ tên tao!
+Huy (bình thường): Nhưng mỗi lần ngủ dậy, tao quên một chữ.
+Huy (bình thường): Tao sợ lần tới không biết mình là ai nữa.
+An (bình thường): Đừng ngủ.
+An (bình thường): Cứ nói chuyện với tao.
+
+CẢNH: Phòng giữ sổ
+CÓ: An (lạnh, cầm điện thoại); Vy (lạnh, cầm đèn pin); Khâu Miệng (lạnh, cầm kẹp sắt)
+KỂ: Lời đề nghị nghe giống một lối thoát.
+KỂ: Nhưng Khâu Miệng chỉ nói ai được đi, không nói người ở lại sẽ trở thành gì.
+KỂ: An không muốn lặp lại sai lầm của bà Mận.
+Khâu Miệng (lạnh): Làm chủ sổ.
+Khâu Miệng (lạnh): Ta trả bạn ngươi.
+Khâu Miệng (lạnh): Những người khác cũng được đi.
+An (bình thường): Còn tôi?
+Khâu Miệng (lạnh): Người giữ nhà thì phải ở nhà.
+
+CẢNH: Phòng giữ sổ
+CÓ: An (lạnh, cầm điện thoại); Vy (lạnh, cầm đèn pin); Bà Mận (buồn, cầm sổ đỏ)
+Bà Mận (buồn, lật sổ, cầm sổ đỏ)
+KỂ: Lời cảnh báo của ông Lộc được xác nhận bằng chữ thật trên giấy.
+KỂ: Đốt sổ không giết người thuê.
+KỂ: Nó giải phóng họ, nhưng khóa người mang dấu nhận chủ lại.
+
+CẢNH: Phòng giữ sổ
+CÓ: An (lạnh, cầm điện thoại); Vy (lạnh, cầm đèn pin); Nhi (buồn, cầm thỏ vải); Khâu Miệng (lạnh, cầm kẹp sắt)
+KỂ: An nhìn ra điều mình đã bỏ qua từ đầu: kẻ ra lệnh cho tất cả lại luôn dùng kẹp khi chạm con dấu.
+KỂ: Nó hiểu quy tắc và sợ quy tắc ấy.
+An (bình thường): Sao ông không tự đóng dấu?
+Khâu Miệng (lạnh): Vì ta là người thu.
+Khâu Miệng (lạnh): Không phải người ở.
+Nhi (bình thường): Ông ấy chỉ cầm bằng cái kẹp.
+Nhi (bình thường): Lần nào cũng thế.
+
+CẢNH: Phòng giữ sổ
+CÓ: An (lạnh, cầm điện thoại); Vy (lạnh, cầm đèn pin); Bà Mận (buồn, cầm sổ đỏ); Nhi (buồn, cầm thỏ vải)
+KỂ: Vy chưa biết toàn bộ kế hoạch.
+KỂ: Cô chỉ biết An cần một người giữ Nhi an toàn, một người sẵn sàng châm lửa và một bằng chứng nếu cậu thất bại.
+An (lạnh, xem điện thoại): Quay lại.
+An (bình thường): Có chuyện gì cũng đừng tắt.
+Vy (lạnh): Cậu nghĩ được cách rồi?
+An (bình thường): Tôi nghĩ nó sợ mất cuốn sổ hơn sợ chúng ta.
+
+CẢNH: Phòng giữ sổ
+CÓ: An (lạnh, cầm điện thoại); Vy (lạnh, cầm đèn pin); Khâu Miệng (lạnh, cầm kẹp sắt)
+KỂ: An đưa tay ra như người đã chấp nhận mất mọi thứ.
+KỂ: Dưới bàn, con chó giấy vẫn lần theo mùi mực.
+KỂ: Lần này, chính thứ săn họ sẽ tạo ra cơ hội.
+An (bình thường): Được.
+An (buồn, đưa tay): Tôi ở lại.
+An (bình thường): Mở cửa cho Huy trước.
+Khâu Miệng (lạnh): Bàn tay phải.
+KẾT: Xóm trọ thu tiền bằng tên | Xem tiếp tập 5
