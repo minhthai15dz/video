@@ -75,6 +75,12 @@ const KHO = [
     ['doi_truong_quan_thuc', 'Đội trưởng quản thúc', { ao: '#23283a', quan: '#1c2029', toc: 'nam', mau: '#2a2320', do: 'vestmo', so: '#8a94a6', giay: '#17171c' }, 'lanh'],
     ['bao_ve_kho', 'Bảo vệ kho', { ao: '#2f4a5a', quan: '#26303a', toc: 'mu', do: 'nut', giay: '#2b2b2b' }, 'cuoi'],
   ]],
+  ['THANH MAI TRÚC MÃ', [
+    ['co_gai_hang_xom', 'Cô gái hàng xóm', { nu: 1, ao: '#f7c1d3', vay: '#e0607a', toc: 'dai', mau: '#3b2a24', do: 'dam', xoe: 1, giay: '#fff' }, 'cuoi'],
+    ['chang_trai_hang_xom', 'Chàng trai hàng xóm', { ao: '#2f8f7a', quan: '#3a4a5a', toc: 'nam', mau: '#2a2320', do: 'hoodie', giay: '#f4f4f0' }, 'cuoi'],
+    ['ba_hang_xom', 'Bà hàng xóm', { nu: 1, da: '#fbe9d6', ao: '#5f7fa8', quan: '#3a3340', toc: 'bui', mau: '#c9c2b8', do: 'hoa', giay: '#7a4a2a' }, 'cuoi'],
+    ['ban_than_nu', 'Bạn thân nữ', { nu: 1, ao: '#f2c14e', quan: '#4f6fa3', toc: 'bob', mau: '#2b2226', do: 'hoodie', giay: '#f4f4f0' }, 'cuoi'],
+  ]],
   ['CỔ TRANG · XUYÊN KHÔNG', [
     ['hoang_de', 'Hoàng đế', { ao: '#e8b42e', vay: '#e8b42e', vien: '#a8201e', toc: 'vua', do: 'bao', theu: '#a8201e', ria: '#1d1816', rau2: 1 }, 'lanh'],
     ['hoang_hau', 'Hoàng hậu', { nu: 1, son: '#b3162a', ao: '#b01f2e', vay: '#b01f2e', vien: '#e8b42e', toc: 'phuong', do: 'bao', theu: '#e8b42e' }, 'vua'],
