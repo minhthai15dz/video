@@ -27,7 +27,7 @@
     L.hop(-.18,-.08,-.025,.18,.28,.025,'#792539');
     mpA(L,-.17,-.07,-.027,.17,.27,A(g=>{g.fillStyle='#792539';g.fillRect(0,0,256,256);g.strokeStyle='#d6b36b';g.lineWidth=7;g.strokeRect(18,18,220,220);g.fillStyle='#f4dfb2';g.font='900 40px T';g.fillText('SỔ TRỌ',128,65);g.font='700 31px T';g.fillText('GIỮ TÊN',128,111);g.strokeStyle='#e9c998';for(let i=0;i<4;i++){g.beginPath();g.moveTo(45,145+i*21);g.lineTo(212-i*13,145+i*21);g.stroke();}}));
   });
-  vat('kdi_dau','con dấu đỏ',['dấu nhận chủ'],'mot',L=>{L.hop(-.07,-.025,-.055,.07,.025,.055,'#a22c38');L.mem(0,.09,0,.042,.09,.042,'#66452f',0,1);});
+  vat('kdi_dau','con dấu đỏ',['dấu đỏ','dấu nhận chủ'],'mot',L=>{L.hop(-.07,-.025,-.055,.07,.025,.055,'#a22c38');L.mem(0,.09,0,.042,.09,.042,'#66452f',0,1);});
   vat('kdi_khan','khăn viết chữ',['khăn mực'],'mot',(L,A)=>{L.hop(-.15,-.10,-.012,.15,.22,.012,'#d7c9a6');mpA(L,-.15,-.10,-.014,.15,.22,A(g=>{g.fillStyle='#d7c9a6';g.fillRect(0,0,256,256);g.fillStyle='#382c39';g.font='900 38px T';g.fillText('MỰC ĐEN',128,90);g.fillText('ĐI THEO',128,155);}));});
   vat('kdi_den','đèn pin',['cây đèn pin'],'mot',L=>{L.hop(-.035,-.05,-.035,.035,.20,.035,'#404951');L.mem(0,.22,0,.065,.045,.065,'#d6bc67',0,1);});
   vat('kdi_kep','kẹp sắt',['kẹp kim loại'],'mot',L=>{L.hop(-.085,-.05,-.03,.085,.01,.03,'#8a949e');for(const x of[-.055,.055])L.hop(x-.012,0,-.012,x+.012,.16,.012,'#bac3cb');L.hop(-.068,.145,-.012,.068,.17,.012,'#bac3cb');});
