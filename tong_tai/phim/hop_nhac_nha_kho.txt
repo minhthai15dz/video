@@ -1,0 +1,70 @@
+TÊN: Hộp Nhạc Trong Nhà Kho Cũ
+NHẠC: tram_lang
+VAI: Linh = nhân viên lưu trữ; Khang = đội trưởng quản thúc; Đức = bảo vệ kho; Bóng = thực thể bóng
+# Hư cấu kinh dị/SCP. Dọc 9:16, nhạc trầm lắng. Trao đồ: đèn pin, hồ sơ quản thúc, hộp nhạc.
+
+CẢNH: phòng họp
+CÓ: Linh (lo); Khang (nghiêm)
+KỂ: Đêm đầu tiên trực kho, Linh được giao một hồ sơ đen không ghi tên vật thể.
+CẦM: Khang | hồ sơ quản thúc | VT-404
+Khang (nghiêm): Vật thể VT-404 là hộp nhạc trong nhà kho cũ, tuyệt đối không nghe một mình.
+Linh (lo): Nghe một mình thì sao ạ? Hộp nhạc cũ thôi mà anh.
+Khang (lạnh): Nghe hết bài của nó, em sẽ quên tên một người thân nhất.
+Linh (sốc): Quên tên người thân... chỉ vì một bài nhạc sao ạ?
+TRAO: Khang -> Linh | hồ sơ quản thúc | 2.4
+Khang (nghiêm): Hồ sơ ghi rõ: hộp tự phát lúc nửa đêm, dù không ai lên dây.
+Linh (ngơ): Vậy sao không khóa nó trong két sắt cho xong ạ?
+Khang (lo): Khóa rồi. Sáng hôm sau nó lại nằm trên bàn trực, vẫn đang hát.
+CẦM: Linh | đèn pin | TRỰC ĐÊM
+Linh (nghiêm): Em trực cùng anh Đức bảo vệ, hai người chắc không sao đâu.
+Khang (nghiêm): Nhớ kỹ: nhạc dừng giữa chừng thì gọi anh ngay, đừng tự mở hộp.
+CẢNH: nhà kho hoang
+CÓ: Linh (lo); Đức (cười)
+KỂ: Nhà kho cũ tối om, Linh và Đức đi kiểm tra từng dãy kệ phủ bụi.
+TRAO: Linh -> Đức | đèn pin | 2.4
+Đức (cười): Đèn pin này sáng ghê. Kho này anh trực mười năm, chưa thấy ma bao giờ.
+Linh (lo): Hồ sơ nói hộp nhạc chỉ hát khi có người trực đêm đầu tiên.
+Đức (ngơ): Vậy tối nay nó hát là vì em mới tới hả Linh?
+Linh (lo): Anh đừng nói chữ đó ở đây, em đang nổi da gà rồi.
+Đức (ngơ): Ủa, em nghe tiếng gì không? Như tiếng hộp nhạc ở cuối kho.
+Linh (sốc): Nửa đêm rồi... Nó tự phát thật kìa anh Đức!
+KỂ: Cuối dãy kệ, một hộp nhạc gỗ đang quay, nốt nhạc vang đều trong bóng tối.
+Đức (lo): Anh không chạm vào nó đâu. Mười năm nay nó chưa hát lần nào.
+Linh (nghiêm): Hồ sơ nói nghe hết bài mới nguy hiểm, mình bịt tai lại đi anh.
+Đức (sốc): Linh ơi... con gái anh tên gì? Sao anh nhớ không ra nữa?
+Linh (sốc): Anh Đức! Anh vừa kể bé Na học lớp ba mà!
+Đức (khóc): Na... đúng rồi, bé Na. Sao đầu anh trống rỗng vậy nè?
+VÀO: Bóng
+Bóng (lạnh): Bài hát chưa hết. Người nghe đã bắt đầu quên rồi.
+Linh (sốc): Ai đó? Anh Đức, có người đứng sau kệ kìa!
+Bóng (thương): Ta là Bóng, người giữ hộp nhạc này suốt một trăm năm.
+Đức (lo): Ma thật hả trời? Linh, chạy ra cửa gọi đội trưởng đi!
+Linh (nghiêm): Khoan anh. Bóng ơi, sao hộp nhạc lại lấy ký ức của người nghe?
+Bóng (khóc): Vì bài hát thiếu nốt cuối. Nó mượn ký ức để hát tiếp.
+CẦM: Bóng | hộp nhạc | VT-404
+Bóng (thương): Ta giữ hộp, chờ một người nghe trọn bài mà không quên ai.
+Linh (ngơ): Nghe trọn bài thì hộp dừng lại, anh Đức nhớ lại được không?
+Bóng (lạnh): Nếu có người hát nốt cuối thay hộp, ký ức sẽ trở về.
+Đức (lo): Nhưng ai biết nốt cuối là nốt gì? Hồ sơ có ghi không Linh?
+Linh (nghiêm): Hồ sơ chỉ ghi quy tắc cũ. Em sẽ viết quy tắc mới ngay bây giờ.
+TRAO: Bóng -> Linh | hộp nhạc | 2.6
+Bóng (thương): Cầm lấy. Đừng nghe một mình, hãy gọi tên người thân thật to.
+Linh (nghiêm): Anh Đức, gọi tên bé Na cùng em. Em gọi tên mẹ em.
+Đức (khóc): Bé Na! Ba nhớ con rồi, bé Na của ba!
+Linh (khóc): Mẹ ơi! Con là Linh, con không quên mẹ đâu!
+KỂ: Linh ngân nga một nốt cuối tự chế, hộp nhạc chậm dần rồi dừng hẳn.
+Bóng (cười): Nốt cuối... Một trăm năm rồi ta mới nghe lại.
+Đức (cười): Anh nhớ hết rồi Linh ơi! Bé Na, vợ anh, nhớ hết rồi!
+Linh (cười): Hộp dừng rồi. Từ nay không ai trực kho một mình nữa.
+Bóng (thương): Cảm ơn hai người. Ta được nghỉ rồi, hộp nhạc giao cho các ngươi.
+Linh (cười): Bóng nghỉ đi. Mỗi năm bọn em sẽ nghe cùng nó một lần.
+Đức (cười): Anh mang bé Na tới nghe luôn, cho nó biết hộp nhạc ngoan rồi.
+CẢNH: phòng họp
+CÓ: Linh (cười); Khang (ngơ)
+KỂ: Sáng hôm sau, Linh nộp lại hồ sơ với một trang quy tắc mới viết tay.
+TRAO: Linh -> Khang | hồ sơ quản thúc | 2.4
+Khang (ngơ): Quy tắc mới: mỗi năm một lần, hai người cùng nghe hộp nhạc?
+Linh (cười): Nghe cùng nhau, gọi tên người thân, hát nốt cuối thay hộp ạ.
+Khang (cười): Vậy là VT-404 không còn nguy hiểm nữa. Em làm tốt lắm Linh.
+Linh (nghiêm): Nó không ác đâu anh. Nó chỉ chờ người nghe trọn bài cùng nó.
+KẾT: Đừng nghe một mình trong bóng tối | Có người bên cạnh, ma cũng thành bạn
