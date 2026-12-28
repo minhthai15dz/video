@@ -88,6 +88,12 @@ const KHO = [
     ['co_giao', 'Cô giáo', { nu: 1, ao: '#7a3a5a', vay: '#5a2a44', toc: 'bui', mau: '#3b2a24', do: 'nut', kinh: 1, giay: '#17171c' }, 'cuoi'],
     ['thay_giao', 'Thầy giáo', { ao: '#33414f', quan: '#26303a', toc: 'nam', mau: '#2a2320', do: 'nut', kinh: 1, giay: '#17171c' }, 'n'],
   ]],
+  ['GIỚI THIỆU TRUYỆN · TIỆM SÁCH', [
+    ['nhan_vien_tiem_sach', 'Nhân viên tiệm sách', { nu: 1, ao: '#2f8f7a', vay: '#25705e', toc: 'bob', mau: '#3b2a24', do: 'nut', kinh: 1, giay: '#3a3340' }, 'cuoi'],
+    ['khach_tre_nu', 'Khách trẻ đọc truyện nữ', { nu: 1, ao: '#f2c14e', quan: '#4f6fa3', toc: 'duoi', mau: '#3b2a24', do: 'hoodie', balo: '#e0607a', giay: '#f4f4f0' }, 'cuoi'],
+    ['khach_tre_nam', 'Khách trẻ đọc truyện nam', { ao: '#3f6f8f', quan: '#3a3f4a', toc: 'nam', mau: '#2a2320', do: 'hoodie', balo: '#2f62b0', giay: '#f4f4f0' }, 'cuoi'],
+    ['khach_doc_truyen', 'Khách đọc truyện', { ao: '#8fa3b8', quan: '#4a5160', toc: 'cua', mau: '#1d1816', do: 'nut', giay: '#17171c' }, 'cuoi'],
+  ]],
   ['CỔ TRANG · XUYÊN KHÔNG', [
     ['hoang_de', 'Hoàng đế', { ao: '#e8b42e', vay: '#e8b42e', vien: '#a8201e', toc: 'vua', do: 'bao', theu: '#a8201e', ria: '#1d1816', rau2: 1 }, 'lanh'],
     ['hoang_hau', 'Hoàng hậu', { nu: 1, son: '#b3162a', ao: '#b01f2e', vay: '#b01f2e', vien: '#e8b42e', toc: 'phuong', do: 'bao', theu: '#e8b42e' }, 'vua'],
