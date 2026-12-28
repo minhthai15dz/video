@@ -1,5 +1,5 @@
 TÊN: Robot Sắp Bị Xóa Ký Ức
-NHẠC: tat
+NHẠC: nhe_nhang
 VAI: Rô = robot; Lan = kỹ sư trẻ; Tuấn Anh = kỹ thuật viên; Cô Hà = thủ thư
 # Hư cấu khoa học viễn tưởng. Dọc 9:16, không nhạc nền. Trao đồ: giấy tờ, thẻ nhớ, cuốn sách.
 
