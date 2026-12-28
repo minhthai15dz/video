@@ -18,7 +18,7 @@ const DUNG = { biet_thu_trong: [660, 1760, 1080, .82], cong_biet_thu_mua: [640, 
 const CHU_NEN = { // bảng hiệu tiếng Việt vẽ đè chữ nước ngoài sẵn trên hình nền: [chữ, x, y, rộng, cao, nền bảng, màu chữ, màu viền] theo hệ 2420x1351
   'cu/lop_hoc': ['Lớp học', 1075, 300, 430, 175, '#124f36', '#ffffff', null],
   'cu/cong_dai_hoc': ['TRƯỜNG HỌC', 985, 122, 450, 132, '#f7ecd2', '#4a2c14', '#8a6a3b'],
-  'cu/thu_vien': ['THƯ VIỆN', 1015, 245, 400, 145, '#144d33', '#f7ecd2', '#c9a44a'] };
+  'cu/thu_vien': ['THƯ VIỆN', 1005, 210, 420, 158, '#144d33', '#f7ecd2', '#c9a44a'] };
 function veChuNen(nen) { const q = CHU_NEN[nen]; if (!q) return; const [chu, x, y, w, h, bg, fg, bd] = q; G.fillStyle = bg; G.beginPath(); G.roundRect(x, y, w, h, 14); G.fill(); if (bd) { G.strokeStyle = bd; G.lineWidth = 7; G.stroke(); } let co_ = Math.min(76, h * .52); G.font = CHU(co_); co_ *= Math.min(1, w * .88 / G.measureText(chu).width); vien(G, chu, x + w / 2, y + h / 2 + 2, co_, fg, .1); }
 const TOI = { cong_biet_thu_mua: .3, cua_khach_san: .16, ham_xe: .2, nha_kho_hoang: .24, nha_lao_co: .22, 'cu/san_thuong': .28 };
 const TIENG = { cong_biet_thu_mua: 'mua', cua_khach_san: 'pho', 'cu/pho_viet': 'pho', pho_co: 'que', ngu_hoa_vien: 'que', dao_quan: 'que', 'cu/nha_que': 'que', 'cu/lang_que': 'que', 'cu/ruong_lua': 'que', 'cu/cho': 'pho', 'cu/cho_dem': 'pho', 'cu/pho_dai': 'pho', 'cu/pho_dai_ngay': 'pho', 'cu/cong_dai_hoc': 'que', 'cu/phong_tro_dai_dem': 'dem', 'cu/san_thuong': 'dem' };
@@ -106,7 +106,7 @@ function doc(s) { // kịch bản chữ -> danh sách cảnh
     else if (m = l.match(/^VAI\s*:\s*(.+)/i)) m[1].split(';').forEach(p => { const [a, b = a] = p.split('=').map(x => x.trim()); if (!a) return; const gi = b.match(/giọng\s+([^,]+)/i), k = maVai(b.replace(/,?\s*giọng.*/i, '')); if (!k) kb.bao.push(`Dòng ${n + 1}: chưa có kiểu nhân vật "${b}"`); vai[a] = k || 'tro_ly'; if (gi) giong[a] = gi[1].trim(); });
     else if (m = l.match(/^CẢNH\s*:\s*(.+)/i)) { const q = maNoi(m[1]); if (!q) kb.bao.push(`Dòng ${n + 1}: chưa có bối cảnh "${m[1]}"`); c = { nen: q || 'biet_thu_trong', muc: cho, vai: { ...vai }, co: {} }; cho = []; kb.canh.push(c); }
     else if (m = l.match(/^CÓ\s*:\s*(.+)/i)) m[1].split(/;|,(?![^(]*\))/).forEach(p => { const z = p.match(/^\s*([^(]+?)\s*(?:\((.+)\))?\s*$/); if (z && c) { c.co[tim(z[1])] = ngoac(z[2]); c.vai[z[1].trim()] = vai[z[1].trim()]; } });
-    else if (m = l.match(/^(CẦM|TRAO|ĐẶT|CẤT)\s*:\s*(.+)/i)) { // trao nhận đồ vật: CẦM: Tên | vật | chữ ; TRAO: A -> B | vật | giây | chữ ; ĐẶT: Tên | vật
+    else if (m = l.match(/^(CẦM|TRAO|ĐẶT|CẤT|MỞ|ĐÓNG)\s*:\s*(.+)/i)) { // trao nhận đồ vật: CẦM: Tên | vật | chữ ; TRAO: A -> B | vật | giây | chữ ; ĐẶT/CẤT/MỞ/ĐÓNG: Tên | vật
       const ph = m[2].split('|').map(x => x.trim()), lenh = bo(m[1]).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd');
       if (kb.kieu === 'ke') kb.bao.push(`Dòng ${n + 1}: lệnh ${m[1].toUpperCase()} chỉ dùng ở kiểu thoại nhiều vai`);
       const vat = maDo(ph[1] || ''); if (!vat) kb.bao.push(`Dòng ${n + 1}: chưa có đồ vật "${ph[1] || ''}" (có: ${TEN_DO.join(', ')})`);
@@ -118,6 +118,10 @@ function doc(s) { // kịch bản chữ -> danh sách cảnh
           if (vat && camDo[vat] !== tu) kb.bao.push(`Dòng ${n + 1}: ${tu} chưa cầm ${vat}${camDo[vat] ? ` (đang ở tay ${camDo[vat]})` : ''}, thêm dòng CẦM trước`);
           if (vat) camDo[vat] = den;
           them({ k: 'trao', ai: tu, nhan: den, vat, chu, dai: Math.max(1.2, Math.min(4, giay || 2.2)) }); } }
+      else if (lenh === 'mo' || lenh === 'dong') { const ai = tim(ph[0]), moi_ = lenh === 'mo' ? MO_DO[vat] : DONG_DO[vat];
+        if (vat && !moi_) kb.bao.push(`Dòng ${n + 1}: ${vat} không ${lenh === 'mo' ? 'mở' : 'đóng'} được`);
+        if (vat && camDo[vat] !== ai) kb.bao.push(`Dòng ${n + 1}: ${ai} chưa cầm ${vat} nên không ${lenh === 'mo' ? 'mở' : 'đóng'} được`);
+        if (vat && moi_) { delete camDo[vat]; camDo[moi_] = ai; them({ k: lenh, ai, vat: moi_, cu: vat }); } }
       else { const ai = tim(ph[0]);
         if (lenh === 'cam') { if (vat && camDo[vat] && camDo[vat] !== ai) kb.bao.push(`Dòng ${n + 1}: ${vat} đang ở tay ${camDo[vat]}, phải TRAO sang ${ai} trước`); if (vat) camDo[vat] = ai; them({ k: 'cam', ai, vat, chu }); }
         else if (lenh === 'cat') { if (vat && camDo[vat] !== ai) kb.bao.push(`Dòng ${n + 1}: ${ai} chưa cầm ${vat} nên không cất được`); if (vat) camDo[vat] = null; them({ k: 'cat', ai, vat }); }
@@ -151,20 +155,21 @@ function dung(kb, dai) { // danh sách cú máy với giờ
       const p = o.ai && P[o.ai], d = o.i !== undefined ? dai[o.i] : 0, sau = c.muc[oi + 1], q = c.muc.slice(0, oi).reverse().find(z => z.k === 'noi' && z.ai !== o.ai);
       if (o.k === 'noi') {
         if (o.e) p.e = o.e; p.cu = o.cu.length ? o.cu : p.nam ? [] : p.cu.includes('quỳ') ? ['quỳ'] : []; p.tg = t; const manh = ['soc', 'gian', 'khoc'].includes(p.e); dem++;
-        const kieu = moi || (dem % 7 === 0 && sl + nam.length > 2) ? 'toan' : p.e === 'soc' || p.e === 'khoc' ? ['can', 'trung'][dem % 2] : ['doi', 'trung', 'doi'][dem % 3]; if (p.e === 'soc') am(t, 'dau', .7); else if (o.cu.includes('chỉ tay')) am(t, 'vut_nhe', 1.2);
+        const kieu = moi || (dem % 7 === 0 && sl + nam.length > 2) ? 'toan' : p.e === 'soc' || p.e === 'khoc' ? ['trung', 'doi'][dem % 2] : ['doi', 'trung', 'doi'][dem % 3]; // đối thoại không khung cận, người còn lại không biến mất if (p.e === 'soc') am(t, 'dau', .7); else if (o.cu.includes('chỉ tay')) am(t, 'vut_nhe', 1.2);
         tl.noi.push({ i: o.i, t: t + .12 }); them(d + .3, { k: 'noi', ai: o.ai, voi: ban(o.ai), i: o.i, kieu, dem }); truoc = o.ai;
       } else if (o.k === 'ke') { tl.noi.push({ i: o.i, t: t + .15 }); them(d + .35, { k: 'ke', ai: o.ai, i: o.i, kieu: 'toan', dem: ++dem }); } // lời kể: khung toàn thấy đủ người, không khung trống
-      else if (o.k === 'mat') { if (o.e) p.e = o.e; p.cu = o.cu; p.tg = t; am(t, 'dau', 1.1); them(1.0, { k: 'mat', ai: o.ai, kieu: 'can', dem: ++dem }); }
+      else if (o.k === 'mat') { if (o.e) p.e = o.e; p.cu = o.cu; p.tg = t; am(t, 'dau', 1.1); them(1.0, { k: 'mat', ai: o.ai, kieu: 'trung', dem: ++dem }); }
       else if (o.k === 'vao') { p.vao = t; p.ra = 1e9; [0, .22, .44, .66].forEach(z => am(t + z, 'buoc', 1.4)); them(1.05, { k: 'vao', ai: o.ai, voi: ban(o.ai), kieu: 'doi', dem: ++dem }); }
       else if (o.k === 'ra') { am(t, 'buoc'); p.ra = t; them(1, { k: 'ra', ai: o.ai, voi: ban(o.ai), kieu: 'doi', dem: ++dem }); }
       else if (o.k === 'tat') { p.e = 'gian'; p.cu = []; P[o.bi].cu = []; am(t + .1, 'vut', 1.2); am(t + .42, 'dau', 1.5); am(t + .42, 'chot', .8); P[o.bi].e = 'soc'; them(1.45, { k: 'tat', ai: o.ai, voi: o.bi, kieu: 'doi', dem: ++dem }); P[o.bi].e = 'khoc'; P[o.bi].do_ = 1; truoc = o.bi; }
-      else if (o.k === 'cam' && o.vat) { const cu_ = doVat[o.vat]; doVat[o.vat] = { ma: o.vat, chu: o.chu || cu_?.chu, ai: o.ai }; if (cu_ && !cu_.ai) { am(t + .3, 'bup', .8); them(.9, { k: 'cam', ai: o.ai, voi: ban(o.ai), kieu: 'doi', dem: ++dem }); } }
-      else if (o.k === 'dat' && o.vat) { doVat[o.vat] = { ma: o.vat, chu: o.chu || doVat[o.vat]?.chu, ai: null, x: P[o.ai].x + (P[o.ai].x < giua ? 185 : -185) * cs, y: V[2] }; am(t + .45, 'bup', .9); them(.9, { k: 'dat', ai: o.ai, voi: ban(o.ai), kieu: 'doi', dem: ++dem }); }
+      else if (o.k === 'cam' && o.vat) { const cu_ = doVat[o.vat]; doVat[o.vat] = { ma: o.vat, chu: o.chu || cu_?.chu, ai: o.ai }; am(t + .35, 'bup', .8); them(1.15, { k: 'cam', ai: o.ai, voi: ban(o.ai), vat: o.vat, kieu: 'doi', dem: ++dem }); }
+      else if (o.k === 'dat' && o.vat) { doVat[o.vat] = { ma: o.vat, chu: o.chu || doVat[o.vat]?.chu, ai: null, x: P[o.ai].x + (P[o.ai].x < giua ? 215 : -215) * cs, y: V[2] - 148 * cs }; am(t + .6, 'bup', .9); them(1.2, { k: 'dat', ai: o.ai, voi: ban(o.ai), vat: o.vat, kieu: 'doi', dem: ++dem }); }
+      else if ((o.k === 'mo' || o.k === 'dong') && o.vat) { const cu_ = doVat[o.cu]; delete doVat[o.cu]; doVat[o.vat] = { ma: o.vat, chu: cu_?.chu, ai: o.ai }; am(t + .3, 'vut_nhe', .8); them(1.25, { k: o.k, ai: o.ai, voi: ban(o.ai), vat: o.vat, kieu: 'doi', dem: ++dem }); }
       else if (o.k === 'trao' && o.vat) { am(t + .2, 'vut_nhe', .9); am(t + o.dai * .55, 'bup', 1); them(o.dai, { k: 'trao', ai: o.ai, voi: o.nhan, trao: { ma: o.vat, chu: o.chu || doVat[o.vat]?.chu, tu: o.ai, den: o.nhan }, kieu: 'doi', dem: ++dem }); doVat[o.vat] = { ma: o.vat, chu: o.chu || doVat[o.vat]?.chu, ai: o.nhan }; truoc = o.nhan; }
-      else if (o.k === 'cat' && o.vat) { delete doVat[o.vat]; }
+      else if (o.k === 'cat' && o.vat) { am(t + .4, 'bup', .7); them(1.15, { k: 'cat', ai: o.ai, voi: ban(o.ai), vat: o.vat, kieu: 'doi', dem: ++dem }); delete doVat[o.vat]; }
       else if (o.k === 'chu') { tl.chuCho = o.s; }
       else if (o.k === 'xoay') { am(t, 'vut', 1.3); am(t + .6, 'vut', 1.2); am(t + 1.2, 'vut', 1.3); am(t + 2, 'tram', 1); them(2.3, { k: 'xoay', s: o.s, ma: ten.map(a => P[a]).find(z => z.nam)?.ma || (P[truoc] || P[ten[0]] || { ma: 'tro_ly' }).ma }); }
-      else if (o.k === 'ket') { am(t, 'tram', 1.2); them(2.8, { k: 'ket', s: o.s, ai: tl.cu[tl.cu.length - 1].ai, kieu: 'can', dem: ++dem }); }
+      else if (o.k === 'ket') { am(t, 'tram', 1.2); them(2.8, { k: 'ket', s: o.s, ai: tl.cu[tl.cu.length - 1].ai, voi: ban(tl.cu[tl.cu.length - 1].ai), kieu: 'doi', dem: ++dem }); }
       const cuoi = tl.cu[tl.cu.length - 1]; if (tl.chuCho && o.k !== 'chu') { cuoi.chu = tl.chuCho; am(cuoi.t0 + .25, 'dau', 1); tl.chuCho = null; }
     });
     tl.canh.push({ t0, t1: t, amb: TIENG[c.nen] || 'phong' });
@@ -204,11 +209,11 @@ function dungKe(kb, dai) {
 // ---- vẽ
 const cap = s => ['doi', 'trung'].includes(s.kieu) && s.voi && s.P[s.ai] && s.P[s.voi] && !s.P[s.ai].nam && !s.P[s.voi].nam; // cú đôi: hai người đứng sát lại giữa cảnh
 const XX = (s, a) => { const P = s.P, x = P[a].x; if (!cap(s) || (a !== s.ai && a !== s.voi)) return x; const b = a === s.ai ? s.voi : s.ai, r = (NG ? 200 : 168) * s.cs; return s.giua + (x < P[b].x ? -r : r); };
-const thay = (s, a) => !s.ai || s.kieu === 'toan' ? 1 : s.kieu === 'can' ? a === s.ai : a === s.ai || a === s.voi; // trung/doi giữ hai người trong khung, nhân vật không biến mất giữa câu
+const thay = (s, a) => !s.ai || s.kieu === 'toan' ? 1 : a === s.ai || a === s.voi; // trung/doi giữ hai người trong khung, nhân vật không biến mất giữa câu
 const ANH = {}; const LOP = document.createElement('canvas');
 function quay(s, t) { // chọn khung: tính theo phần người chiếm trong màn hình, để luôn thấy bối cảnh
   const u = t - s.t0, k = u / (s.t1 - s.t0), P = s.P, min = Math.max(W / BW, H / BH) * 1.001; let L = Object.keys(P).filter(a => P[a].vao <= s.t1 && P[a].ra > s.t0), kieu = s.kieu;
-  if (['doi', 'trung'].includes(kieu)) L = [s.ai, s.voi || L.filter(a => a !== s.ai).sort((a, b) => Math.abs(P[a].x - P[s.ai].x) - Math.abs(P[b].x - P[s.ai].x))[0]].filter(Boolean); if (kieu === 'can') L = [s.ai || L[0]].filter(Boolean);
+  if (['doi', 'trung'].includes(kieu)) L = [s.ai, s.voi || L.filter(a => a !== s.ai).sort((a, b) => Math.abs(P[a].x - P[s.ai].x) - Math.abs(P[b].x - P[s.ai].x))[0]].filter(Boolean); if (kieu === 'can') L = [s.ai || L[0], s.voi].filter(Boolean);
   if (!L.length) L = Object.keys(P); const RG = NG || VU, x = L.map(a => XX(s, a)), a = Math.min(...x), b = Math.max(...x), ph = P[s.ai] || P[L[0]], cs = s.cs || .84, cao = 470 * cs, le = (NG ? 340 : 395) * cs, vua = W / (b - a + le); let cx = (a + b) / 2;
   const tl = { toan: RG ? .46 : .32, doi: RG ? .56 : .42, trung: RG ? .66 : .47, can: RG ? .86 : .58 }[kieu] || .5; let z = tl * H / cao, chan = RG ? .86 : .76; if (['toan', 'doi', 'trung'].includes(kieu)) z = Math.min(z, vua); // khung vừa đủ cả người, không cắt mép
   if (kieu === 'toan' && (b - a + le) * Math.max(z, min) > W * 1.05) cx = s.ai && !s.moi && !ph.nam ? XX(s, s.ai) :  tron(a + W / 2 / min - le / 2, b - W / 2 / min + le / 2, mem(k)); // khung dọc mà đông người: lia ngang
@@ -220,7 +225,8 @@ function quay(s, t) { // chọn khung: tính theo phần người chiếm trong 
 }
 function ngvai(g, s, a, t) { // một người trong cú máy
   const p = s.P[a], u = t - s.t0; if (!(s.k === 'ke' && a === s.ai) && (p.vao > t + .001 || p.ra + 1 < t) || !thay(s, a)) return; const lang = s.k !== 'ke1' && s.k !== 'vao' && (s.i === undefined || s.k === 'ke' || s.ai !== a), e = !lang || s.k === 'mat' || s.k === 'tat' ? p.e : p.e === 'cuoi' ? 'n' : p.e === 'soc' ? (s.k === 'ke' ? 'thuong' : t - p.tg > 5 ? 'ngo' : 'soc') : p.e, noi = (s.k === 'noi' && s.ai === a) || (s.k === 'ke1' && p.noi), m = noi ? kep((ENV[Math.floor(t * 60)] || 0) * 1.05) : 0; let d = {}, x = XX(s, a), y = cap(s) ? s.sanY : p.y, cs = cap(s) ? s.cs : p.s;
-  if (noi && !p.cu.filter(q => q !== 'nói').length) d = NOI_TAY[s.dem % 3](t); for (const q of p.cu) d = { ...d, ...CU[q](t - p.tg) }; if (s.trao && (a === s.trao.tu || a === s.trao.den)) d = { ...d, ...CU['đưa tay'](u) }; let di = 0;
+  if (noi && !p.cu.filter(q => q !== 'nói').length) d = NOI_TAY[s.dem % 3](t); for (const q of p.cu) d = { ...d, ...CU[q](t - p.tg) }; if (s.trao && (a === s.trao.tu || a === s.trao.den)) d = { ...d, ...CU['đưa tay'](u) };
+  const cam_ = (s.do || []).filter(z => z.ai === a); if (cam_.length || (s.trao && (a === s.trao.tu || a === s.trao.den)) || (['cam', 'cat', 'dat', 'mo', 'dong'].includes(s.k) && s.ai === a)) { d = { ...d, tayP: taySinhHoat(108, -182, 1) }; if (cam_.length > 1 || cam_.some(z => z.ma === 'sách mở')) d.tayT = taySinhHoat(-108, -182, -1); } let di = 0;
   if (s.k === 'vao' && s.ai === a) { const v = mem(u / .85); x = XX(s, a) + (1 - v) * (p.lat ? 520 : -520); di = v < 1 ? 13 : 0; d = {}; } if (s.k === 'ra' && s.ai === a) { x = XX(s, a) + mem(u) * (p.x > s.giua ? 700 : -700); di = 13; }
   if (s.k === 'tat') { if (a === s.ai) d = u < .3 ? { tayP: [tron(.3, 2.3, mem(u / .3)), .5], nghieng: -.08 } : { tayP: [tron(2.3, 1.1, mem((u - .3) / .12)), tron(.5, .2, mem((u - .3) / .12))], nghieng: tron(-.08, .16, mem((u - .3) / .12)) }; else if (a === s.voi && u > .42) { const v = mem((u - .42) / .12); d = { dau: -.42 * v + .2 * mem((u - .9) / .4), nghieng: -.16 * v, tayP: [.5, 2.3 * v] }; } }
   if (d.rung) x += S_(t * 50) * 3;
@@ -234,14 +240,22 @@ function mua(t) { G.save(); G.strokeStyle = 'rgba(200,220,245,.4)'; G.lineWidth 
 function dau(s, x, y, t, m = '#d3222f', co_ = 92, r = -.05) { if (t < 0) return; const k = tron(2.4, 1, mem(t / .16)); G.save(); G.translate(x, y); G.rotate(r); G.scale(k, k); G.globalAlpha = kep(t / .1); G.font = CHU(co_); let w = G.measureText(s).width + 70; if (w > W * .86) { co_ *= W * .86 / w; G.font = CHU(co_); w = G.measureText(s).width + 70; } G.fillStyle = '#fffdf4'; G.beginPath(); G.roundRect(-w / 2, -co_ * .78, w, co_ * 1.56, 18); G.fill(); G.lineWidth = 12; G.strokeStyle = m; G.stroke(); G.fillStyle = m; G.textAlign = 'center'; G.textBaseline = 'middle'; G.fillText(s, 0, 4); G.restore(); }
 function viem(a) { const q = G.createRadialGradient(W / 2, H * .45, Math.min(W, H) * .35, W / 2, H * .45, Math.hypot(W, H) * .55); q.addColorStop(0, 'rgba(10,8,25,0)'); q.addColorStop(1, `rgba(10,8,25,${a})`); G.fillStyle = q; G.fillRect(0, 0, W, H); }
 function xoay(s, t) { const u = t - s.t0; G.fillStyle = '#1a1046'; G.fillRect(0, 0, W, H); G.save(); G.translate(W / 2, H * .5); G.rotate(u * 2.4); for (let i = 26; i > 0; i--) { const r = i * i * 3.4; G.rotate(.33); G.fillStyle = ['#5b2bd6', '#ff5fa2', '#22c1ee', '#2a1878'][i % 4]; G.beginPath(); G.ellipse(0, 0, r, r * .82, 0, 0, TAU); G.fill(); } G.restore(); const z = tron(1.3, .3, kep(u / (s.dai || 2.3))) * (NG ? .8 : 1.1); nguoi(G, s.ma, { x: W / 2 + S_(u * 5) * 90, y: H * .5 + 230 * z, s: z, e: 'soc', t, bay: 1, xoay: u * 4.4, tayT: [2.3, .3], tayP: [2.3, .3], m: 1 }); const k = nay((u - .3) / .35); if (u > .3) { G.save(); G.translate(W / 2, H * (NG ? .2 : .24)); G.scale(k, k); let cx_ = 130; G.font = CHU(cx_); cx_ *= Math.min(1, W * .84 / G.measureText(s.s).width); vien(G, s.s, 0, 0, cx_, '#ffd93b', 28); G.restore(); } const het = (s.dai || 2.3) - .2; if (u > het) { G.fillStyle = `rgba(255,255,255,${kep((u - het) / .18)})`; G.fillRect(0, 0, W, H); } }
-const CO_DO = { 'điện thoại': .3, 'tiền': .34, 'gói hàng': .37, 'hộp quà': .34, 'giấy tờ': .32, 'cốc nước': .3, 'thuốc': .3 };
-function veDo(s, t) { // đồ vật bám tay người cầm, trao thì bay theo cung giữa hai bàn tay, đặt xuống thì nằm yên tại chỗ
-  if (!s.do) return; const u = t - s.t0, tay = a => { const p = s.P[a]; return [XX(s, a) + (p.lat ? -1 : 1) * 108 * s.cs, (cap(s) ? s.sanY : p.y) - 182 * s.cs]; };
-  const demCam = {}; for (const d of s.do) { if (!DO[d.ma]) continue; let x, y, r = 0; const thu = d.ai ? (demCam[d.ai] = (demCam[d.ai] || 0) + 1) - 1 : 0;
-    if (s.trao && s.trao.ma === d.ma) { const [x1, y1] = tay(s.trao.tu), [x2, y2] = tay(s.trao.den), k = mem((u - .3) / Math.max(.4, s.t1 - s.t0 - .6)); x = tron(x1, x2, k); y = tron(y1, y2, k) - Math.sin(k * Math.PI) * 42 * s.cs; r = Math.sin(k * Math.PI) * .14 * (x2 > x1 ? 1 : -1); }
-    else if (d.ai) { if (!s.P[d.ai] || !thay(s, d.ai) || s.P[d.ai].vao > t || s.P[d.ai].ra < t) continue; [x, y] = tay(d.ai); x += (s.P[d.ai].lat ? 1 : -1) * thu * 95 * s.cs; y += thu * 34 * s.cs + Math.sin(t * 3.2 + x * .01) * 3; }
-    else { x = d.x; y = d.y - 62 * s.cs; G.save(); G.globalAlpha = .25; elip(G, x, d.y + 4, 95 * s.cs, 13 * s.cs, '#000'); G.restore(); }
-    G.save(); G.translate(x, y); G.rotate(r); const z = (CO_DO[d.ma] || .33) * s.cs; G.scale(z, z); DO[d.ma](G, d.chu, u); G.restore(); } }
+const CO_DO = { 'điện thoại': .3, 'tiền': .34, 'gói hàng': .37, 'hộp quà': .34, 'giấy tờ': .32, 'cốc nước': .3, 'thuốc': .3, 'sách mở': .36 };
+const DIEM_CAM = { 'chồng truyện tranh': [10, -62], 'cuốn sách': [14, -52], 'sách mở': [0, -38], 'thẻ mượn sách': [16, -34], 'thẻ dự thi': [16, -34], 'thẻ đen': [16, -34], 'lá thư': [14, -40], 'tờ phao': [12, -48], 'tờ giấy nháp': [12, -52], 'bài thi': [12, -54] }; // lệch tâm đồ so với bàn tay, tay chạm mép dưới đồ
+function veDo(s, t) { // đồ vật bám tay người cầm, trao thì bay giữa hai bàn tay, đặt xuống thì nằm trên bàn
+  if (!s.do) return; const u = t - s.t0, tay = (a, thu = 0) => { const p = s.P[a], dir = (p.lat ? -1 : 1) * (thu ? -1 : 1); return [XX(s, a) + dir * 108 * s.cs, (cap(s) ? s.sanY : p.y) - 182 * s.cs, dir]; };
+  const demCam = {}; for (const d of s.do) { if (!DO[d.ma]) continue; let x, y, r = 0, alpha = 1, zc = 1, banTay = null; const thu = d.ai ? (demCam[d.ai] = (demCam[d.ai] || 0) + 1) - 1 : 0, [ox, oy] = DIEM_CAM[d.ma] || [14, -44];
+    if (s.trao && s.trao.ma === d.ma) { const [x1, y1, d1] = tay(s.trao.tu), [x2, y2, d2] = tay(s.trao.den), k = mem((u - .3) / Math.max(.4, s.t1 - s.t0 - .6)); x = tron(x1 + d1 * ox * s.cs, x2 + d2 * ox * s.cs, k); y = tron(y1, y2, k) + oy * s.cs - Math.sin(k * Math.PI) * 36 * s.cs; r = Math.sin(k * Math.PI) * .12 * (x2 > x1 ? 1 : -1); banTay = k < .5 ? [x1, y1, s.trao.tu] : [x2, y2, s.trao.den]; }
+    else if (d.ai) { if (!s.P[d.ai] || !thay(s, d.ai) || s.P[d.ai].vao > t || s.P[d.ai].ra < t) continue; const [hx, hy, dir] = tay(d.ai, thu); banTay = [hx, hy, d.ai]; x = hx + dir * ox * s.cs; y = hy + oy * s.cs + Math.sin(t * 3.2 + x * .01) * 2;
+      if (s.k === 'cam' && s.vat === d.ma && s.ai === d.ai) { const k = mem(u / .6); y += (1 - k) * 74 * s.cs; alpha = .25 + .75 * k; zc = .78 + .22 * k; }
+      if (s.k === 'cat' && s.vat === d.ma && s.ai === d.ai) { const k = mem((u - .3) / .65); y += k * 84 * s.cs; x += dir * k * 30 * s.cs; alpha = 1 - k; zc = 1 - .3 * k; }
+      if ((s.k === 'mo' || s.k === 'dong') && s.vat === d.ma) zc = .72 + .28 * mem(u / .55); }
+    else { x = d.x; y = d.y - 58 * s.cs;
+      if (s.k === 'dat' && s.vat === d.ma && s.P[s.ai]) { const [hx, hy, dir] = tay(s.ai), k = mem(u / .75); x = tron(hx + dir * ox * s.cs, x, k); y = tron(hy + oy * s.cs, y, k) - Math.sin(k * Math.PI) * 22 * s.cs; }
+      G.save(); G.globalAlpha = .22; elip(G, d.x, s.sanY + 4, 130 * s.cs, 14 * s.cs, '#000'); G.restore();
+      duong(G, `M${d.x - 150 * s.cs} ${d.y}h${300 * s.cs}v${26 * s.cs}h${-300 * s.cs}z`, '#a9743f', 6); duong(G, `M${d.x - 126 * s.cs} ${d.y + 26 * s.cs}v${s.sanY - d.y - 26 * s.cs}M${d.x + 126 * s.cs} ${d.y + 26 * s.cs}v${s.sanY - d.y - 26 * s.cs}`, 0, 13 * s.cs, '#7d5228'); }
+    G.save(); G.globalAlpha = alpha; G.translate(x, y); G.rotate(r); const z = (CO_DO[d.ma] || .33) * s.cs * zc; G.scale(z, z); DO[d.ma](G, d.chu, u); G.restore();
+    if (banTay && alpha > .5) { const c_ = AI[s.P[banTay[2]].ma]; G.save(); G.globalAlpha = alpha; elip(G, banTay[0], banTay[1], 17 * s.cs, 14 * s.cs, c_.gang || c_.da, 4); G.restore(); } } }
 function phude(t) { const p = TL.phude.find(p => t >= p.a && t < p.b + .04); if (!p) return; const k = nay((t - p.a) / .14), co_ = NG ? 60 : VU ? 62 : 72, toi = NG ? 1500 : VU ? 1000 : 940; G.font = CHU(co_); let D = [p.tu]; if (G.measureText(p.tu.join(' ')).width > toi) { let b = 1e9; for (let i = 1; i < p.tu.length; i++) { const z = Math.max(G.measureText(p.tu.slice(0, i).join(' ')).width, G.measureText(p.tu.slice(i).join(' ')).width); if (z < b) { b = z; D = [p.tu.slice(0, i), p.tu.slice(i)]; } } } const tong = p.tu.join(' ').length, n_ = (t - p.a) / (p.b - p.a) * tong; let dem = 0; G.save(); G.translate(W / 2, NG ? 985 : VU ? H - 78 : 1580); if (VU && D.length > 1) G.translate(0, -34); G.scale(.88 + .12 * k, .88 + .12 * k); D.forEach((d, i) => { const y = (i - (D.length - 1) / 2) * co_ * 1.25; let x = -G.measureText(d.join(' ')).width / 2; for (const w of d) { const on = n_ >= dem && n_ < dem + w.length + 1; vien(G, w, x, y, co_, on ? (p.ke ? '#8fe3ff' : '#ffd93b') : '#fff', co_ * .24, DEN, 'left'); x += G.measureText(w + ' ').width; dem += w.length + 1; } }); G.restore(); }
 function ve(t, ng) {
   NG = ng; VU = KB.kieu === 'ke' && !ng ? 1 : 0; W = ng ? 1920 : 1080; H = ng ? 1080 : VU ? 1240 : 1920; try { ve_(t, ng); } finally { if (VU) { const h = 1240; H = 1920; dai(h); } }
