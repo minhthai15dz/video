@@ -69,6 +69,12 @@ const KHO = [
     ['truong_lang', 'Trưởng làng', { da: '#f6dfc6', ao: '#6b4a2f', quan: '#3a3340', toc: 'hoi', mau: '#a9a59d', do: 'nut', ria: '#a9a59d', giay: '#2b2b2b' }, 'n'],
     ['tho_ren', 'Thợ rèn', { ao: '#4a4a55', quan: '#2b2b33', toc: 'cua', do: 'tapde', td: '#8a6a45', bung: 1.15, giay: '#17171c' }, 'n'],
   ]],
+  ['KINH DỊ · SCP', [
+    ['thuc_the_bong', 'Thực thể bóng', { da: '#eef3f8', ao: '#dfe8f2', quan: '#dfe8f2', toc: 'trum', do: 'nut', ma: 1, giay: '#dfe8f2' }, 'lanh'],
+    ['nhan_vien_luu_tru', 'Nhân viên lưu trữ', { nu: 1, ao: '#33414f', quan: '#26303a', toc: 'duoi', mau: '#2b2226', do: 'hoodie', giay: '#f4f4f0' }, 'n'],
+    ['doi_truong_quan_thuc', 'Đội trưởng quản thúc', { ao: '#23283a', quan: '#1c2029', toc: 'nam', mau: '#2a2320', do: 'vestmo', so: '#8a94a6', giay: '#17171c' }, 'lanh'],
+    ['bao_ve_kho', 'Bảo vệ kho', { ao: '#2f4a5a', quan: '#26303a', toc: 'mu', do: 'nut', giay: '#2b2b2b' }, 'cuoi'],
+  ]],
   ['CỔ TRANG · XUYÊN KHÔNG', [
     ['hoang_de', 'Hoàng đế', { ao: '#e8b42e', vay: '#e8b42e', vien: '#a8201e', toc: 'vua', do: 'bao', theu: '#a8201e', ria: '#1d1816', rau2: 1 }, 'lanh'],
     ['hoang_hau', 'Hoàng hậu', { nu: 1, son: '#b3162a', ao: '#b01f2e', vay: '#b01f2e', vien: '#e8b42e', toc: 'phuong', do: 'bao', theu: '#e8b42e' }, 'vua'],
@@ -154,6 +160,7 @@ function aoThem(g, c, bung) { // chạy khi đã cắt theo thân
 nguoi = function (g, ten, p) {
   const c = AI[ten];
   if (c.rong) { veRong(g, c, p); return; }
+  if (c.ma) { veBong(g, c, p); return; }
   _ng(g, ten, { ...p, s: (p.s || 1) * (c.be || c.to || 1) });
 };
 // Rồng con: thân uốn sóng, cánh, sừng, đuôi, vuốt — không ép tay chân người. Gốc ở mặt đất, cao ~470.
@@ -205,6 +212,39 @@ function veRong(g, c, p) {
   if (m >= .12) { const b = 8 + 26 * m; g.beginPath(); g.ellipse(52, 62, 34, b, 0, 0, TAU); g.fillStyle = '#5d1420'; g.fill(); g.lineWidth = 6; g.strokeStyle = DEN; g.stroke(); duong(g, `M30 ${62 - b + 4}l10 20l12 -18zM74 ${62 - b + 4}l8 18l12 -16z`, '#fff', 4); }
   else co(g, 22, e === 'khoc' || e === 'thuong' ? 76 : 58, 52, e === 'khoc' || e === 'thuong' ? 58 : 78, 86, e === 'khoc' || e === 'thuong' ? 76 : 54, 9);
   g.restore();
+  if (p.cam) { g.save(); g.translate(hx, hy); p.cam(g, a); g.restore(); }
+  if (p.camTruoc) { g.save(); g.translate(hx, hy); p.camTruoc(g, a, c); g.restore(); }
+  g.restore();
+}
+
+// Thực thể bóng: thân khăn trắng lượn sóng, mắt đen, tay mờ — không ép chân người. Gốc ở mặt đất, cao ~470, lơ lửng nhẹ.
+function veBong(g, c, p) {
+  const t = p.t || 0, s = (p.s || 1) * 1.02, m = p.m || 0, e = p.e || 'lanh';
+  g.save(); g.translate(p.x, p.y);
+  g.globalAlpha = .3; elip(g, 0, 4, 92 * s, 13 * s, '#000'); g.globalAlpha = 1;
+  g.scale(s * (p.lat ? -1 : 1), s);
+  const troi = Math.sin(t * 1.9) * 12 - 16, song = Math.sin(t * 3.4) * 10;
+  g.globalAlpha = .94;
+  // tay mờ hai bên
+  const tp = p.tayP || [.22, .1], a = .55 + tp[0] * .55, hx = 66 + Math.sin(a) * 92, hy = -212 + Math.cos(a) * 92 + troi;
+  co(g, -58, -238 + troi, -128, -196 + troi + song, -142, -118 + troi, 40, '#cfdce9');
+  co(g, 58, -238 + troi, 96, -224 + troi, hx, hy, 40, '#e6eef6');
+  // thân khăn lượn sóng ở gấu
+  duong(g, `M-96 ${-36 + troi}C-118 -170 -104 -300 -52 -372C-16 -420 52 -424 88 -374C132 -312 118 -170 96 ${-36 + troi}C72 ${-66 + troi + song} 48 ${-22 + troi - song} 24 ${-52 + troi}C2 ${-80 + troi + song} -22 ${-26 + troi} -46 ${-54 + troi}C-66 ${-78 + troi - song} -82 ${-30 + troi} -96 ${-36 + troi}Z`, '#eef3f8', 9);
+  duong(g, `M-70 ${-120 + troi}C-84 -220 -70 -320 -34 -368C-58 -300 -56 -200 -44 ${-116 + troi}Z`, 'rgba(160,180,205,.35)', 0);
+  // mắt đen theo cảm xúc
+  const matY = -322 + troi;
+  if (e === 'cuoi') { co(g, -62, matY + 10, -38, matY - 18, -14, matY + 10, 12, '#1c2432'); co(g, 14, matY + 10, 38, matY - 18, 62, matY + 10, 12, '#1c2432'); }
+  else { const r = e === 'soc' ? 24 : 19; for (const x of [-38, 38]) { elip(g, x, matY, r * .72, r, '#141b28', 5); elip(g, x - 4, matY - 7, 4.5, 4.5, '#bfe0f2'); }
+    if (e === 'gian' || e === 'lanh') { co(g, -64, matY - 38, -38, matY - 26, -12, matY - 34, 11, '#1c2432'); co(g, 12, matY - 34, 38, matY - 26, 64, matY - 38, 11, '#1c2432'); }
+    if (e === 'khoc' || e === 'thuong') { co(g, -62, matY - 30, -38, matY - 42, -14, matY - 38, 10, '#1c2432'); co(g, 14, matY - 38, 38, matY - 42, 62, matY - 30, 10, '#1c2432'); }
+    if (e === 'khoc') for (const x of [-38, 38]) duong(g, `M${x - 7} ${matY + 24}C${x - 11} ${matY + 54} ${x - 7} ${matY + 78} ${x - 5} ${matY + 90}L${x + 7} ${matY + 90}C${x + 9} ${matY + 70} ${x + 9} ${matY + 44} ${x + 7} ${matY + 24}Z`, '#8fd0f5', 4);
+  }
+  g.globalAlpha = .35; elip(g, -66, matY + 44, 17, 10, '#9fb8cc'); elip(g, 66, matY + 44, 17, 10, '#9fb8cc'); g.globalAlpha = .94;
+  // miệng mở khi nói
+  if (m >= .12) { const b = 8 + 30 * m; g.beginPath(); g.ellipse(0, matY + 66, 24, b, 0, 0, TAU); g.fillStyle = '#141b28'; g.fill(); g.lineWidth = 6; g.strokeStyle = DEN; g.stroke(); }
+  else co(g, -24, matY + (e === 'khoc' || e === 'thuong' ? 80 : 58), 0, matY + (e === 'khoc' || e === 'thuong' ? 60 : 78), 24, matY + (e === 'khoc' || e === 'thuong' ? 80 : 58), 10, '#1c2432');
+  g.globalAlpha = 1;
   if (p.cam) { g.save(); g.translate(hx, hy); p.cam(g, a); g.restore(); }
   if (p.camTruoc) { g.save(); g.translate(hx, hy); p.camTruoc(g, a, c); g.restore(); }
   g.restore();
