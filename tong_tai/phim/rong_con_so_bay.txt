@@ -1,0 +1,75 @@
+TÊN: Rồng Con Sợ Bay
+NHẠC: nhe_nhang
+VAI: Mây = cô bé làng; Vảy = rồng con; Ông Bảy = trưởng làng; Chú Rèn = thợ rèn
+# Hư cấu kỳ ảo. Dọc 9:16, nhạc nhẹ nhàng. Trao đồ: bình nước, ngọc mưa, sáo tre.
+
+CẢNH: làng quê
+CÓ: Mây (lo); Ông Bảy (nghiêm)
+KỂ: Làng Sen ba tháng không mưa, ruộng nứt nẻ, giếng làng chỉ còn một bình nước cuối.
+CẦM: Mây | bình nước | NƯỚC CUỐI
+Mây (lo): Ông Bảy ơi, bình nước cuối này chia cho cả làng sao đủ ạ?
+Ông Bảy (nghiêm): Chiều nay rồng Vảy phải bay lên gọi mưa, không thì lúa chết hết.
+Mây (ngơ): Rồng gọi mưa được thật hả ông? Cháu chưa thấy Vảy bay bao giờ.
+Ông Bảy (lo): Nó là rồng con của làng này, nhưng từ hôm bão nó cứ trốn trong hang.
+Mây (lo): Cháu lên núi gọi mấy lần mà Vảy chỉ thò đầu ra rồi rụt vào.
+Ông Bảy (nghiêm): Hôm nay không gọi được mưa thì mai giếng cạn hẳn đấy cháu.
+VÀO: Vảy
+Vảy (sốc): Cháu nghe hết rồi! Cháu không trốn, cháu... cháu sợ bay.
+Ông Bảy (sốc): Rồng mà sợ bay thì làng biết trông vào ai đây?
+Vảy (khóc): Hôm bão, gió quật cháu rơi xuống ruộng, cánh đau đến giờ chưa hết.
+Mây (thương): Cánh đau thì phải chữa, sao Vảy không nói với ai?
+Vảy (lo): Cháu sợ cả làng cười, rồng gì mà không dám bay lên trời.
+Ông Bảy (thương): Không ai cười đâu. Nhưng ngọc mưa của cháu đâu, sao không gọi mưa từ mặt đất?
+Vảy (ngơ): Ngọc mưa cháu giấu trong hang, sợ cầm ra lại làm rơi mất.
+Mây (nghiêm): Vậy mình vào hang lấy ngọc, rồi tính tiếp, được không Vảy?
+TRAO: Mây -> Vảy | bình nước | 2.4
+Mây (cười): Bình nước cuối này Vảy uống một ngụm cho đỡ khát trước đã.
+Vảy (cười): Nước giếng làng ngọt thật. Mây tốt với cháu quá.
+CẢNH: trên núi
+CÓ: Mây (nghiêm); Vảy (lo)
+KỂ: Hang của Vảy nằm trên núi sau làng, cửa hang phủ đầy lá sen khô.
+CẦM: Vảy | ngọc mưa | NGỌC MƯA
+Vảy (lo): Ngọc mưa đây. Cầm nó bay qua mây đen thì mưa sẽ rơi xuống làng.
+Mây (ngơ): Vậy Vảy chỉ cần bay một vòng trên ruộng thôi, đúng không?
+Vảy (khóc): Nhưng cánh cháu run lắm, lỡ rơi nữa thì ngọc vỡ mất.
+Mây (nghiêm): Thì mình tập bay thấp trước, cháu chạy dưới đất đỡ Vảy.
+KỂ: Vảy vỗ cánh bay là là trên sườn núi, Mây chạy theo giơ tay sẵn sàng đỡ.
+Vảy (sốc): Mây ơi, cháu bay được rồi này! Thấp thôi nhưng bay được rồi!
+Mây (cười): Thấy chưa, sợ thì tập từng chút, không ai bắt Vảy bay cao ngay đâu.
+VÀO: Chú Rèn
+Chú Rèn (nghiêm): Để chú xem cánh Vảy. Gân cánh bị trẹo, phải nẹp lại mới bay xa được.
+Vảy (lo): Nẹp có đau không chú? Cháu sợ đau lắm.
+Chú Rèn (cười): Chỉ ê một chút thôi. Rồng con dũng cảm nhất làng mà, đúng không?
+KỂ: Chú Rèn nẹp cánh cho Vảy bằng nan tre và dây vải mềm.
+Vảy (cười): Ê thật, nhưng cánh nhẹ hơn hẳn rồi chú ơi.
+Chú Rèn (nghiêm): Bay thử một vòng thấp quanh hang xem cánh còn run không.
+KỂ: Vảy bay một vòng quanh hang, đáp xuống nhẹ nhàng, không còn loạng choạng.
+Vảy (cười): Cánh hết run rồi! Cháu bay vòng nữa cũng được.
+CẦM: Mây | sáo tre | SÁO TRE
+Mây (cười): Cháu thổi sáo dưới đất, Vảy nghe tiếng sáo mà bay theo nhé.
+TRAO: Mây -> Vảy | sáo tre | 2.4
+Vảy (ngơ): Sao lại đưa sáo cho cháu? Cháu đâu biết thổi.
+Mây (cười): Vảy cầm sáo làm mốc, bay tới đâu nhớ tiếng sáo là nhớ đường về.
+TRAO: Vảy -> Mây | sáo tre | 2.4
+Vảy (nghiêm): Vậy Mây giữ sáo thổi thật to, cháu bay lên mây đây!
+CẢNH: ruộng lúa
+CÓ: Mây (lo); Ông Bảy (nghiêm); Chú Rèn (nghiêm)
+KỂ: Chiều xuống, cả làng ra ruộng chờ, Mây thổi sáo vang khắp cánh đồng khô.
+Ông Bảy (lo): Vảy bay lên rồi kìa! Nhưng mây đen còn xa lắm.
+Chú Rèn (nghiêm): Cánh nẹp chắc rồi, nó bay được, cứ tin nó đi.
+Mây (sốc): Ông ơi, Vảy đang bay vòng quanh đám mây đen kìa!
+Ông Bảy (lo): Gió trên đó mạnh lắm, nó có giữ nổi ngọc mưa không?
+Mây (nghiêm): Vảy giữ chặt lắm ông, cháu thổi sáo to hơn cho Vảy nghe đây.
+KỂ: Trên trời, Vảy ôm ngọc mưa bay vòng quanh mây đen, ngọc sáng lên từng đợt.
+VÀO: Vảy
+Vảy (cười): Mưa rồi! Mưa rơi xuống ruộng rồi mọi người ơi!
+Ông Bảy (cười): Mưa thật rồi! Lúa làng Sen được cứu rồi!
+Mây (cười): Vảy làm được rồi! Rồng con sợ bay mà gọi được mưa!
+Vảy (khóc): Cháu tưởng mình vô dụng, hóa ra chỉ cần có người tin cháu.
+Chú Rèn (cười): Lần sau cánh đau thì nói ngay, đừng trốn một mình nữa nhé.
+Ông Bảy (cười): Tối nay làng mở tiệc mừng mưa, Vảy là khách quý nhất.
+TRAO: Vảy -> Mây | ngọc mưa | 2.6
+Vảy (cười): Ngọc mưa này Mây giữ giúp cháu, khi nào làng cần mình lại bay.
+Mây (cười): Cháu giữ ngọc, Vảy giữ lời hứa tập bay mỗi sáng nhé.
+Vảy (cười): Hứa luôn! Mai cháu bay cao hơn hôm nay một chút.
+KẾT: Sợ thì tập từng chút, đừng trốn một mình | Có người tin, rồng con cũng gọi được mưa
