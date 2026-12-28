@@ -1,0 +1,83 @@
+TÊN: Chú Mèo Máy Đến Từ Thế Kỷ 22
+NHẠC: tuoi_sang
+VAI: Linh = khách trẻ đọc truyện nữ; Minh = khách trẻ đọc truyện nam; Chị Hà = nhân viên tiệm sách
+# Giới thiệu truyện tranh Doraemon, thông tin đã kiểm chứng 29/12/2026 (xem hồ sơ phim 8). Nhân vật dẫn là nhân vật gốc của xưởng, không dùng tranh/bìa gốc, không kể kết thúc truyện. Dọc 9:16, nhạc tươi sáng. Đồ vật: chồng truyện tranh, cuốn sách ghi DORAEMON, thẻ mượn sách.
+
+CẢNH: tiệm sách
+CÓ: Linh (cười); Minh (ngơ)
+KỂ: Một chú mèo máy từ thế kỷ hai mươi hai, nghe như truyện trẻ con, đúng không?
+Minh (ngơ): Linh kéo tớ vào tiệm sách chỉ để xem truyện tranh à?
+Linh (cười): Không phải truyện nào cũng chỉ dành cho trẻ con đâu.
+CẦM: Linh | chồng truyện tranh
+Linh (cười): Cả chồng truyện này, tớ đọc đi đọc lại từ hồi cấp một.
+CẤT: Linh | chồng truyện tranh
+CẦM: Linh | cuốn sách | DORAEMON
+Linh (cười): Đây, Doraemon, bộ truyện tranh Nhật Bản nổi tiếng khắp châu Á.
+Minh (ngơ): Tớ biết rồi, mèo máy, Nobita, bảo bối, hết.
+Linh (nghiêm): Biết tên chưa chắc đã biết vì sao nó sống hơn năm mươi năm.
+Minh (lo): Hơn năm mươi năm thật á? Truyện này ra đời từ bao giờ?
+Linh (cười): Từ tháng mười hai năm một nghìn chín trăm sáu mươi chín đấy.
+KỂ: Minh thôi cười, vì cuốn truyện trên tay Linh già hơn cả bố cậu.
+CẢNH: tiệm sách
+CÓ: Linh (cười); Minh (ngơ); Chị Hà (cười)
+KỂ: Chị Hà nhân viên tiệm sách nghe hai đứa tranh luận liền bước lại gần.
+VÀO: Chị Hà
+Chị Hà (cười): Hai em đang nói về Doraemon của Fujiko F. Fujio phải không?
+Linh (cười): Dạ, em đang thuyết phục bạn này đọc thử một tập.
+Chị Hà (cười): Tác giả sáng tác từ năm một chín sáu chín ở Nhật Bản.
+Minh (ngơ): Rồi truyện được in thành bao nhiêu tập hả chị?
+Chị Hà (cười): Bốn mươi lăm tập chọn lọc, nhà Shogakukan in từ năm một chín bảy tư.
+Linh (cười): Đến năm một chín chín sáu mới ra đủ bốn mươi lăm tập.
+Minh (lo): Bốn mươi lăm tập, đọc đến bao giờ mới hết hả Linh?
+Linh (cười): Mỗi mẩu truyện ngắn riêng, mở tập nào đọc cũng hiểu.
+TRAO: Linh -> Minh | cuốn sách | 2.4
+Minh (ngơ): Vậy nội dung chính chỉ là mèo máy giúp Nobita thôi à?
+CẢNH: tiệm sách
+CÓ: Minh (ngơ); Linh (cười)
+KỂ: Minh lật vài trang đầu, không thấy siêu anh hùng hay trận đánh lớn.
+Minh (ngơ): Nobita học yếu, thể thao cũng yếu, toàn gặp rắc rối.
+Linh (cười): Đúng rồi, cậu ấy hậu đậu nhưng tốt bụng và thật thà.
+Minh (ngơ): Thế mèo máy từ đâu chui ra giúp cậu ấy?
+Linh (cười): Doraemon được gửi từ thế kỷ hai mươi hai về quá khứ.
+Linh (cười): Cháu đời sau gửi cậu ấy về để giúp Nobita tiến bộ hơn.
+Minh (ngơ): Giúp bằng bảo bối trong chiếc túi thần kỳ đúng không?
+Linh (nghiêm): Bảo bối chỉ mở đầu rắc rối, không giải quyết thay Nobita.
+Minh (lo): Nghĩa là dùng đồ xịn mà lười thì vẫn lãnh đủ à?
+Linh (cười): Chuẩn luôn, đó là chỗ truyện này không hề trẻ con.
+KỂ: Minh gật gù, lần đầu tiên cậu thấy Nobita giống mình.
+Minh (lo): Tớ cũng hay ỷ lại, bài khó là muốn có đường tắt.
+Linh (thương): Nobita cũng vậy, nên mỗi lần cậu ấy đều phải tự sửa.
+Minh (ngơ): Vậy bảo bối không phải để khoe với bạn bè à?
+Linh (cười): Khoe thì vui một lúc, hậu quả mới là phần đáng nhớ.
+VÀO: Chị Hà
+Chị Hà (cười): Truyện ngắn mà bài học không hề ngắn đâu em.
+Minh (cười): Nghe chị nói, em muốn đọc thử ngay một mẩu truyện.
+Linh (cười): Đọc chậm thôi, để ý cách Nobita tự gỡ rắc rối nhé.
+Minh (cười): Được, tớ sẽ không chỉ nhìn bảo bối nữa đâu.
+CẢNH: tiệm sách
+CÓ: Linh (cười); Minh (cười); Chị Hà (cười)
+KỂ: Nhưng điều làm Minh ngạc nhiên hơn lại nằm ở Việt Nam.
+Minh (cười): Ở Việt Nam mình, truyện này có từ bao giờ hả chị?
+Chị Hà (cười): Nhà xuất bản Kim Đồng đưa về từ cuối năm một chín chín hai.
+Linh (cười): Hồi đó tên truyện viết là Đôrêmon, nhân vật cũng Việt hóa.
+Chị Hà (cười): Năm một chín chín sáu, Kim Đồng chính thức có bản quyền.
+Minh (ngơ): Rồi sao bây giờ lại viết là Doraemon hả chị?
+Chị Hà (cười): Từ năm hai nghìn mười, truyện tái phát hành bám sát nguyên tác.
+Linh (cười): Tên nhân vật đọc theo nguyên bản, đọc truyện từ phải sang trái.
+Minh (cười): Bảo sao bố tớ gọi Đôrêmon, còn tớ gọi Doraemon.
+Chị Hà (cười): Hai thế hệ, cùng một chú mèo máy đấy em.
+CẦM: Chị Hà | thẻ mượn sách | MƯỢN TRUYỆN
+TRAO: Chị Hà -> Minh | thẻ mượn sách | 2.4
+Chị Hà (cười): Thẻ mượn của em đây, mượn thử một tập về đọc nhé.
+CẢNH: tiệm sách
+CÓ: Minh (cười); Linh (cười)
+KỂ: Minh cầm cuốn truyện, không còn cười nó là truyện trẻ con nữa.
+Minh (cười): Tớ mượn tập một, đọc xem bảo bối đầu tiên là gì.
+Linh (cười): Đọc xong nhớ kể tớ nghe cậu rút ra bài học nào.
+Minh (ngơ): Nếu tớ vẫn thấy nó trẻ con thì sao hả Linh?
+Linh (cười): Thì tuần sau tớ giới thiệu bộ truyện khác cho cậu.
+Minh (cười): Được, nhưng tớ cá là tớ sẽ mượn tiếp tập hai.
+ĐẶT: Minh | cuốn sách
+Minh (cười): Còn bạn, bảo bối nào của Doraemon làm bạn nhớ nhất?
+Linh (cười): Bình luận cho tụi mình biết, và đăng ký để xem phim sau nhé.
+KẾT: Mèo máy hơn năm mươi tuổi | Một bộ truyện hay là bộ truyện nhiều thế hệ cùng đọc
