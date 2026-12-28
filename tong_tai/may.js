@@ -21,6 +21,54 @@ const MAT = [['soc', ['sốc', 'hoảng', 'giật mình', 'sợ', 'kinh ngạc']
 const S_ = Math.sin;
 const CU = { // cử chỉ: hàm theo giờ t, trả về dáng tay, thân
   'chỉ tay': t => ({ tayP: [tron(.3, 1.5, mem(t / .22)) + S_(t * 7) * .05, .08], nghieng: .05 }), 'che miệng': t => ({ tayP: [.75, 2.15], dau: -.04 }), 'nhìn tay': t => ({ tayP: [.75, 1.55], tayT: [.75, 1.55], dau: .07 }), 'đưa tay': t => ({ tayP: [tron(.3, 1.15, mem(t / .3)), .35] }), 'đút túi': t => ({ tayP: [.45, -1.2], tayT: [.45, -1.2] }), 'khoanh tay': t => ({ tayP: [.5, -1.8], tayT: [.5, -1.8], tayTruoc: 1 }), 'chống nạnh': t => ({ tayP: [1, -1.75], tayT: [1, -1.75] }), 'giơ tay': t => ({ tayP: [2.5 + S_(t * 8) * .12, .2], tayT: [2.5 - S_(t * 8) * .12, .2] }), 'ôm đầu': t => ({ tayP: [2.2, 1], tayT: [2.2, 1], dau: S_(t * 22) * .02 }), 'cúi chào': t => ({ nghieng: mem(t / .4) * .27, dau: .1 }), 'quỳ': t => ({ quy: mem(t / .3) }), 'nằm': t => ({ nam: 1 }), 'run': t => ({ rung: 1 }), 'nói': t => ({}) };
+function taySinhHoat(x, y, ben) {
+  const dx = (x - 50 * ben) * ben, dy = y + 196, d = kep(Math.hypot(dx, dy), 3, 101), b = Math.acos(kep((d * d - 52 * 52 - 50 * 50) / (2 * 52 * 50), -1, 1));
+  return [Math.atan2(dx, dy) - Math.atan2(50 * Math.sin(b), 52 + 50 * Math.cos(b)), b];
+}
+function batCom(g) {
+  elip(g, 48, -6, 47, 15, '#fffdf2', 4);
+  for (let i = 0; i < 6; i++) elip(g, 15 + i * 13, -9 - Math.sin(i) * 4, 9, 4, '#fff', 1);
+  duong(g, 'M0 -3Q6 35 48 35Q90 35 96 -3Q48 13 0 -3Z', '#d9eef7', 4);
+  co(g, 22, 22, 48, 33, 74, 22, 3, '#6b9db7');
+}
+CU['cầm điện thoại'] = t => ({
+  tayP: taySinhHoat(105, -204 + Math.sin(t * 2) * 2, 1), dau: .06,
+  camTruoc: (g, a, c) => {
+    g.fillStyle = '#252a36'; g.strokeStyle = DEN; g.lineWidth = 4; g.beginPath(); g.roundRect(-20, -69, 40, 77, 7); g.fill(); g.stroke();
+    g.fillStyle = '#bee4ef'; g.fillRect(-14, -59, 28, 53);
+    elip(g, 0, -37, 8, 8, '#5d879b', 0); co(g, -9, -19, 0, -31, 9, -19, 4, '#5d879b');
+    elip(g, 0, 5, 10, 7, c.gang || c.da, 3);
+  },
+});
+CU['ăn cơm'] = t => {
+  const u = (Math.max(0, t) % 2.8) / 2.8, k = u < .18 ? 0 : u < .48 ? mem((u - .18) / .3) : u < .64 ? 1 : u < .9 ? 1 - mem((u - .64) / .26) : 0;
+  return {
+    tayT: taySinhHoat(-75, -165, -1), tayP: taySinhHoat(tron(12, 45, k), tron(-171, -262, k), 1), tayTruoc: 1,
+    m: k > .92 ? .2 + .08 * Math.sin(t * 18) : 0, camT: batCom,
+    camTruoc: (g, a, c) => {
+      co(g, 5, 0, -14, -2, -32, 0, 5, '#b9c5cf'); elip(g, -39, 0, 11, 6, '#dce5eb', 3);
+      if (k > .06 && u < .64) for (let i = 0; i < 3; i++) elip(g, -44 + i * 5, -4, 4, 3, '#fffdf0', 1);
+      elip(g, 0, 0, 10, 8, c.gang || c.da, 3);
+    },
+  };
+};
+CU['nấu ăn'] = t => ({
+  tayT: taySinhHoat(-75, -160, -1), tayP: taySinhHoat(-10 + Math.sin(t * 3) * 14, -178 + Math.cos(t * 3) * 4, 1), tayTruoc: 1, dau: .08,
+  camT: g => {
+    g.fillStyle = '#52616b'; g.strokeStyle = DEN; g.lineWidth = 4; g.beginPath(); g.roundRect(9, 42, 116, 23, 5); g.fill(); g.stroke();
+    elip(g, 66, 37, 38, 8, '#f3a548', 3);
+    duong(g, 'M19 -5L24 24Q66 45 108 24L113 -5Z', '#718896', 4); elip(g, 66, -5, 47, 15, '#394c57', 4);
+    elip(g, 66, -5, 39, 10, '#e9b54d', 0);
+    for (let i = 0; i < 5; i++) elip(g, 42 + i * 12, -6 + Math.sin(t * 3 + i) * 3, 5, 3, i % 2 ? '#70a354' : '#e68747', 0);
+    co(g, 0, 0, 10, -2, 23, 0, 10, '#2d333b');
+    for (let i = 0; i < 3; i++) { const y = -26 - ((Math.max(0, t) * 25 + i * 16) % 36); co(g, 45 + i * 21, y, 36 + i * 21 + Math.sin(t * 2 + i) * 6, y - 10, 45 + i * 21, y - 20, 3, 'rgba(235,243,247,.65)'); }
+  },
+  camTruoc: (g, a, c) => {
+    co(g, 0, -12, -2, 8, 0, 25, 5, '#93643e'); elip(g, 0, 27, 9, 6, '#bb8650', 3);
+    elip(g, 0, 0, 10, 8, c.gang || c.da, 3);
+  },
+});
+
 const NOI_TAY = [t => ({ tayP: [.75 + S_(t * 6) * .12, .95 + S_(t * 6 + 1) * .15] }), t => ({ tayP: [.55, 1.25 + S_(t * 5) * .18], tayT: [.45, .6] }), t => ({ tayT: [.7 + S_(t * 5) * .1, .8], tayP: [.7 - S_(t * 5) * .1, .8] })];
 const GIONG = { dhs_nam: 'Hải Đăng', dhs_nu: 'Trúc Ly', dhs_nam_nha: 'Hải Đăng', dhs_nu_nha: 'Trúc Ly', ban_cung_phong: 'Quốc Tuấn', tu_van_vien: 'Minh Đức', chu_quan: 'Phạm Tuyên', bo_que: 'Thanh Bình', tong_tai: 'Thiện Minh', thieu_gia: 'Hải Đăng', chang_re: 'Quốc Tuấn', tro_ly: 'Minh Đức', ve_si: 'Phạm Tuyên', quan_gia: 'Xuân Vĩnh', lao_gia: 'Thanh Bình', bac_si: 'Minh Đức', dai_ca: 'Phạm Tuyên', nu_ngheo: 'Ngọc Huyền', nu_lot_xac: 'Ngọc Huyền', co_dau: 'Ngọc Huyền', tra_xanh: 'Trúc Ly', nu_tong_tai: 'Mai Anh', me_chong: 'Đoan Trang', bao_mau: 'Quỳnh Anh', y_ta: 'Quỳnh Anh', me_que: 'Đoan Trang', be_trai: 'Quỳnh Anh', be_gai: 'Quỳnh Anh', than_y: 'Quốc Tuấn', su_phu: 'Thanh Bình', chien_than: 'Thiện Minh', sat_thu: 'Phạm Tuyên', bao_ve: 'Adam bựa', co_hang_xom: 'Trúc Ly', ong_hang_xom: 'Xuân Vĩnh', hoang_de: 'Phạm Tuyên', hoang_hau: 'Mai Anh', vuong_gia: 'Thiện Minh', tieu_thu: 'Ngọc Huyền', quy_phi: 'Đoan Trang', cung_nu: 'Quỳnh Anh', thai_giam: 'Adam bựa', tuong_quan: 'Xuân Vĩnh', thai_tu: 'Hải Đăng' };
 const maVai = s => { s = bo(s); let b = null, d = 0; for (const [, L] of KHO) for (const [ma, ten] of L) { const n = bo(ten); if (n === s) return ma; const k = n.startsWith(s) || s.startsWith(n) || n.includes(s) ? s.length : 0; if (k > d) { d = k; b = ma; } } return b; };
