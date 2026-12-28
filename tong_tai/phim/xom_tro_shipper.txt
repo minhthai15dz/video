@@ -1,0 +1,93 @@
+TÊN: Gói Hàng Hai Triệu Ở Xóm Trọ
+NHẠC: tat
+VAI: Bà Sáu = bà cụ xóm trọ; An = cháu gái; Tuấn = shipper; Cô Hằng = cô hàng xóm; Chú Bảo = bảo vệ
+# Hư cấu. Dọc 9:16, không nhạc nền. Trao đồ: gói hàng, điện thoại, tiền, hộp quà.
+
+CẢNH: xóm trọ
+CÓ: Bà Sáu (cười); An (cười)
+CẦM: An | điện thoại
+KỂ: Sáu giờ sáng, xóm trọ còn ngái ngủ thì chuông cổng đã reo inh ỏi.
+An (cười): Bà ơi, hôm nay cháu đi học sớm, bà ăn cháo rồi uống thuốc nhé.
+Bà Sáu (cười): Ừ, cháu cứ đi. Bà ở nhà quét sân, chờ cháu về ăn cơm.
+An (nghiêm): Bà nhớ nhé, ai giao hàng lạ thì không nhận, không đưa tiền.
+Bà Sáu (cười): Bà nhớ rồi. Cháu dặn câu này lần thứ mười rồi đấy.
+An (lo): Vì cháu sợ bà thương người ta, ai nói ngọt là bà tin ngay.
+TRAO: An -> Bà Sáu | điện thoại | 2.2
+An (cười): Điện thoại bà cầm đây, có chuyện gì bà gọi cháu liền.
+Bà Sáu (cười): Được rồi, cô giáo nhỏ của bà. Đi học kẻo muộn.
+RA: An
+KỂ: An vừa đi khuất đầu hẻm, một thanh niên đội mũ giao hàng bước vào sân.
+VÀO: Tuấn
+CẦM: Tuấn | gói hàng | THUỐC BỔ
+Tuấn (cười, đưa tay): Bà Sáu phải không ạ? Cháu giao gói thuốc bổ, thu hai triệu tiền mặt.
+Bà Sáu (ngơ): Thuốc bổ nào? Cháu An nhà bà có dặn gì đâu.
+Tuấn (cười): Cháu gái bà đặt trên mạng, dặn giao sớm kẻo bà chờ.
+Bà Sáu (lo): Hai triệu là tiền chợ cả tháng của hai bà cháu đấy.
+Tuấn (nghiêm, chỉ tay): Bà nhận nhanh giúp cháu, đơn này không được hoàn lại đâu.
+TRAO: Tuấn -> Bà Sáu | gói hàng | 2.6
+Bà Sáu (ngơ): Sao gói thuốc mà nhẹ như gói bông thế này?
+Tuấn (cười): Thuốc quý nó nhẹ bà ạ. Bà đưa tiền rồi cháu còn đi đơn khác.
+KỂ: Bà Sáu nhìn gói hàng, rồi nhìn cánh cổng. Lời cháu dặn bỗng vang lên.
+Bà Sáu (nghiêm): Khoan đã. Cháu An dặn bà không đưa tiền cho người lạ.
+Tuấn (giận): Bà ơi, cháu mặc áo giao hàng rõ ràng thế này mà.
+Bà Sáu (nghiêm, chỉ tay): Áo thì ai mặc chẳng được. Cậu đọc số điện thoại của cháu An xem.
+Tuấn (sốc): Cháu... cháu để số trong máy, máy hết pin rồi bà.
+Bà Sáu (nghiêm): Vậy cậu chờ. Bà gọi cháu An về kiểm tra đã.
+VÀO: Cô Hằng
+Cô Hằng (lo): Bà Sáu ơi, sáng sớm có chuyện gì mà ồn thế?
+TRAO: Bà Sáu -> Cô Hằng | điện thoại | 2.2
+Bà Sáu (lo): Hằng gọi An giúp bà. Bà bấm số mãi mà tay cứ run.
+Cô Hằng (nghiêm): An hả cháu? Về ngay, có người giao gói hàng hai triệu.
+Tuấn (giận, chỉ tay): Cô đừng gọi nữa, cháu giao hàng thật mà!
+Cô Hằng (nghiêm): Thật thì đứng đây chờ. Chạy mới là có tật giật mình.
+ĐẶT: Bà Sáu | gói hàng
+Bà Sáu (nghiêm): Gói hàng bà để xuống sân. Chưa rõ ràng, bà chưa trả đồng nào.
+KỂ: Năm phút sau, An chạy về, cặp sách còn chưa kịp tháo xuống.
+VÀO: An
+An (lo): Bà ơi, bà có đưa tiền cho ai chưa?
+Bà Sáu (cười): Chưa. Bà nhớ lời cháu, giữ tiền chặt trong túi đây.
+CẦM: Bà Sáu | tiền | TIỀN CHỢ
+An (nghiêm, chỉ tay): Anh giao hàng cho ai? Đọc tên người nhận và mã đơn giúp em.
+Tuấn (sốc): Mã đơn... ở trên gói hàng, em tự nhìn đi.
+An (nghiêm): Trên gói chỉ viết thuốc bổ, không tên, không mã, không số điện thoại.
+Cô Hằng (giận): Hàng thật ai lại gói như gói rác thế này?
+Tuấn (cười): Thôi bà không nhận thì cháu mang về, đỡ mất thời gian.
+An (nghiêm, chỉ tay): Khoan. Anh nói cháu đặt hàng, vậy cháu đặt lúc nào?
+Tuấn (sốc): Hôm qua... hay hôm kia, cháu giao nhiều đơn nên quên.
+Bà Sáu (giận): Cậu quên, mà cậu nhớ đúng tên bà và giờ cháu An đi học.
+VÀO: Chú Bảo
+Chú Bảo (nghiêm): Có chuyện gì vậy? Cả xóm đang nhìn ra cổng kia kìa.
+An (nghiêm): Chú ơi, người này giả danh giao hàng, đòi bà cháu hai triệu.
+Tuấn (sốc): Em nói bậy! Anh giao nhầm nhà thôi, anh đi ngay đây.
+Chú Bảo (nghiêm, chỉ tay): Đứng lại. Giao nhầm thì để gói hàng đó, chú kiểm tra cùng bà con.
+KỂ: Tuấn lùi dần ra cổng, rồi quay đầu chạy mất hút vào đầu hẻm.
+RA: Tuấn
+Cô Hằng (sốc): Chạy rồi! Đúng là lừa đảo, may mà bà Sáu tỉnh táo.
+An (lo): Bà mở gói ra xem, lỡ bên trong có gì nguy hiểm thì sao?
+Chú Bảo (nghiêm): Để chú mở. Mọi người đứng lùi lại một chút nhé.
+CẦM: Chú Bảo | gói hàng
+Chú Bảo (sốc): Toàn giấy vụn với bìa các tông, chẳng có viên thuốc nào.
+Bà Sáu (sốc): Trời ơi, suýt nữa bà đưa mất tiền chợ cả tháng.
+An (khóc): Bà làm cháu sợ quá. May mà bà gọi cháu về kịp.
+Bà Sáu (thương): Bà cũng sợ, nhưng bà nhớ câu cháu dặn mỗi sáng.
+TRAO: Bà Sáu -> An | tiền | 2.2
+Bà Sáu (cười): Tiền chợ cháu cất đi, từ nay bà không giữ tiền mặt nhiều nữa.
+TRAO: Cô Hằng -> Bà Sáu | điện thoại | 2.2
+Cô Hằng (cười): Điện thoại của bà đây. Bà lưu số cháu An vào phím một nhé.
+An (cười): Cháu dạy bà ba điều: không nhận hàng lạ, không đưa tiền, gọi người nhà.
+Bà Sáu (cười): Bà thuộc rồi. Hàng lạ, tiền mặt, lời ngọt, đều phải kiểm tra.
+Chú Bảo (cười): Tôi sẽ dán giấy ở cổng xóm trọ để bà con cùng cảnh giác.
+Cô Hằng (cười): Chiều nay tôi qua uống trà, bà kể lại cho cả xóm nghe nhé.
+CẤT: An | tiền
+CẤT: Bà Sáu | điện thoại
+CẤT: Chú Bảo | gói hàng
+CẢNH: phòng trọ
+CÓ: Bà Sáu (cười); An (cười)
+CẦM: An | hộp quà | BÁNH
+KỂ: Tối hôm đó, An mang về một hộp bánh nhỏ, đúng loại bà thích nhất.
+TRAO: An -> Bà Sáu | hộp quà | 2.4
+An (cười): Hộp này cháu mua thật, có hóa đơn, bà kiểm tra thoải mái.
+Bà Sáu (cười): Bà kiểm tra rồi. Món quà thật nhất là cháu về nhà bình an.
+An (cười): Từ nay ai gõ cổng, hai bà cháu mình cùng kiểm tra, bà nhé.
+Bà Sáu (cười): Ừ. Tỉnh táo một phút, giữ được tiền chợ cả tháng.
+KẾT: Hàng lạ đừng vội nhận | Gọi người nhà kiểm tra trước
