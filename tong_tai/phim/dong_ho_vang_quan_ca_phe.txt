@@ -1,0 +1,71 @@
+TÊN: Chiếc Đồng Hồ Vàng Biến Mất
+NHẠC: tram_lang
+VAI: Vy = thám tử; Ông Tư = ông khách quen; Mai = chủ quán cà phê; Khánh = họa sĩ
+# Hư cấu trinh thám. Dọc 9:16, nhạc trầm lắng. Manh mối: dây đồng hồ nâu, tay Khánh trống lúc đầu, vệt sơn xanh.
+
+CẢNH: quán cà phê
+CÓ: Ông Tư (cười); Mai (cười); Khánh (nghiêm)
+KỂ: Quán cà phê nhỏ cuối phố, chín giờ tối chỉ còn ba người khách quen.
+CẦM: Ông Tư | đồng hồ | DÂY NÂU
+Ông Tư (cười): Mai ơi, cà phê của quán cháu vẫn là nhất phố này.
+Mai (cười): Ông Tư uống ở đây mười năm rồi, cháu thuộc cả khẩu vị của ông.
+KỂ: Ông Tư tháo chiếc đồng hồ vàng dây nâu, đặt lên bàn rồi đi rửa tay.
+ĐẶT: Ông Tư | đồng hồ
+RA: Ông Tư
+Khánh (nghiêm): Mai, cho anh mượn khăn lau vệt sơn xanh trên tay nhé.
+Mai (cười): Anh Khánh vẽ cả buổi, tay dính đầy sơn xanh rồi kìa.
+Khánh (lo): Đồng hồ dây đen của anh hỏng, để ở nhà, không biết giờ giấc gì nữa.
+VÀO: Vy
+Vy (nghiêm): Cho tôi một ly cà phê đen, ngồi bàn cạnh cửa sổ nhé.
+Mai (cười): Chị Vy thám tử lại ghé quán em sau giờ phá án à?
+VÀO: Ông Tư
+Ông Tư (sốc): Ơ... đồng hồ của tôi đâu rồi? Tôi vừa đặt ngay trên bàn này!
+Mai (sốc): Sao lại mất được ạ? Quán chỉ có mấy người chúng ta thôi mà.
+Ông Tư (khóc): Đồng hồ vàng vợ tôi tặng bốn mươi năm trước, mất là tôi ân hận lắm.
+Vy (nghiêm): Ông bình tĩnh. Không ai ra khỏi quán từ lúc ông đi rửa tay.
+Khánh (ngơ): Tôi ngồi vẽ ở góc này suốt, không hề chạm vào bàn của ông.
+Vy (nghiêm): Vậy ta xem từng manh mối. Mai, em có lau bàn của ông không?
+Mai (lo): Em chỉ dọn cốc nước, không thấy đồng hồ nào trên bàn cả.
+CẦM: Vy | kính lúp | MANH MỐI
+Vy (nghiêm): Trên mặt bàn có một vệt sơn xanh còn ướt, rất mới.
+Khánh (sốc): Sơn xanh là của tôi... nhưng tôi đâu có tới gần bàn đó.
+Vy (nghiêm): Anh Khánh, bức tranh anh vừa vẽ, cho tôi xem được không?
+CẦM: Khánh | tấm ảnh | TRANH VẼ
+TRAO: Khánh -> Vy | tấm ảnh | 2.4
+Vy (nghiêm): Trong tranh, bàn của ông Tư vẫn còn chiếc đồng hồ dây nâu.
+Mai (ngơ): Vậy lúc anh Khánh vẽ xong, đồng hồ vẫn còn trên bàn sao chị?
+Vy (nghiêm): Đúng. Đồng hồ chỉ biến mất sau đó, khi anh dọn màu vẽ.
+Khánh (lo): Tôi dọn màu, gom đồ vào túi, rồi... tôi không nhớ rõ nữa.
+Ông Tư (lo): Hay có khách lạ nào vào quán lúc tôi đi rửa tay không?
+Mai (nghiêm): Cửa quán có chuông, ai vào em cũng nghe thấy hết ạ.
+Vy (nghiêm): Tôi ngồi cạnh cửa sổ, không thấy ai bước vào quán cả.
+Khánh (nghiêm): Vậy chỉ còn ba người chúng ta ở gần chiếc bàn đó.
+Mai (lo): Anh Khánh nói thế là đang nghi em lấy đồng hồ của ông à?
+Khánh (lo): Anh không nghi ai, anh chỉ nói điều ai cũng đang nghĩ.
+Vy (nghiêm): Đừng kết tội vội. Ta dựng lại đúng thứ tự mọi việc đã xảy ra.
+KỂ: Vy đặt kính lúp xuống bàn, nhìn từng người một thật chậm.
+Vy (nghiêm): Ông Tư đặt đồng hồ lên bàn, rồi đi rửa tay, đúng không ạ?
+Ông Tư (nghiêm): Đúng, tôi còn nghe tiếng tích tắc khi bước đi.
+Vy (nghiêm): Mai dọn cốc, Khánh dọn màu vẽ, rồi ông quay lại và đồng hồ mất.
+Mai (ngơ): Chị Vy, vệt sơn xanh trên bàn nói lên điều gì vậy?
+Vy (nghiêm): Người chạm vào bàn sau cùng có sơn xanh trên tay.
+Khánh (sốc): Tay tôi dính sơn xanh... nhưng tôi thật sự không nhớ đã chạm vào.
+Vy (nghiêm): Trí nhớ có thể nhầm, nhưng thói quen thì không. Anh hay đeo đồng hồ tay nào?
+Khánh (ngơ): Tay trái. Mười năm nay tôi luôn đeo đồng hồ ở tay trái.
+Vy (nghiêm, chỉ tay): Anh Khánh, giơ tay trái lên cho mọi người xem nào.
+Khánh (sốc): Tay trái của tôi... chiếc đồng hồ dây nâu này ở đâu ra?
+Ông Tư (ngơ): Đó chính là đồng hồ của tôi! Sao lại trên tay cậu?
+Khánh (khóc): Tôi xin lỗi ông. Đồng hồ của tôi cũng mặt vàng, chỉ khác dây đen.
+Khánh (khóc): Lúc dọn màu, thấy đồng hồ trên bàn, tôi tưởng của mình nên đeo vào.
+Vy (cười): Manh mối không nói dối. Vệt sơn xanh và bức tranh đã kể hết.
+CẦM: Khánh | đồng hồ | DÂY NÂU
+TRAO: Khánh -> Ông Tư | đồng hồ | 2.6
+Ông Tư (cười): Thôi, tìm thấy là mừng rồi. Cậu không cố ý, tôi không trách.
+Mai (cười): Hú hồn. Quán em suýt mang tiếng mất đồ của khách quen.
+CẦM: Mai | cốc nước | CÀ PHÊ
+TRAO: Mai -> Vy | cốc nước | 2.4
+Mai (cười): Ly này em mời chị Vy, cảm ơn chị đã tìm ra sự thật.
+Vy (cười): Phá án xong rồi. Lần sau ai tháo đồng hồ, nhớ cất vào túi nhé.
+Khánh (cười): Tôi sẽ vẽ tặng ông Tư một bức tranh, vẽ cả chiếc đồng hồ này.
+Ông Tư (cười): Vẽ dây nâu cho đúng nhé cậu, kẻo lại nhầm lần nữa.
+KẾT: Manh mối nhỏ cũng kể được sự thật | Bình tĩnh nhìn kỹ trước khi kết tội ai
