@@ -423,7 +423,7 @@ export default {
         return json({ ok: true });
       }
       // ---------- PHIM ANIME (vẽ bằng code) ----------
-      let am = p.match(/^\/am\/(?:([a-z0-9_]+)\.js|mau\/([a-z_]+)\.txt)$/);
+      let am = p.match(/^\/am\/(?:([a-z0-9_]+)\.js|mau\/([a-z0-9_]+)\.txt)$/);
       if (am) {
         const r = await rawFile(env, am[1] ? `anime/${am[1]}.js` : `anime/mau/${am[2]}.txt`);
         if (!r.ok) return new Response('Không có', { status: 404 });
