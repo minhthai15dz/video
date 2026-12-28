@@ -10,6 +10,8 @@ Minh (ngơ): Linh kéo tớ vào tiệm sách chỉ để xem truyện tranh à?
 Linh (cười): Không phải truyện nào cũng chỉ dành cho trẻ con đâu.
 CẦM: Linh | chồng truyện tranh
 Linh (cười): Cả chồng truyện này, tớ đọc đi đọc lại từ hồi cấp một.
+Minh (ngơ): Chồng dày thế này, đọc hết chắc tớ thành ông cụ mất.
+Linh (cười): Đọc từng mẩu ngắn thôi, không ai bắt cậu nuốt cả chồng đâu.
 CẤT: Linh | chồng truyện tranh
 CẦM: Linh | cuốn sách | DORAEMON
 Linh (cười): Đây, Doraemon, bộ truyện tranh Nhật Bản nổi tiếng khắp châu Á.
@@ -34,6 +36,7 @@ TRAO: Linh -> Minh | cuốn sách | 2.4
 Minh (ngơ): Vậy nội dung chính chỉ là mèo máy giúp Nobita thôi à?
 CẢNH: tiệm sách
 CÓ: Minh (ngơ); Linh (cười)
+MỞ: Minh | cuốn sách
 KỂ: Minh lật vài trang đầu, không thấy siêu anh hùng hay trận đánh lớn.
 Minh (ngơ): Nobita học yếu, thể thao cũng yếu, toàn gặp rắc rối.
 Linh (cười): Đúng rồi, cậu ấy hậu đậu nhưng tốt bụng và thật thà.
@@ -54,6 +57,7 @@ Chị Hà (cười): Truyện ngắn mà bài học không hề ngắn đâu em.
 Minh (cười): Nghe chị nói, em muốn đọc thử ngay một mẩu truyện.
 Linh (cười): Đọc chậm thôi, để ý cách Nobita tự gỡ rắc rối nhé.
 Minh (cười): Được, tớ sẽ không chỉ nhìn bảo bối nữa đâu.
+ĐÓNG: Minh | sách mở
 CẢNH: tiệm sách
 CÓ: Linh (cười); Minh (cười); Chị Hà (cười)
 KỂ: Nhưng điều làm Minh ngạc nhiên hơn lại nằm ở Việt Nam.
@@ -78,6 +82,7 @@ Minh (ngơ): Nếu tớ vẫn thấy nó trẻ con thì sao hả Linh?
 Linh (cười): Thì tuần sau tớ giới thiệu bộ truyện khác cho cậu.
 Minh (cười): Được, nhưng tớ cá là tớ sẽ mượn tiếp tập hai.
 ĐẶT: Minh | cuốn sách
+CẤT: Minh | thẻ mượn sách
 Minh (cười): Còn bạn, bảo bối nào của Doraemon làm bạn nhớ nhất?
 Linh (cười): Bình luận cho tụi mình biết, và đăng ký để xem phim sau nhé.
 KẾT: Mèo máy hơn năm mươi tuổi | Một bộ truyện hay là bộ truyện nhiều thế hệ cùng đọc
