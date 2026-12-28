@@ -7,8 +7,21 @@ on:
         description: "Mã phim"
         required: true
       job:
-        description: "Nội dung (JSON: script, nhac, khung)"
-        required: true
+        description: "Nội dung (JSON: script, nhac, khung) — bỏ trống nếu dùng script_path"
+        required: false
+        default: ""
+      script_path:
+        description: "Đường dẫn kịch bản trong repo, vd tong_tai/phim/robot_xoa_ky_uc.txt"
+        required: false
+        default: ""
+      nhac:
+        description: "Nhạc nền: tram_lang, nhe_nhang, tuoi_sang, tat"
+        required: false
+        default: "nhe_nhang"
+      khung:
+        description: "Khung: doc, ngang, ca"
+        required: false
+        default: "doc"
 permissions:
   contents: write
 concurrency:
@@ -56,9 +69,16 @@ jobs:
       - name: Dung phim
         env:
           JOB: ${{ inputs.job }}
+          SCRIPT_PATH: ${{ inputs.script_path }}
+          NHAC: ${{ inputs.nhac }}
+          KHUNG: ${{ inputs.khung }}
           SO_LUOT: "2"
         run: |
-          printf '%s' "$JOB" > job.json
+          if [ -n "$SCRIPT_PATH" ]; then
+            python3 -c "import json,os,pathlib; script=pathlib.Path(os.environ['SCRIPT_PATH']).read_text(encoding='utf-8'); json.dump({'script':script,'nhac':os.environ.get('NHAC') or 'nhe_nhang','khung':os.environ.get('KHUNG') or 'doc'}, open('job.json','w',encoding='utf-8'), ensure_ascii=False)"
+          else
+            printf '%s' "$JOB" > job.json
+          fi
           ~/venv/bin/python -u tong_tai/lam_phim.py job.json out
       - name: Dua phim len
         if: always()
