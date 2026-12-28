@@ -18,10 +18,9 @@ VÀO: Vy
 Vy (cười): Hai cậu còn chưa về à? Tớ ở lại ôn ba dạng bài cuối.
 Nam (thương): Vy này, nếu chỉ còn một tối thì ôn gì trước?
 Vy (cười): Ôn dạng chắc chắn có, làm chậm mà đúng từng bước.
-TRAO: Khánh -> Nam | tờ phao | 2.4
 Khánh (lo): Cầm lấy đi, không dùng thì để trong cặp cũng được.
 Nam (nghiêm): Tớ không cầm. Tớ thà làm được nửa bài còn hơn run cả buổi.
-ĐẶT: Nam | tờ phao
+CẤT: Khánh | tờ phao
 Vy (cười): Vậy ba đứa ôn chung, tớ giảng dạng một trước nhé.
 CẢNH: thư viện
 CÓ: Vy (cười); Nam (lo); Khánh (ngơ)
@@ -39,6 +38,7 @@ Nam (cười): Câu này tớ làm được rồi, chỉ cần thay số cẩn t
 Vy (thương): Mai vào thi, câu khó để sau, câu quen làm trước.
 Khánh (lo): Lỡ mai đầu óc tớ trắng xóa thì sao?
 Nam (cười): Thì hít thở, viết công thức ra giấy nháp trước.
+CẤT: Nam | tờ giấy nháp
 CẢNH: cổng trường
 CÓ: Nam (lo); Khánh (lo); Vy (cười)
 KỂ: Sáng hôm sau, sân trường đông hơn mọi ngày, ai cũng cầm thẻ dự thi.
@@ -54,10 +54,13 @@ Khánh (lo): Trong cặp đây, tớ vẫn chưa dám bỏ.
 Nam (nghiêm): Bỏ đi, mang vào là cậu chỉ nghĩ đến nó thôi.
 Khánh (thương): Ừ, bỏ thật. Tớ ôn được hai dạng rồi, tự làm vậy.
 CẦM: Khánh | tờ phao | BỎ PHAO
-CẤT: Khánh | tờ phao
+ĐẶT: Khánh | tờ phao
+CẤT: Nam | thẻ dự thi
+TRAO: Khánh -> Vy | máy tính cầm tay | 2.4
+CẤT: Vy | máy tính cầm tay
 Vy (cười): Vào phòng thôi, nhớ câu quen làm trước nhé.
 CẢNH: lớp học
-CÓ: Cô Lan (nghiêm); Nam (lo); Khánh (lo)
+CÓ: Cô Lan (nghiêm); Nam (lo); Khánh (lo); Vy (cười)
 KỂ: Trong phòng thi, cô Lan phát đề và nhắc cả lớp kiểm tra mã đề.
 CẦM: Cô Lan | bài thi | TOÁN
 Cô Lan (nghiêm): Điện thoại tắt nguồn, tài liệu để ngoài cửa lớp.
@@ -73,6 +76,7 @@ Cô Lan (nghiêm): Còn năm phút, các em kiểm tra họ tên và mã đề.
 TRAO: Nam -> Cô Lan | bài thi | 2.4
 Nam (cười): Em nộp bài ạ, câu cuối em chưa làm trọn.
 Cô Lan (cười): Trình bày rõ thế này, phần đúng vẫn được điểm.
+CẤT: Cô Lan | bài thi
 CẢNH: cổng trường
 CÓ: Nam (cười); Khánh (cười); Vy (cười)
 KỂ: Ra khỏi phòng thi, ba đứa đứng dưới gốc phượng thở phào.
