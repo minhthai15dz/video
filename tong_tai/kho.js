@@ -57,6 +57,12 @@ const KHO = [
     ['thu_thu', 'Thủ thư', { nu: 1, ao: '#7a5a8c', vay: '#7a5a8c', toc: 'bui', mau: '#4b4643', do: 'nut', kinh: 1, giay: '#3a3340' }, 'cuoi'],
     ['ky_thuat_vien', 'Kỹ thuật viên', { ao: '#e07b39', quan: '#3a3f4a', toc: 'nam', mau: '#2a2320', do: 'nut', giay: '#2b2b2b' }, 'n'],
   ]],
+  ['TRINH THÁM · BÍ ẨN', [
+    ['tham_tu', 'Thám tử', { nu: 1, ao: '#6b4a2f', quan: '#3a3340', toc: 'bob', mau: '#2b2226', do: 'vestmo', so: '#f4ead2', giay: '#2b2b2b' }, 'lanh'],
+    ['hoa_si', 'Họa sĩ', { ao: '#4a5a6c', quan: '#3a3f4a', toc: 'roi', mau: '#3b2a24', do: 'nut', giay: '#7a4a2a' }, 'n'],
+    ['chu_quan_ca_phe', 'Chủ quán cà phê', { nu: 1, ao: '#7a4a2a', quan: '#4f3a2a', toc: 'bui', mau: '#2b2226', do: 'tapde', td: '#f4ead2', giay: '#2b2b2b' }, 'cuoi'],
+    ['khach_quen', 'Ông khách quen', { da: '#f6dfc6', ao: '#5a6b7d', quan: '#3a3f4a', toc: 'hoi', mau: '#a9a59d', do: 'vest', cavat: '#7a1622', ria: '#a9a59d', giay: '#2b2b2b' }, 'thuong'],
+  ]],
   ['CỔ TRANG · XUYÊN KHÔNG', [
     ['hoang_de', 'Hoàng đế', { ao: '#e8b42e', vay: '#e8b42e', vien: '#a8201e', toc: 'vua', do: 'bao', theu: '#a8201e', ria: '#1d1816', rau2: 1 }, 'lanh'],
     ['hoang_hau', 'Hoàng hậu', { nu: 1, son: '#b3162a', ao: '#b01f2e', vay: '#b01f2e', vien: '#e8b42e', toc: 'phuong', do: 'bao', theu: '#e8b42e' }, 'vua'],
