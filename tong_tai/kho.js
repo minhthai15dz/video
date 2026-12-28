@@ -47,6 +47,15 @@ const KHO = [
     ['ba_cu', 'Bà cụ xóm trọ', { nu: 1, da: '#fbe9d6', ao: '#8c4f8f', quan: '#3a3340', toc: 'bui', mau: '#c9c2b8', do: 'hoa', giay: '#7a4a2a' }, 'cuoi'],
     ['chau_gai', 'Cháu gái', { nu: 1, ao: '#f2c14e', quan: '#4f6fa3', toc: 'duoi', do: 'hoodie', giay: '#f4f4f0' }, 'cuoi'],
     ['shipper', 'Shipper giao hàng', { ao: '#e07b39', quan: '#3a3f4a', toc: 'mu', do: 'nut', giay: '#2b2b2b' }, 'cuoi'],
+    ['chang_trai_que', 'Chàng trai quê', { ao: '#3f6f8f', quan: '#3a3f4a', toc: 'nam', mau: '#2a2320', do: 'hoodie', balo: '#8a6a45', giay: '#f4f4f0' }, 'thuong'],
+    ['co_ban_tra', 'Cô bán trà', { nu: 1, ao: '#c65b6b', quan: '#4f6fa3', toc: 'duoi', mau: '#3b2a24', do: 'tapde', td: '#fff3d6', giay: '#7a4a2a' }, 'cuoi'],
+    ['nhan_vien_ga', 'Nhân viên ga', { nu: 1, ao: '#2f6f8f', quan: '#26365a', toc: 'bob', mau: '#2b2226', do: 'nut', giay: '#17171c' }, 'n'],
+  ]],
+  ['KHOA HỌC VIỄN TƯỞNG · AI', [
+    ['robot', 'Robot', { da: '#dfe6ee', ao: '#8fa3b8', quan: '#5a6b7d', toc: 'anten', do: 'nut', robot: 1, giay: '#3a4654' }, 'cuoi'],
+    ['ky_su_tre', 'Kỹ sư trẻ', { nu: 1, ao: '#2f8f7a', quan: '#33414f', toc: 'duoi', mau: '#2b2226', do: 'hoodie', giay: '#f4f4f0' }, 'cuoi'],
+    ['thu_thu', 'Thủ thư', { nu: 1, ao: '#7a5a8c', vay: '#7a5a8c', toc: 'bui', mau: '#4b4643', do: 'nut', kinh: 1, giay: '#3a3340' }, 'cuoi'],
+    ['ky_thuat_vien', 'Kỹ thuật viên', { ao: '#e07b39', quan: '#3a3f4a', toc: 'nam', mau: '#2a2320', do: 'nut', giay: '#2b2b2b' }, 'n'],
   ]],
   ['CỔ TRANG · XUYÊN KHÔNG', [
     ['hoang_de', 'Hoàng đế', { ao: '#e8b42e', vay: '#e8b42e', vien: '#a8201e', toc: 'vua', do: 'bao', theu: '#a8201e', ria: '#1d1816', rau2: 1 }, 'lanh'],
@@ -94,11 +103,13 @@ tocTruoc = function (g, k, c = {}) {
   if (k === 'mu_tru') { duong(g, 'M-138 20C-156 -120 -70 -160 0 -160C70 -160 156 -120 138 20L108 6C112 -50 96 -76 60 -80L0 -62L-60 -80C-96 -76 -112 -50 -108 6Z', '#aab4c0', 8); duong(g, 'M-12 -158L0 -200L12 -158Z', '#e8b42e', 6); duong(g, 'M0 -196C40 -250 90 -230 96 -190C70 -206 40 -196 0 -186Z', '#d3222f', 6); elip(g, 0, -106, 14, 18, '#e8b42e', 5); }
   if (k === 'trum') duong(g, 'M-134 60C-160 -96 -80 -158 0 -162C80 -158 160 -96 134 60C120 -40 90 -78 0 -84C-90 -78 -120 -40 -134 60Z', '#2a2a32', 8);
   if (k === 'mu') { duong(g, 'M-124 -20C-124 -60 -112 -78 -100 -84L100 -84C112 -78 124 -60 124 -20L108 -70L-108 -70Z', '#2a2320', 5); duong(g, 'M-122 -74Q-128 -160 0 -166Q128 -160 122 -74Z', '#26365a', 7); duong(g, 'M-116 -78Q20 -104 150 -62Q90 -50 -116 -62Z', '#17203a', 6); elip(g, 8, -124, 17, 17, '#ffcf33', 5); }
+  if (k === 'anten') { duong(g, 'M-128 -30C-140 -110 -80 -150 0 -150C80 -150 140 -110 128 -30C118 -70 96 -104 40 -112L0 -102L-40 -112C-96 -104 -118 -70 -128 -30Z', '#aebccb', 7); duong(g, 'M0 -148L0 -208', 0, 10, '#5a6b7d'); elip(g, 0, -220, 17, 17, '#ffcf33', 6); [-1, 1].forEach(s => duong(g, `M${s * 126} -52h${s * 26}v64h${-s * 26}z`, '#8fa3b8', 7)); }
   if (c.muyta) { duong(g, 'M-66 -116L-54 -170Q0 -184 54 -170L66 -116Q0 -134 -66 -116Z', '#fff', 6); g.fillStyle = '#d3222f'; g.fillRect(-6, -164, 12, 34); g.fillRect(-17, -153, 34, 12); }
   if (c.voan) { duong(g, 'M-72 -120Q0 -158 72 -120L58 -150L34 -138L0 -168L-34 -138L-58 -150Z', '#eef3f8', 5); [-34, 0, 34].forEach(x => elip(g, x, -138, 5, 5, '#8fd0f5', 2)); }
 };
 mat = function (g, e, m, c, t) {
   const L = { x: -26, y: -12 }, R = { x: 62, y: -12 };
+  if (c.robot) { g.save(); g.translate(20, 6); duong(g, 'M-92 -58h184v104q0 22 -22 22h-140q-22 0 -22 -22z', '#26365a', 8); const mau = e === 'khoc' || e === 'thuong' ? '#8fd0f5' : e === 'soc' ? '#ffcf33' : '#5ff2c8'; for (const x of [-46, 42]) { elip(g, x, -18, e === 'soc' ? 21 : 17, e === 'soc' ? 21 : 13, mau, 5); elip(g, x - 5, -24, 5, 5, '#fff'); } if (m >= .12) { for (let i = -3; i <= 3; i++) { const h = 6 + 16 * Math.abs(Math.sin(t * 12 + i)); g.fillStyle = mau; g.fillRect(i * 15 - 4, 38 - h / 2, 8, h); } } else co(g, -24, 40, 4, e === 'khoc' ? 28 : 54, 32, 40, 8, mau); g.restore(); return; }
   if (e === 'lanh' && !c.kinhden) { // lạnh lùng
     g.save(); g.translate(20, 6); for (const p of [{ x: -46, y: -16 }, { x: 42, y: -16 }]) { g.save(); g.beginPath(); g.rect(p.x - 40, p.y - 8, 80, 40); g.clip(); elip(g, p.x, p.y, 27, 19, '#fff', 6); elip(g, p.x + 2, p.y + 2, 11, 12, DEN); elip(g, p.x - 2, p.y - 2, 3.5, 3.5, '#fff'); g.restore(); co(g, p.x - 32, p.y - 5, p.x, p.y - 14, p.x + 32, p.y - 5, 10); } co(g, -82, -56, -50, -58, -16, -38, 16); co(g, 80, -56, 48, -58, 14, -38, 16); co(g, 4, 2, 20, 26, 2, 30, 7); if (m < .12) co(g, -18, 62, 6, 58, 30, 62, 9); g.restore(); if (m >= .12) _mieng(g, m); 
   } else if (e === 'khoc' || e === 'yeu' ) {
