@@ -1,0 +1,82 @@
+TÊN: Chiếc Ô Vàng Trước Cổng Nhà
+NHẠC: nhe_nhang
+VAI: Mai = cô gái hàng xóm; Tuấn = chàng trai hàng xóm; Bà Năm = bà hàng xóm
+# Hư cấu thanh mai trúc mã. Dọc 9:16, nhạc nhẹ nhàng. Trao đồ: chìa khóa, hộp bút màu, ô che mưa, lá thư.
+
+CẢNH: cổng làng
+CÓ: Mai (lo); Tuấn (cười)
+KỂ: Mười năm xa quê, Mai trở về để bán căn nhà cũ của bà ngoại.
+CẦM: Tuấn | chìa khóa | NHÀ MAI
+Tuấn (cười): Về rồi à? Chìa khóa nhà cậu, tớ giữ đúng mười năm đấy.
+Mai (ngơ): Cậu vẫn ở nhà bên cạnh à? Tớ tưởng cậu lên phố rồi.
+Tuấn (cười): Tớ mở tiệm sửa xe đầu làng. Nhà cậu tớ quét sân mỗi tuần.
+TRAO: Tuấn -> Mai | chìa khóa | 2.4
+Mai (thương): Cảm ơn cậu. Mai tớ gặp người mua, chắc bán nhanh thôi.
+Tuấn (lo): Bán thật à? Cây hoa giấy trước cổng bà trồng vẫn nở kìa.
+Mai (lo): Tớ ở phố quen rồi. Nhà để không cũng xuống cấp dần.
+VÀO: Bà Năm
+Bà Năm (cười): Mai đấy à? Lớn quá, bà suýt không nhận ra.
+Mai (cười): Cháu chào bà Năm. Bà vẫn khỏe chứ ạ?
+Bà Năm (cười): Khỏe. Thằng Tuấn nó chăm nhà cháu còn hơn nhà nó.
+Tuấn (ngơ): Bà nói quá rồi. Hàng xóm với nhau, có gì đâu ạ.
+Bà Năm (cười): Hàng xóm nào mười năm không quên tưới cây hộ?
+CẢNH: nhà quê
+CÓ: Mai (ngơ); Tuấn (cười)
+KỂ: Trong nhà, mọi thứ gọn gàng như mới có người ở hôm qua.
+Mai (ngơ): Sao bàn ghế không bụi? Cậu dọn cả trong nhà à?
+Tuấn (cười): Tháng nào tớ cũng mở cửa cho thoáng, sợ mối ăn tủ.
+CẦM: Tuấn | hộp bút màu | CỦA MAI
+Tuấn (cười): Cái này tớ giữ trong ngăn kéo. Hộp bút màu của cậu đấy.
+TRAO: Tuấn -> Mai | hộp bút màu | 2.4
+Mai (sốc): Hộp bút hồi lớp năm... Cậu còn giữ thật à?
+Tuấn (cười): Hồi đó cậu cho tớ mượn, chưa kịp trả thì cậu chuyển đi.
+Mai (thương): Tớ khóc cả tuần vì mất hộp bút này đấy.
+Tuấn (ngơ): Vậy mà mười năm không thèm nhắn tin đòi lại.
+Mai (cười): Nhắn rồi cậu bảo mất thì sao. Thà cứ nghĩ nó còn ở đây.
+Tuấn (lo): Mai này, người mua nhà hẹn mấy giờ?
+Mai (lo): Chín giờ sáng mai. Họ trả giá cũng được.
+Tuấn (thương): Ừ. Nhà của cậu, cậu quyết thế nào cũng được.
+Mai (lo): Cậu không giận tớ à? Tớ về là đòi bán nhà luôn.
+Tuấn (cười): Giận thì tớ đã không quét sân mười năm rồi.
+Mai (cười): Cậu nói chuyện vẫn y như hồi nhỏ, chẳng vòng vo gì cả.
+CẢNH: chợ
+CÓ: Mai (cười); Bà Năm (cười)
+KỂ: Chiều hôm ấy, Mai ra chợ mua ít đồ cúng bà ngoại.
+Bà Năm (cười): Mua cam này này, bà ngoại cháu thích cam vườn nhà bà.
+Mai (cười): Bà nhớ cả sở thích của bà cháu cơ ạ?
+Bà Năm (thương): Nhớ chứ. Bà cháu hay ngồi cổng chờ cháu đi học về.
+CẦM: Mai | ô che mưa | Ô VÀNG
+Mai (lo): Trời sắp mưa rồi bà ơi, cháu đưa bà về nhé.
+VÀO: Tuấn
+Tuấn (cười): Mưa đầu mùa đấy. Hai bà cháu trú tạm quán nước đi.
+Mai (cười): Cậu cầm ô đưa bà Năm về trước, tớ chạy theo sau.
+TRAO: Mai -> Tuấn | ô che mưa | 2.4
+Tuấn (ngơ): Ô vàng này... giống cái ô hồi nhỏ tớ hay che cho cậu.
+Mai (cười): Tớ mua lại đúng màu vàng. Đi mưa là nhớ cậu cầm ô chạy theo.
+Bà Năm (cười): Hồi nhỏ hai đứa chung một ô, đứa nào cũng ướt nửa vai.
+Tuấn (thương): Mai cậu bán nhà rồi, chắc lâu mới về nữa nhỉ.
+Mai (lo): Ừ... chắc Tết tớ mới về thăm bà Năm được.
+Bà Năm (thương): Tết thì lâu lắm cháu ạ. Làng mình giờ ít người trẻ ở lại.
+Mai (thương): Cháu biết. Đi xa rồi mới thấy nhớ tiếng gà gáy ở quê.
+Tuấn (cười): Mai bán nhà xong, tớ giữ chìa khóa hộ chủ mới luôn nhé.
+Mai (ngơ): Cậu đùa kiểu gì mà nghe buồn thế hả Tuấn?
+CẢNH: nhà quê
+CÓ: Mai (lo); Tuấn (lo)
+KỂ: Tối đó, Mai tìm thấy lá thư mình viết năm mười tám tuổi, chưa từng gửi.
+CẦM: Mai | lá thư | GỬI TUẤN
+Mai (lo): Tuấn này, tớ có cái này muốn đưa cậu từ lâu rồi.
+TRAO: Mai -> Tuấn | lá thư | 2.6
+Tuấn (ngơ): Thư gửi tớ à? Sao bây giờ mới đưa?
+Mai (thương): Hồi đó tớ viết là lớn lên sẽ về mở lớp vẽ ở làng.
+Tuấn (cười): Thế mà giờ về lại đòi bán nhà trước tiên.
+Mai (cười): Tớ sợ về rồi không nỡ đi nữa. Ai ngờ sợ đúng thật.
+Tuấn (lo): Vậy mai cậu còn gặp người mua không?
+Mai (cười): Không. Tớ hủy hẹn rồi. Tớ ở lại thử một tháng.
+Tuấn (sốc): Thật không? Cậu đừng trêu tớ đấy nhé.
+Mai (cười): Thật. Lớp vẽ cuối tuần, cậu sửa mái hiên giúp tớ nhé.
+TRAO: Tuấn -> Mai | ô che mưa | 2.4
+Tuấn (cười): Ô của cậu đây. Từ nay mưa thì hai đứa vẫn chung một ô.
+Mai (cười): Ừ. Nhưng lần này không ai ướt nửa vai nữa đâu.
+Tuấn (cười): Mai tớ qua sửa mái hiên sớm. Cậu pha trà nhé.
+Mai (cười): Ừ, trà sen nhà bà ngoại. Mười năm rồi tớ mới pha lại.
+KẾT: Mười năm giữ một chiếc chìa khóa | Có những nhà không nỡ bán, vì người bên cạnh chưa từng rời đi
