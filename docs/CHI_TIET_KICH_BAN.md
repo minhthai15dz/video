@@ -134,3 +134,21 @@ cửa sổ -190 170 100 110
 đồ "chậu cây" 200 440 0
 đồ "cái ghế" 170 330 -30
 ```
+
+## Kịch tính: cầm, trao, đặt đồ vật
+
+Ba dòng lệnh dùng cho mọi thể loại (kiểu thoại nhiều vai), đồ vật có định danh riêng và quyền cầm được theo dõi xuyên cảnh:
+
+```text
+CẦM: Tuấn | gói hàng | THUỐC BỔ
+TRAO: Tuấn -> Bà Sáu | gói hàng | 2.6
+ĐẶT: Bà Sáu | gói hàng
+CẦM: Chú Bảo | gói hàng
+```
+
+- `CẦM: Tên | đồ vật | chữ trên đồ` — chữ có thể bỏ. Đồ bám tay người cầm qua các câu sau.
+- `TRAO: Người đưa -> Người nhận | đồ vật | giây | chữ` — giây (1,2–4) và chữ đều có thể bỏ. Hai người cùng đưa tay, đồ đi theo cung giữa hai bàn tay rồi ở lại tay người nhận.
+- `ĐẶT: Tên | đồ vật` — đồ nằm yên tại chỗ đặt; người khác muốn lấy phải viết dòng `CẦM` mới.
+- `CẤT: Tên | đồ vật` — cất đồ đi hẳn (ví dụ trước khi đổi cảnh), không hiện nữa.
+- Người trao phải đang cầm đồ; trao đồ chưa cầm, đồ không có trong kho (`tong_tai/do_vat.js`) hoặc viết sai dạng đều bị báo rõ ở mục lưu ý, không âm thầm bỏ qua.
+- Kịch bản mẫu: `tong_tai/phim/xom_tro_shipper.txt` (xóm trọ, bà cháu, giả danh shipper).
