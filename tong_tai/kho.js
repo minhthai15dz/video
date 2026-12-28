@@ -81,6 +81,13 @@ const KHO = [
     ['ba_hang_xom', 'Bà hàng xóm', { nu: 1, da: '#fbe9d6', ao: '#5f7fa8', quan: '#3a3340', toc: 'bui', mau: '#c9c2b8', do: 'hoa', giay: '#7a4a2a' }, 'cuoi'],
     ['ban_than_nu', 'Bạn thân nữ', { nu: 1, ao: '#f2c14e', quan: '#4f6fa3', toc: 'bob', mau: '#2b2226', do: 'hoodie', giay: '#f4f4f0' }, 'cuoi'],
   ]],
+  ['THI CỬ · HỌC ĐƯỜNG', [
+    ['hoc_sinh_nam', 'Học sinh nam', { ao: '#fff', quan: '#2b3a55', toc: 'nam', mau: '#2a2320', do: 'nut', balo: '#2f62b0', giay: '#17171c' }, 'cuoi'],
+    ['hoc_sinh_nu', 'Học sinh nữ', { nu: 1, ao: '#fff', vay: '#2b3a55', toc: 'duoi', mau: '#3b2a24', do: 'nut', balo: '#e0607a', giay: '#17171c' }, 'cuoi'],
+    ['ban_cung_ban', 'Bạn cùng bàn', { ao: '#fff', quan: '#3a4a3a', toc: 'cua', mau: '#1d1816', do: 'nut', balo: '#e07b39', giay: '#f4f4f0' }, 'cuoi'],
+    ['co_giao', 'Cô giáo', { nu: 1, ao: '#7a3a5a', vay: '#5a2a44', toc: 'bui', mau: '#3b2a24', do: 'nut', kinh: 1, giay: '#17171c' }, 'cuoi'],
+    ['thay_giao', 'Thầy giáo', { ao: '#33414f', quan: '#26303a', toc: 'nam', mau: '#2a2320', do: 'nut', kinh: 1, giay: '#17171c' }, 'n'],
+  ]],
   ['CỔ TRANG · XUYÊN KHÔNG', [
     ['hoang_de', 'Hoàng đế', { ao: '#e8b42e', vay: '#e8b42e', vien: '#a8201e', toc: 'vua', do: 'bao', theu: '#a8201e', ria: '#1d1816', rau2: 1 }, 'lanh'],
     ['hoang_hau', 'Hoàng hậu', { nu: 1, son: '#b3162a', ao: '#b01f2e', vay: '#b01f2e', vien: '#e8b42e', toc: 'phuong', do: 'bao', theu: '#e8b42e' }, 'vua'],
