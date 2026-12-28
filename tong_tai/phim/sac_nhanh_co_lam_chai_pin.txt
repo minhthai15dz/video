@@ -1,0 +1,89 @@
+TÊN: Sạc Nhanh Có Thật Làm Chai Pin?
+NHẠC: nhe_nhang
+VAI: Tuấn = shipper trẻ; Chị Mai = kỹ thuật viên nữ
+# Tin công nghệ đã kiểm chứng 29/12/2026 (hồ sơ phim 9: Apple, Battery University BU-702, FPT Shop). Nhân vật Tuấn/chị Mai là nhân vật gốc hư cấu. Dọc 9:16, nhạc nhẹ nhàng. Không nhắc thương hiệu điện thoại trong thoại, không khẳng định sạc nhanh hoàn toàn vô hại.
+
+CẢNH: tiệm sửa điện thoại
+CÓ: Tuấn (lo); Chị Mai (cười)
+KỂ: Sạc nhanh làm chai pin, hay chính thói quen của bạn mới làm pin chai?
+CẦM: Tuấn | điện thoại | PIN 18% ỐP NÓNG
+Tuấn (lo): Chị Mai ơi, máy em mới dùng mà pin đã tụt nhanh quá.
+Chị Mai (ngơ): Em sạc kiểu gì mà mặt máy nóng ran thế này?
+Tuấn (lo): Em sợ sạc nhanh chai pin nên chỉ dám sạc chậm qua đêm.
+Tuấn (lo): Ban ngày em chạy giao hàng, máy để trên xe ngoài nắng.
+Tuấn (ngơ): Lúc nghỉ em vừa cắm sạc vừa chơi game cho đỡ buồn.
+Chị Mai (nghiêm): Ốp của em cũng dày cộp, máy nóng mà không thoát nhiệt được.
+Tuấn (lo): Vậy là củ sạc nhanh của em làm chai pin hả chị?
+Chị Mai (cười): Khoan kết tội củ sạc, mình kiểm tra thói quen trước đã.
+KỂ: Tuấn ngơ ngác, vì thủ phạm có thể không nằm trong củ sạc.
+Tuấn (ngơ): Thế cái gì mới thật sự làm pin em yếu đi hả chị?
+CẢNH: tiệm sửa điện thoại
+CÓ: Tuấn (lo); Chị Mai (nghiêm)
+KỂ: Chị Mai nhận máy, tháo ốp dày ra và đặt ốp lên quầy mát.
+TRAO: Tuấn -> Chị Mai | điện thoại | 2.4 | PIN 18% NÓNG
+CẦM: Chị Mai | ốp điện thoại dày | ỐP DÀY
+ĐẶT: Chị Mai | ốp điện thoại dày
+Chị Mai (nghiêm): Em sờ thử mặt lưng máy xem, nóng hơn bình thường nhiều không?
+Tuấn (lo): Nóng thật chị ạ, cầm lâu là rát tay luôn.
+CẦM: Chị Mai | nhiệt kế | MÁY NÓNG
+Chị Mai (nghiêm): Nhiệt mới là kẻ thù lớn của pin lithium đấy em.
+Chị Mai (nghiêm): Pin ấm lên khi sạc, lâu ngày cũng làm giảm tuổi thọ pin.
+Tuấn (ngơ): Nhưng em sạc chậm qua đêm, sao máy vẫn nóng hả chị?
+Chị Mai (nghiêm): Vì em sạc trong ốp dày, lại để máy đầy pin suốt đêm.
+Chị Mai (cười): Máy nóng khi sạc thì nên tháo ốp ra cho thoát nhiệt.
+Tuấn (ngơ): Hóa ra sạc chậm mà nóng vẫn hại như thường hả chị?
+Chị Mai (cười): Đúng, chậm hay nhanh, nóng kéo dài đều không tốt cho pin.
+KỂ: Tuấn nhìn chiếc ốp dày trên quầy, manh mối đầu tiên đã lộ diện.
+Tuấn (ngơ): Vậy sạc nhanh có tội gì không hả chị?
+ĐẶT: Chị Mai | nhiệt kế
+CẢNH: tiệm sửa điện thoại
+CÓ: Tuấn (ngơ); Chị Mai (cười)
+CẦM: Chị Mai | củ sạc nhanh | SẠC NHANH
+KỂ: Chị Mai cắm đầu cáp của củ sạc nhanh vào máy, chỉ số phần trăm pin.
+CẦM: Chị Mai | điện thoại | PIN 52%
+Tuấn (ngơ): Ơ, pin lên nhanh thế này mà chị không sợ chai à?
+Chị Mai (cười): Sạc nhanh không trực tiếp làm chai pin nếu máy thiết kế phù hợp.
+Chị Mai (cười): Bộ sạc đạt chuẩn và hệ thống quản lý năng lượng sẽ canh chừng.
+Tuấn (lo): Nhưng pin nạp nhanh thì máy phải nóng hơn chứ chị?
+Chị Mai (nghiêm): Đúng, sạc nhanh sinh nhiệt nhiều hơn, nên phải sạc chỗ mát.
+CẦM: Chị Mai | điện thoại | PIN 78%
+Chị Mai (cười): Khi pin đạt khoảng bảy mươi đến tám mươi phần trăm, máy giảm tốc nạp.
+CẦM: Chị Mai | điện thoại | PIN 92%
+Chị Mai (cười): Càng gần đầy, máy càng tự giảm dần dòng sạc xuống.
+Tuấn (ngơ): Vậy đoạn cuối sạc chậm lại là máy tự bảo vệ pin hả chị?
+Chị Mai (cười): Đúng rồi, máy nóng quá phần mềm còn giới hạn sạc trên tám mươi phần trăm.
+Chị Mai (nghiêm): Đừng sạc ngoài nắng trên ba mươi lăm độ, pin giảm tuổi thọ vĩnh viễn.
+Chị Mai (cười): Vùng dễ chịu nhất cho pin là mười sáu đến hai mươi hai độ.
+ĐẶT: Chị Mai | củ sạc nhanh
+CẢNH: tiệm sửa điện thoại
+CÓ: Tuấn (lo); Chị Mai (nghiêm)
+KỂ: Tuấn chợt nhớ những đêm máy nằm đầy pin trong phòng nóng.
+Tuấn (lo): Thế để pin đầy qua đêm có hại không hả chị Mai?
+Chị Mai (nghiêm): Để lâu ở mức đầy, pin mất dung lượng nhiều hơn để lưng chừng.
+Chị Mai (nghiêm): Phòng thí nghiệm ước tính sau một năm ở hai mươi lăm độ này.
+Chị Mai (nghiêm): Giữ pin ở bốn mươi phần trăm còn khoảng chín mươi sáu phần trăm dung lượng.
+Chị Mai (nghiêm): Giữ đầy một trăm phần trăm chỉ còn khoảng tám mươi phần trăm thôi.
+Tuấn (lo): Trời nóng bốn mươi độ thì sao hả chị?
+Chị Mai (nghiêm): Khi ấy ước tính còn khoảng tám mươi lăm so với sáu mươi lăm phần trăm.
+Chị Mai (cười): Nhưng đó là số lưu trữ thí nghiệm, không phải đo trên máy của em.
+Tuấn (ngơ): Vậy vừa sạc vừa chơi game cũng làm máy nóng thêm hả chị?
+Chị Mai (nghiêm): Đúng, nhiệt từ game cộng với nhiệt sạc làm pin khổ nhất.
+CẦM: Chị Mai | cáp sạc | CÁP KÉM
+Chị Mai (nghiêm): Củ sạc và cáp kém chất lượng cũng là rủi ro riêng, đừng ham rẻ.
+ĐẶT: Chị Mai | cáp sạc
+Chị Mai (cười): Tính năng sạc tối ưu giúp máy bớt ngồi lâu ở trạng thái đầy.
+CẢNH: tiệm sửa điện thoại
+CÓ: Tuấn (cười); Chị Mai (cười)
+TRAO: Chị Mai -> Tuấn | điện thoại | 2.4 | PIN 92% MÁT
+KỂ: Tuấn cầm lại máy, lần này máy đã mát hơn hẳn.
+Tuấn (ngơ): Vậy em không cần sợ củ sạc nhanh nữa hả chị?
+Chị Mai (cười): Sạc nhanh khi máy mát và bộ sạc đạt chuẩn thì ít hại hơn nhiều.
+Tuấn (cười): Em sẽ tháo ốp khi máy nóng và sạc ở chỗ mát.
+Tuấn (cười): Lúc sạc em cũng không chơi game nặng nữa đâu chị.
+Chị Mai (cười): Cần gấp thì sạc nhanh ban ngày, đừng ngâm đầy nóng qua đêm.
+Tuấn (cười): Mai em giao hàng, pin yếu là em ghé chỗ mát sạc nhanh luôn.
+ĐẶT: Tuấn | điện thoại
+CẦM: Tuấn | ốp điện thoại dày | ỐP DÀY
+Tuấn (cười): Còn bạn, bạn sạc nhanh hay chỉ dám sạc chậm?
+Chị Mai (cười): Bình luận thói quen của bạn và đăng ký xem phim sau nhé.
+KẾT: Sạc nhanh không phải thủ phạm chính | Nhiệt cao và ngồi lâu ở mức đầy mới là kẻ thù của pin
