@@ -1,0 +1,55 @@
+name: Kiem tra Anime kinh di
+on:
+  push:
+    branches: [codex/horror-anime]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Cai bo ve
+        run: |
+          bash .github/cai_goi.sh
+          pip install -q numpy playwright
+          python -m playwright install chromium
+      - name: Ve thu nam tap
+        env:
+          BO_VE: egl
+        run: |
+          python -u - <<'PY'
+          import base64, json, pathlib, sys
+          sys.path.insert(0, 'anime')
+          from playwright.sync_api import sync_playwright
+          import lam_phim as P
+          out=pathlib.Path('horror-preview');out.mkdir(exist_ok=True)
+          with sync_playwright() as p:
+              browser,page,errors=P.mo(p)
+              page.set_default_timeout(120000)
+              report=[]
+              for episode in range(1,6):
+                  script=pathlib.Path(f'anime/mau/kinh_di_tap_{episode}.txt').read_text()
+                  data=page.evaluate('''s=>{const k=docKB(s,{kieu:'duhoc'});const tl=dungKB(k,k.loi.map(l=>Math.max(.8,l.loi.split(/\\s+/).length/3.5)));ENV_=Array.from({length:Math.ceil(tl.T*60)+60},(_,i)=>Math.abs(Math.sin(i*.21))*.7);return{title:k.ten,warnings:k.bao,missing:k.thieu,seconds:tl.T,scenes:tl.canh.map(c=>({t0:c.t0,t1:c.t1}))}}''',script)
+                  print(json.dumps({'episode':episode,**data},ensure_ascii=False),flush=True)
+                  assert not data['warnings'] and not data['missing'], data
+                  for i,scene in enumerate(data['scenes']):
+                      t=min(scene['t1']-.1,scene['t0']+2)
+                      frame=page.evaluate("t=>veKB(t).toDataURL('image/jpeg',.82).split(',')[1]",t)
+                      (out/f'tap-{episode}-canh-{i+1}.jpg').write_bytes(base64.b64decode(frame))
+                  assert not errors, errors
+                  report.append({'episode':episode,**data})
+              browser.close()
+          (out/'report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: anime-kinh-di-preview
+          path: horror-preview
+          retention-days: 3

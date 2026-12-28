@@ -1,0 +1,71 @@
+TÊN: Xóm trọ thu tiền bằng tên - Tập 3: CON CHÓ ĂN CHỮ
+VAI: An = An giao hàng; Vy = Vy điều dưỡng; Huy = Huy thợ điện; Bà Mận = Bà Mận chủ trọ; Nhi = Nhi áo vàng; Ông Lộc = Ông Lộc trong gương; Khâu Miệng = Khâu Miệng; Bà Đếm Bóng = Bà Đếm Bóng; Chó Giấy = Chó Giấy
+NGƯỜI KỂ: giọng Minh Đức
+NHẠC: tat
+KHUNG: XÓM TRỌ THU TIỀN BẰNG TÊN | TẬP 3
+
+
+CẢNH: phòng trọ, đêm
+CÓ: An (lạnh, cầm điện thoại); Vy (lạnh, cầm đèn pin)
+KỂ: Vy ghi lại những gì đã thấy thay vì đoán mò.
+KỂ: Bóng lệch nhịp.
+KỂ: Ký ức bị mất.
+KỂ: Dấu vết điện tử tồn tại lâu hơn.
+KỂ: Mỗi chi tiết đều có thể cứu họ.
+An (bình thường): Nó có lấy được tôi không?
+Vy (lạnh): Tôi chưa biết.
+Vy (lạnh): Nhưng mình còn nhớ Huy.
+Vy (lạnh): Nghĩa là chưa quá muộn.
+
+CẢNH: Hành lang mất tên
+CÓ: An (lạnh, cầm điện thoại); Vy (lạnh, cầm đèn pin); Chó Giấy (rình rập)
+KỂ: Sinh vật bỏ qua bàn tay An, nhưng lập tức ngoạm vào chữ trên sổ.
+KỂ: Lần này họ tìm được một quy luật trước khi trở thành nạn nhân của nó.
+Vy (lạnh): Nó không tìm người.
+Vy (lạnh): Nó tìm mực!
+An (bình thường): Đi!
+An (bình thường): Trước khi nó ăn hết cái khăn!
+
+CẢNH: Phòng giữ sổ
+CÓ: An (lạnh, cầm điện thoại); Vy (lạnh, cầm đèn pin); Bà Mận (buồn, cầm sổ đỏ); Nhi (buồn, cầm thỏ vải)
+KỂ: Căn phòng bà Mận vẫn sáng đèn như mọi tối.
+KỂ: Nhi ngủ yên bên chiếc lược gỗ.
+KỂ: Chính sự bình thường ấy khiến lời thú nhận tiếp theo càng khó nghe.
+An (bình thường): Huy mất rồi.
+An (bình thường): Bóng tôi cũng không còn nghe lời.
+An (bình thường): Bà định giấu đến bao giờ?
+Bà Mận (buồn): Năm ấy bác sĩ nói Nhi không qua khỏi.
+Bà Mận (buồn): Có người đứng ngoài phòng bệnh, bảo còn cách cứu.
+Vy (lạnh): Người mặc áo mưa?
+
+CẢNH: Phòng giữ sổ
+CÓ: An (lạnh, cầm điện thoại); Vy (lạnh, cầm đèn pin); Bà Mận (buồn, cầm sổ đỏ); Nhi (buồn, cầm thỏ vải)
+KỂ: Bà Mận từng nghĩ một chữ ký chỉ liên quan đến mình.
+KỂ: Mãi sau, bà mới hiểu lời hứa cứu một người có thể được trả bằng sự biến mất của nhiều người khác.
+Bà Mận (buồn): Tôi chỉ đồng ý cho họ thuê một phòng.
+Bà Mận (buồn): Họ bảo tiền thuê sẽ trả đủ.
+An (bình thường): Họ trả bằng gì?
+Bà Mận (buồn): Tôi tưởng mình là chủ nhà.
+Bà Mận (buồn): Nhưng tôi chưa từng được chạm vào con dấu.
+
+CẢNH: Phòng giữ sổ
+CÓ: An (lạnh, cầm điện thoại); Vy (lạnh, cầm đèn pin); Ông Lộc (buồn, áp tay vào gương)
+KỂ: Trong gương, ông già nhìn căn phòng như người đã chờ quá lâu để được gọi tên.
+KỂ: Ông không xin họ cứu mình.
+KỂ: Ông chỉ muốn họ tìm đúng cách thoát.
+Ông Lộc (buồn): Tôi là người đầu tiên ký giữ sổ.
+Ông Lộc (buồn): Bà Mận chỉ trông nhà.
+An (bình thường): Phải làm gì để cứu họ?
+Ông Lộc (buồn): Đốt gáy sổ.
+Ông Lộc (buồn): Đừng đốt từng trang.
+Ông Lộc (buồn): Từng cái tên sẽ được trả lại.
+Vy (lạnh): Vì sao ông chưa làm?
+
+CẢNH: Phòng giữ sổ
+CÓ: An (lạnh, cầm điện thoại); Vy (lạnh, cầm đèn pin); Ông Lộc (buồn, áp tay vào gương); Khâu Miệng (lạnh, cầm kẹp sắt)
+KỂ: An nhớ bàn tay đỏ trong đoạn video.
+KỂ: Đó không phải vết thương.
+KỂ: Đó là dấu nhận chủ, thứ đã biến một người giữ sổ thành người không bao giờ được rời nhà.
+Ông Lộc (buồn): Chủ sổ phải ở lại.
+Ông Lộc (buồn): Nó đã bắt tôi giữ cửa suốt mười năm.
+KẾT: Xóm trọ thu tiền bằng tên | Xem tiếp tập 4
