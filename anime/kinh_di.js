@@ -12,6 +12,8 @@
   role('kdi_cho', 'Chó Giấy', 'yeu_quai', {sc:.75,giong:'Thiện Minh',kdi:'cho'});
   const poses = {'đếm bóng':'giơ tay','rình rập':'đi','áp tay vào gương':'đưa tay','đóng dấu':'nhìn tay','lật sổ':'nhìn tay','soi đèn':'giơ cao','ném khăn':'đưa tay','châm lửa':'đưa tay','bóng lệch':'bình thường'};
   for (const [name, base] of Object.entries(poses)) CUCHI[name] = u => CUCHI[base] ? CUCHI[base](u,3) : {};
+  const originalHeldParser=docCam;
+  docCam=function(text){return Object.prototype.hasOwnProperty.call(poses,text)?null:originalHeldParser(text);};
   vat('kdi_tho','thỏ vải',['con thỏ vải'],'hai',L=>{
     const c='#cfb799';L.mem(0,.02,0,.11,.14,.08,c,0,1);L.mem(0,.22,-.01,.10,.105,.08,c,0,1);
     for(const side of[-1,1]){L.mem(side*.055,.39,0,.033,.13,.025,c,0,1);L.mem(side*.12,.05,0,.045,.075,.04,c,0,1);L.mem(side*.07,-.11,-.02,.045,.05,.06,c,0,1);}
