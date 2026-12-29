@@ -1,0 +1,81 @@
+TÊN: Chiếc Xe Đạp Biến Mất Trong Sân Trường
+NHẠC: tram_lang
+VAI: Khoa = học sinh nam; Trâm = học sinh nữ; Bác Tư = bác bảo vệ trường
+# Trinh thám/bí ẩn vòng mới, nhân vật Khoa/Trâm/Bác Tư là nhân vật gốc hư cấu. Dọc 9:16, nhạc trầm lắng. Kho mới: nền sân trường cột khóa xe (khóa nguyên, vết sơn xanh, vệt bánh qua vũng nước, giấy dưới gốc cây), sân trường buổi sáng (xe sơn xanh, khóa chỉ vòng quanh cột), sân trường khóa đúng (khóa luồn qua khung xe và cột), nhà xe trường (cửa khóa chặt), nhà xe đang mở (xe nguyên vẹn); vai bác bảo vệ trường; đồ xe đạp, khóa số, tờ giấy ghi chú.
+
+CẢNH: sân trường cột khóa xe
+CÓ: Trâm (nghiêm); Khoa (lo)
+KỂ: Tan học ra sân trường, xe đạp của Khoa biến mất khỏi cột khóa xe.
+Khoa (lo): Ủa, xe của mình đâu rồi, sáng nay mình để ngay cột này mà?
+CẢNH: sân trường buổi sáng
+CÓ: Bác Tư (nghiêm); Trâm (nghiêm); Khoa (cười)
+KỂ: Sáng hôm đó, Khoa dắt chiếc xe đạp sơn xanh vào sân trường.
+Khoa (cười): Để xe ở cột này gần lớp, tan học lấy cho nhanh.
+Trâm (nghiêm): Khoa, khóa xe cho chắc vào, cột này đông người qua lại lắm.
+KỂ: Khoa luồn khóa số quanh cột, nhưng quên luồn qua khung xe.
+Khoa (cười, chỉ tay): Xong rồi, khóa số bấm chặt thế này thì ai lấy được.
+Bác Tư (nghiêm): Chiều nay trời sắp mưa lớn, các cháu để xe cẩn thận nhé.
+Trâm (lo): Bác Tư ơi, mưa lớn thì sân trường có ngập không bác?
+Bác Tư (cười): Sân thấp hay đọng nước, xe để ngoài dễ ướt lắm cháu.
+Khoa (lo): Chuông vào lớp rồi, mình chạy vào trước đây Trâm.
+KỂ: Khoa chạy vào lớp, chiếc xe đứng một mình bên cột sân trường.
+CẢNH: sân trường cột khóa xe
+CÓ: Trâm (nghiêm); Khoa (lo)
+KỂ: Tan học, mưa vừa tạnh, Khoa và Trâm chạy ra cột khóa xe.
+Khoa (lo): Xe đâu rồi, mình để ngay chỗ này, không thể mất được.
+Trâm (nghiêm): Bình tĩnh đã, nhìn quanh cột xem có dấu vết gì không.
+KỂ: Ổ khóa số vẫn nguyên trên cột, không hề có vết bị cắt.
+Khoa (ngơ): Khóa còn nguyên mà xe mất, trộm phá kiểu gì vậy Trâm?
+Trâm (nghiêm): Khóa không bị cắt thì xe bị dắt đi, không phải phá khóa.
+Khoa (lo): Dắt đi á, vậy là mình khóa xe chưa đúng cách rồi sao?
+KỂ: Trên cột có vết sơn xanh mới, đúng màu xe đạp của Khoa.
+Trâm (ngơ): Vết sơn xanh này mới cọ vào cột, còn chưa khô hẳn.
+KỂ: Vệt bánh xe in qua vũng nước, kéo dài về phía nhà xe.
+Khoa (nghiêm): Vệt bánh hướng về nhà xe, không hướng ra cổng trường.
+Trâm (nghiêm): Đi theo vệt bánh đi, biết đâu xe vẫn còn trong trường.
+CẢNH: nhà xe trường
+CÓ: Trâm (nghiêm); Khoa (lo)
+KỂ: Hai đứa đi theo vệt bánh xe ướt đến tận cửa nhà xe.
+Khoa (lo): Vệt bánh dừng ở nhà xe, cửa nhà xe lại đang khóa chặt.
+Trâm (nghiêm): Nếu là trộm, họ đã dắt xe ra cổng trường rồi.
+Khoa (ngơ): Không ra cổng, không phá khóa, vậy ai dắt xe của mình?
+KỂ: Gió thổi qua sân, lá khô dưới gốc cây gần cột bay xào xạc.
+Trâm (lo): Khoa này, sáng nay cậu có luồn khóa qua khung xe không?
+Khoa (lo): Mình chỉ nhớ đã luồn khóa quanh cột rồi bấm số thôi.
+Trâm (nghiêm): Vậy là khóa giữ cột, còn xe thì ai dắt cũng được.
+Khoa (lo): Trời ơi, mình khóa cột chứ có khóa xe đâu.
+KỂ: Khoa cúi đầu, chiếc xe mất vì chính tay mình khóa sót.
+Trâm (cười): Chưa mất hẳn đâu, vệt bánh vẫn còn chỉ đường cho mình.
+Khoa (nghiêm): Vào nhà xe kiểm tra trước, rồi mình đi tìm bác Tư.
+CẢNH: sân trường cột khóa xe
+CÓ: Bác Tư (cười); Trâm (ngơ); Khoa (nghiêm)
+KỂ: Quay lại cột khóa xe, Trâm chợt thấy tờ giấy dưới gốc cây.
+CẦM: Trâm | tờ giấy ghi chú | GHI CHÚ
+Trâm (ngơ): Khoa ơi, dưới gốc cây có tờ giấy ghi chú bị gió thổi rơi này.
+TRAO: Trâm -> Khoa | tờ giấy ghi chú | 2.4
+Khoa (nghiêm): Đưa mình xem, giấy này kẹp ở cột khóa xe hả Trâm?
+Khoa (ngơ): "Xe chưa khóa vào cột, bác dắt vào nhà xe tránh mưa."
+Trâm (cười): Ký tên bác Tư kìa, vậy là xe không bị trộm đâu.
+KỂ: Bác Tư từ nhà xe đi tới, tay cầm chùm chìa khóa nhà xe.
+Bác Tư (cười): Hai cháu tìm xe đạp sơn xanh phải không, xe ở trong nhà xe.
+Khoa (lo): Bác ơi, cháu tưởng xe bị trộm, sợ muốn khóc luôn rồi.
+Bác Tư (nghiêm): Bác thấy xe chưa khóa vào cột, mưa lớn sắp tới nên dắt vào.
+Bác Tư (cười): Bác kẹp giấy ghi chú ở cột, ai ngờ gió thổi rơi xuống gốc cây.
+Trâm (cười): Nhờ vết sơn xanh với vệt bánh xe mà tụi cháu lần ra đấy bác.
+Khoa (lo): Lỗi tại cháu khóa quanh cột mà quên luồn qua khung xe.
+Bác Tư (cười): Xe còn nguyên vẹn trong nhà xe, bác mở cửa cho cháu lấy nhé.
+CẢNH: nhà xe đang mở
+CÓ: Bác Tư (cười); Trâm (cười); Khoa (cười)
+KỂ: Bác Tư mở cửa nhà xe, Khoa cất tờ giấy vào giỏ xe, xe vẫn nguyên vẹn.
+CẤT: Khoa | tờ giấy ghi chú
+Khoa (cười): Xe đây rồi, cảm ơn bác Tư đã dắt xe vào tránh mưa ạ.
+Bác Tư (nghiêm): Lần sau luồn khóa qua khung xe rồi mới vòng quanh cột nhé.
+CẢNH: sân trường khóa đúng
+CÓ: Bác Tư (cười); Trâm (cười); Khoa (cười)
+KỂ: Khoa dắt xe ra cột, luồn khóa qua khung xe và quanh cột.
+Trâm (cười): Khóa xong nhớ kéo thử một cái, xe không nhúc nhích mới chắc.
+Khoa (cười): Kéo thử rồi, lần này khóa giữ cả xe lẫn cột luôn.
+Bác Tư (cười): Khóa đúng cách thì mưa gió hay người lạ cũng khó lấy xe.
+Khoa (cười): Còn bạn, bạn đã từng khóa xe sót như mình bao giờ chưa?
+Trâm (cười): Bình luận kể tụi mình nghe và đăng ký xem phim sau nhé.
+KẾT: Khóa xe phải luồn qua khung rồi quanh cột | Kéo thử một cái trước khi rời đi
