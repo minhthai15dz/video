@@ -1,0 +1,80 @@
+TÊN: Cây Đa Đầu Làng Biết Kể Chuyện
+NHẠC: tram_lang
+VAI: Mây = bé gái dưới gốc đa; Ông Tư = ông lão giữ cây; Chị Thảo = kỹ sư cầu đường; Chú Bảy = trưởng thôn
+# Kỳ ảo dân gian nhẹ vòng mới (khác phim 4 rồng con sợ bay, phim 13 cá chép giếng cạn): cây đa trăm tuổi đầu làng bị đe dọa chặt để mở đường thẳng, gió qua tán lá nghe như tiếng kể chuyện xưa, lời giải vừa kỳ ảo vừa thực tế — rễ cây đan giữ bờ đất ven mương chống sạt lở, chặt cây thì bờ sạt và nền đường cũng hỏng, nên nắn tuyến đường vòng qua giữ cây. Nhân vật gốc hư cấu, không khẳng định phép thuật có thật, cây không nói thành lời. Dọc 9:16, nhạc tram_lang.
+
+CẢNH: gốc đa đầu làng chiều
+CÓ: Mây (lo); Ông Tư (nghiêm)
+KỂ: Chiều nay, Mây nghe tin cây đa đầu làng sẽ bị chặt để mở đường.
+Mây (lo): Ông Tư ơi, mai người ta chặt cây đa thật hả ông?
+Ông Tư (nghiêm): Đường mới vẽ thẳng qua gốc đa, cọc mốc cắm rồi cháu ạ.
+KỂ: Cây đa trăm tuổi đứng sát bờ mương, rễ lớn lộ ra ôm chặt bờ đất.
+Mây (ngơ): Ông bảo cây đa biết kể chuyện, cháu nghe hoài không thấy đâu.
+Ông Tư (cười): Gió qua tán lá nghe như tiếng người xưa kể chuyện làng mình.
+KỂ: Dưới gốc cây, một vết nứt dài chạy dọc bờ đất ven mương.
+Mây (lo): Bờ đất nứt thế này, chặt cây đi có sao không ông?
+Ông Tư (nghiêm): Năm lũ lớn, nước dâng tới gốc mà bờ này không sạt chút nào.
+Mây (ngơ): Nhờ rễ cây ôm giữ bờ đất nên không sạt phải không ông?
+Ông Tư (cười): Ông cố cháu vẫn kể thế, rễ đa giữ làng qua mùa lũ.
+
+CẢNH: gốc đa đầu làng sáng khảo sát
+CÓ: Mây (lo); Ông Tư (lo); Chị Thảo (nghiêm); Chú Bảy (nghiêm)
+KỂ: Sáng hôm sau, chị Thảo kỹ sư mang bản đồ tuyến đường tới gốc đa.
+CẦM: Chị Thảo | bản đồ tuyến đường | TUYẾN ĐƯỜNG MỚI
+Chị Thảo (nghiêm): Tuyến đường mới đi thẳng qua đây, phải chặt cây đa này ạ.
+Mây (lo): Chị ơi, không còn cách nào khác để giữ cây sao chị?
+Chị Thảo (nghiêm): Đường thẳng thì ngắn nhất, vòng qua sẽ tốn thêm đất ruộng.
+Ông Tư (lo): Cháu xem bờ mương kia, đất yếu lắm, rễ cây đang giữ bờ đấy.
+Chị Thảo (ngơ): Đất bờ mương yếu thật, cháu phải kiểm tra kỹ trước thi công.
+Mây (ngơ): Mấy cọc đỏ cắm quanh gốc cây là gì vậy chị Thảo?
+Chị Thảo (nghiêm): Cọc mốc tim đường, mai đội thi công theo cọc mà làm.
+KỂ: Cọc mốc đỏ cắm sát gốc đa, chỉ còn một đêm trước ngày chặt cây.
+Chú Bảy (lo): Cây trăm tuổi của làng, chặt đi bà con tiếc lắm cháu ạ.
+Chị Thảo (nghiêm): Cháu ghi nhận ý kiến làng, sáng mai cháu kiểm tra bờ đất.
+ĐẶT: Chị Thảo | bản đồ tuyến đường
+
+CẢNH: gốc đa đầu làng đêm gió
+CÓ: Mây (ngơ); Ông Tư (cười)
+KỂ: Đêm đó, gió lớn thổi qua tán đa nghe như tiếng ai kể chuyện.
+Mây (ngơ): Ông ơi, gió trong lá nghe như tiếng người đang kể thật này.
+Ông Tư (cười): Cây đang kể chuyện mùa lũ năm xưa cho cháu nghe đấy.
+KỂ: Lá đa xào xạc, Mây như thấy nước lũ dâng tới tận gốc cây.
+Mây (lo): Nước dâng cao thế mà bờ đất vẫn không sạt hả ông?
+Ông Tư (nghiêm): Rễ đa đan như lưới dưới đất, giữ bờ qua bao mùa nước.
+Mây (ngơ): Vậy chặt cây là gỡ mất tấm lưới giữ bờ của làng rồi.
+Ông Tư (lo): Bờ sạt thì nhà ven mương và cả con đường mới đều khổ.
+Mây (nghiêm): Sáng mai cháu phải nói chị Thảo kiểm tra rễ cây trước đã.
+Ông Tư (cười): Cây kể chuyện là để người nghe biết mà giữ lấy làng mình.
+KỂ: Mây ngước nhìn tán đa, quyết sáng mai giữ cây bằng mọi cách.
+
+CẢNH: bờ mương dưới gốc đa
+CÓ: Mây (lo); Ông Tư (nghiêm); Chị Thảo (nghiêm); Chú Bảy (lo)
+KỂ: Sáng hôm sau, chị Thảo kiểm tra bờ đất ven mương dưới gốc đa.
+Chị Thảo (nghiêm): Rễ cây đan dày dưới bờ đất, đúng như ông Tư nói ạ.
+Mây (lo): Chị ơi, chặt cây đi thì bờ đất này sẽ ra sao hả chị?
+Chị Thảo (nghiêm): Rễ mục dần, bờ sạt xuống mương, nền đường cũng nứt theo.
+Chú Bảy (lo): Đường chưa làm xong đã hỏng thì làng biết trông vào đâu?
+Ông Tư (nghiêm): Cây giữ bờ trăm năm, nay giữ luôn cả con đường mới này.
+Chị Thảo (cười): Cháu đề xuất nắn tuyến vòng qua phía ruộng trống bên kia.
+Mây (ngơ): Đường vòng qua thì cây đa được ở lại phải không chị?
+Chị Thảo (nghiêm): Đúng rồi, đường dài hơn chút nhưng bền và giữ được cây.
+Chú Bảy (cười): Ruộng trống phía kia làng đồng ý nhường để làm đường vòng.
+CẦM: Chị Thảo | bản đồ tuyến đường | TUYẾN VÒNG QUA
+KỂ: Chị Thảo vẽ lại tuyến đường trên bản đồ, vòng qua gốc đa xanh.
+
+CẢNH: gốc đa chiều dời cọc
+CÓ: Mây (cười); Ông Tư (cười); Chị Thảo (cười); Chú Bảy (cười)
+KỂ: Chiều đó, cọc mốc đỏ được dời ra phía ruộng trống xa gốc đa.
+Chú Bảy (cười): Tuyến đường mới vòng qua, cây đa đầu làng được giữ lại rồi.
+CẦM: Ông Tư | cuốn sổ chuyện làng | CHUYỆN LÀNG
+Ông Tư (cười): Ông trao cuốn sổ chuyện làng cho Mây giữ từ hôm nay nhé.
+TRAO: Ông Tư -> Mây | cuốn sổ chuyện làng | 2.4
+Mây (cười): Cháu sẽ ghi chuyện cây đa giữ bờ vào sổ này đầu tiên ạ.
+Chị Thảo (cười): Gốc đa sẽ làm điểm nghỉ chân bên đường mới cho bà con.
+Ông Tư (cười): Chiều chiều ông vẫn ngồi đây kể chuyện cho lũ trẻ nghe.
+Mây (ngơ): Gió qua tán lá lại nghe như tiếng kể chuyện nữa rồi ông.
+Ông Tư (cười): Cây còn kể chuyện là làng mình còn nhớ chuyện xưa cháu ạ.
+KỂ: Đường mới vòng qua, cây đa vẫn đứng giữ bờ đất đầu làng.
+Mây (cười): Làng bạn có cây cổ thụ nào được giữ lại như cây đa này không?
+Mây (cười): Nhớ đăng ký kênh để nghe chuyện làng tiếp theo cùng Mây nhé!
+KẾT: Cây còn kể chuyện, làng còn nhớ chuyện xưa | Đường vòng qua, cây đa giữ bờ
