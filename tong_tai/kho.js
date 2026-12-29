@@ -100,6 +100,13 @@ const KHO = [
     ['khach_mua_dien_thoai', 'Khách mua điện thoại', { ao: '#f2c14e', quan: '#4f6fa3', toc: 'nam', mau: '#2a2320', do: 'hoodie', giay: '#f4f4f0' }, 'cuoi'],
     ['khach_sua_dien_thoai_nu', 'Khách sửa điện thoại nữ', { nu: 1, ao: '#c65b6b', quan: '#4f6fa3', toc: 'bob', mau: '#3b2a24', do: 'hoodie', giay: '#f4f4f0' }, 'cuoi'],
   ]],
+  ['ĐỜI THƯỜNG · QUÁN CƠM ĐẦU HẺM', [
+    ['chu_quan_com', 'Chủ quán cơm nữ', { nu: 1, ao: '#c65b6b', quan: '#4a3a34', toc: 'bui', mau: '#2b2226', do: 'tapde', td: '#f4ead2', giay: '#2b2b2b' }, 'cuoi'],
+    ['tho_sua_xe', 'Thợ sửa xe trẻ', { ao: '#3f6f8f', quan: '#33414f', toc: 'nam', mau: '#2a2320', do: 'nut', giay: '#2b2b2b' }, 'cuoi'],
+    ['khach_quan_com', 'Khách quán cơm', { ao: '#e07b39', quan: '#3a3f4a', toc: 'cua', mau: '#1d1816', do: 'hoodie', giay: '#f4f4f0' }, 'cuoi'],
+    ['co_le_hang_xom', 'Cô Lệ hàng xóm', { nu: 1, da: '#fbe9d6', ao: '#5f7fa8', quan: '#3a3340', toc: 'bui', mau: '#8a7f74', do: 'hoa', giay: '#7a4a2a' }, 'cuoi'],
+    ['khach_quan_com_nu', 'Khách quán cơm nữ', { nu: 1, ao: '#2f8f7a', quan: '#4f6fa3', toc: 'bob', mau: '#3b2a24', do: 'hoodie', giay: '#f4f4f0' }, 'cuoi'],
+  ]],
   ['CỔ TRANG · XUYÊN KHÔNG', [
     ['hoang_de', 'Hoàng đế', { ao: '#e8b42e', vay: '#e8b42e', vien: '#a8201e', toc: 'vua', do: 'bao', theu: '#a8201e', ria: '#1d1816', rau2: 1 }, 'lanh'],
     ['hoang_hau', 'Hoàng hậu', { nu: 1, son: '#b3162a', ao: '#b01f2e', vay: '#b01f2e', vien: '#e8b42e', toc: 'phuong', do: 'bao', theu: '#e8b42e' }, 'vua'],
