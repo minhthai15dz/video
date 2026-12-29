@@ -127,6 +127,12 @@ const KHO = [
     ['bao_ve_chung_cu', 'Bảo vệ chung cư', { ao: '#2f5a8c', quan: '#26365a', toc: 'mu', mau: '#2a2320', do: 'nut', bung: 1.08, giay: '#17171c' }, 'cuoi'],
     ['cu_dan_nam_chung_cu', 'Cư dân nam chung cư', { ao: '#5a7a8c', quan: '#3a3f4a', toc: 'nam', mau: '#2a2320', do: 'hoodie', giay: '#f4f4f0' }, 'cuoi'],
   ]],
+  ['THANH MAI TRÚC MÃ · BẠN THUỞ NHỎ', [
+    ['co_gai_ban_tho_nho', 'Cô gái bạn thuở nhỏ', { nu: 1, ao: '#e08ab0', vay: '#c65b8c', toc: 'dai', mau: '#3b2a24', do: 'dam', xoe: 1, giay: '#fff' }, 'cuoi'],
+    ['chang_trai_ban_tho_nho', 'Chàng trai bạn thuở nhỏ', { ao: '#2f6f8f', quan: '#33414f', toc: 'nam', mau: '#1d1816', do: 'hoodie', giay: '#f4f4f0' }, 'cuoi'],
+    ['ban_than_nu_hien_dai', 'Bạn thân nữ hiện đại', { nu: 1, ao: '#f2c14e', quan: '#4f6fa3', toc: 'bob', mau: '#2b2226', do: 'hoodie', giay: '#f4f4f0' }, 'cuoi'],
+    ['ban_than_nam_hien_dai', 'Bạn thân nam hiện đại', { ao: '#5b8f6a', quan: '#3a3f4a', toc: 'cua', mau: '#2a2320', do: 'nut', giay: '#2b2b2b' }, 'cuoi'],
+  ]],
   ['CỔ TRANG · XUYÊN KHÔNG', [
     ['hoang_de', 'Hoàng đế', { ao: '#e8b42e', vay: '#e8b42e', vien: '#a8201e', toc: 'vua', do: 'bao', theu: '#a8201e', ria: '#1d1816', rau2: 1 }, 'lanh'],
     ['hoang_hau', 'Hoàng hậu', { nu: 1, son: '#b3162a', ao: '#b01f2e', vay: '#b01f2e', vien: '#e8b42e', toc: 'phuong', do: 'bao', theu: '#e8b42e' }, 'vua'],
