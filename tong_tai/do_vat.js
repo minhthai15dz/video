@@ -13,6 +13,7 @@ const DO = {
       chuVua(g, v + '%', 0, 84, 170, 72, mau); chuVua(g, 'PIN', 0, 150, 150, 40, '#5a7690'); }
     else { elip(g, 0, -80, 48, 48, '#cfe3f5', 6); elip(g, 0, -92, 17, 17, '#5a7690'); g.fillStyle = '#5a7690'; g.beginPath(); g.arc(0, -46, 29, Math.PI, 0); g.fill(); elip(g, -48, 60, 27, 27, '#d3222f', 5); elip(g, 48, 60, 27, 27, '#3aa35b', 5); }
     if (nong) for (const x of [-64, 0, 64]) { const yy = -286 - ((t * 46 + x) % 30); co(g, x, yy + 34, x - 14, yy + 16, x, yy, 9, '#e0485a'); }
+    if (/SẠC/.test(s_)) { duong(g, 'M-34 252h68v14h-68z', '#111', 4); duong(g, 'M-26 262h52v58h-52z', '#23283a', 7); co(g, 0, 320, -60, 380, -130, 400, 20, '#3a4654'); } // đầu cắm cáp vào cổng đáy máy khi đang sạc
     if (/MÁT|mát/.test(s_)) { elip(g, 66, -196, 34, 34, '#2f9e5f', 6); chuVua(g, '✓', 66, -194, 52, 48, '#fff'); }
     if (s_ && !pin) chuVua(g, s_, 0, 168, 172, 32, DEN); },
   'ti vi': (g, c, t) => { duong(g, 'M-250 -165h500v320h-500z', '#4b4f58', 12); duong(g, 'M-222 -138h390v266h-390z', '#9fd6ee', 8); elip(g, 209, -90, 19, 19, '#c9ced8', 6); elip(g, 209, -36, 19, 19, '#c9ced8', 6); duong(g, 'M-90 -165L-150 -240M60 -165L120 -240', 0, 9); duong(g, 'M-170 155L-190 200M170 155L190 200', 0, 13); duong(g, 'M-222 66h390v62h-390z', '#d3222f', 6); chuVua(g, c || 'TIN NÓNG', -27, 98, 360, 44, '#fff'); elip(g, -27, -44, 50, 48, '#fdf3e6', 6); elip(g, -45, -50, 6, 6, DEN); elip(g, -9, -50, 6, 6, DEN); elip(g, -27, -22, 12, 5 + 7 * Math.abs(Math.sin(t * 11)), '#5d1420', 4); duong(g, 'M-94 66Q-88 16 -27 12Q34 16 40 66Z', '#23283a', 6); },
