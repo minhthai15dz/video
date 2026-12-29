@@ -1,0 +1,90 @@
+TÊN: Bảy Viên Ngọc Rồng Và Hành Trình Bốn Mươi Hai Tập
+NHẠC: tuoi_sang
+VAI: Tuấn = khách trẻ đọc truyện nam; Mai = khách trẻ đọc truyện nữ; Chị Thảo = nhân viên tiệm sách
+# Giới thiệu Dragon Ball kiểm chứng nguồn Viz Media 29/12/2026. Nhân vật dẫn gốc xưởng, không tranh/bìa gốc, không vẽ nhân vật bản quyền, không spoiler lớn.
+
+CẢNH: tiệm sách
+CÓ: Tuấn (cười); Mai (ngơ)
+KỂ: Bảy viên ngọc, một điều ước, và một hành trình dài bốn mươi hai tập.
+Mai (ngơ): Tuấn kéo tớ vào tiệm sách để xem truyện đánh nhau à?
+Tuấn (cười): Không chỉ đánh nhau đâu, phần đầu là phiêu lưu và hài hước.
+CẦM: Tuấn | chồng truyện tranh
+Tuấn (cười): Đây là Dragon Ball, ở Việt Nam nhiều người gọi Bảy Viên Ngọc Rồng.
+Mai (ngơ): Tớ chỉ biết nhân vật chính rất mạnh, hết.
+Tuấn (nghiêm): Biết mỗi sức mạnh thì bỏ lỡ phần hay nhất của truyện rồi.
+CẤT: Tuấn | chồng truyện tranh
+CẦM: Tuấn | cuốn sách | DRAGON BALL
+Mai (lo): Bộ này ra đời lâu chưa mà ai cũng nhắc?
+Tuấn (cười): Lâu hơn cả tuổi của hai đứa mình cộng lại đấy.
+Mai (ngơ): Truyện cũ vậy mà vẫn có người tìm đọc à?
+Tuấn (cười): Vì hành trình trưởng thành của nhân vật chính rất cuốn.
+KỂ: Mai nhìn cuốn truyện, lần đầu tò mò về tuổi của nó.
+CẢNH: tiệm sách
+CÓ: Tuấn (cười); Mai (ngơ); Chị Thảo (cười)
+KỂ: Chị Thảo nhân viên tiệm sách nghe vậy liền bước lại gần.
+VÀO: Chị Thảo
+Chị Thảo (cười): Dragon Ball của Akira Toriyama, đăng từ năm một chín tám tư.
+Mai (ngơ): Đăng ở đâu và đến năm nào hả chị?
+Chị Thảo (cười): Tạp chí Weekly Shonen Jump, đến năm một chín chín lăm.
+Tuấn (cười): Hơn mười năm đăng dài kỳ, không phải truyện ngắn đâu.
+Mai (lo): Vậy tổng cộng bao nhiêu tập hả chị?
+Chị Thảo (cười): Bản gốc Nhật Bản gồm bốn mươi hai tập truyện.
+CẦM: Chị Thảo | thẻ thông tin truyện | 1984 - 1995
+TRAO: Chị Thảo -> Mai | thẻ thông tin truyện | 2.4
+Mai (cười): Thẻ này ghi rõ năm và số tập, dễ nhớ ghê.
+Mai (ngơ): Năm một chín tám tư đến một chín chín lăm là hơn mười năm.
+Chị Thảo (cười): Đúng rồi, đó là chặng đăng dài kỳ của manga gốc.
+Tuấn (cười): Đọc từ tập một mới thấy hành trình lớn dần thế nào.
+CẢNH: tiệm sách
+CÓ: Mai (ngơ); Tuấn (cười)
+MỞ: Tuấn | cuốn sách
+KỂ: Tuấn lật vài trang đầu, chỉ cho Mai xem nhịp truyện.
+Mai (ngơ): Mở đầu không phải trận đánh lớn như tớ tưởng.
+Tuấn (cười): Đúng rồi, cậu bé Son Goku bắt đầu bằng chuyến đi tìm ngọc.
+Mai (ngơ): Bảy viên ngọc rồng dùng để làm gì vậy?
+Tuấn (cười): Gom đủ bảy viên thì gọi được rồng thần ban điều ước.
+Mai (lo): Nghe vậy ai cũng muốn tranh giành ngọc đúng không?
+Tuấn (nghiêm): Đúng, nhưng truyện hay ở những người cậu ấy gặp trên đường.
+KỂ: Mai gật gù, hành trình nghe gần gũi hơn cô tưởng.
+Mai (cười): Vậy càng đọc, thử thách càng lớn dần phải không?
+Tuấn (cười): Ừ, từ phiêu lưu vui nhộn thành những trận chiến rất căng.
+Mai (ngơ): Nhân vật chính có lúc thua thật không?
+Tuấn (nghiêm): Có chứ, thua và luyện tập lại là phần quan trọng.
+VÀO: Chị Thảo
+Chị Thảo (cười): Sức mạnh trong truyện luôn đi cùng nỗ lực và bạn bè.
+Mai (cười): Nghe vậy tớ muốn xem cậu ấy thay đổi ra sao.
+Tuấn (cười): Cứ đọc chậm, mỗi tập là một chặng trưởng thành.
+ĐÓNG: Tuấn | sách mở
+CẢNH: tiệm sách
+CÓ: Tuấn (cười); Mai (cười); Chị Thảo (cười)
+KỂ: Mai vẫn còn một thắc mắc về các bản truyện khác nhau.
+Mai (ngơ): Sao có nơi chia Dragon Ball và Dragon Ball Z hả chị?
+Chị Thảo (cười): Ở Nhật, manga gốc vẫn là một bộ Dragon Ball.
+Chị Thảo (cười): Một số bản tiếng Anh chia phần sau thành Dragon Ball Z.
+Tuấn (cười): Nên đọc theo thứ tự tập, đừng nhảy cóc giữa chừng.
+Mai (lo): Bốn mươi hai tập nghe dài, tớ sợ đọc không nổi.
+Tuấn (cười): Cứ thử tập một, hợp nhịp thì đọc tiếp từng chút.
+CẦM: Tuấn | bản đồ hành trình | HÀNH TRÌNH
+Mai (cười): Bản đồ này giống chuyến đi của nhân vật chính ghê.
+Tuấn (cười): Mỗi chặng một thử thách, không chặng nào giống hệt nhau.
+Mai (ngơ): Đọc tập một xong, tớ sẽ biết có hợp gu không.
+Chị Thảo (cười): Chọn truyện theo gu của mình là cách đọc vui nhất.
+CẤT: Tuấn | bản đồ hành trình
+CẢNH: tiệm sách
+CÓ: Mai (cười); Tuấn (cười)
+KỂ: Mai cầm thẻ thông tin, không còn nghĩ đây chỉ là truyện đánh nhau.
+Mai (cười): Tớ mượn tập một, đọc từ chuyến đi đầu tiên.
+Tuấn (cười): Đọc chậm thôi, để ý cách cậu ấy kết bạn nhé.
+Mai (ngơ): Nếu tớ vẫn chỉ thích đoạn hài hước thì sao?
+Tuấn (cười): Thì càng tốt, phần đầu hài hước là sở trường của truyện.
+VÀO: Chị Thảo
+CẦM: Chị Thảo | thẻ mượn sách | MƯỢN TRUYỆN
+TRAO: Chị Thảo -> Mai | thẻ mượn sách | 2.4
+Chị Thảo (cười): Thẻ mượn của em đây, chúc em đọc vui nhé.
+ĐẶT: Tuấn | cuốn sách
+CẤT: Mai | thẻ thông tin truyện
+Mai (cười): Tớ sẽ không nhảy cóc, đọc đúng thứ tự từ đầu.
+Tuấn (cười): Vậy mới thấy hành trình bốn mươi hai tập đáng giá.
+Mai (cười): Còn bạn, bạn biết Dragon Ball từ tập mấy?
+Tuấn (cười): Bình luận cho tụi mình biết, và đăng ký xem phim sau nhé.
+KẾT: Bốn mươi hai tập, một hành trình | Sức mạnh lớn nhất là không bỏ cuộc
