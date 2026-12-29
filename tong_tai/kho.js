@@ -158,6 +158,12 @@ const KHO = [
     ['ky_su_cau_duong', 'Kỹ sư cầu đường', { nu: 1, ao: '#e07b39', quan: '#33414f', toc: 'duoi', mau: '#2b2226', do: 'tapde', td: '#f2c14e', giay: '#17171c' }, 'n'],
     ['truong_thon', 'Trưởng thôn', { da: '#f6dfc6', ao: '#3f6f8f', quan: '#3a3340', toc: 'nam', mau: '#4b4643', do: 'nut', giay: '#2b2b2b' }, 'n'],
   ]],
+  ['TRINH THÁM · HỘP CƠM VĂN PHÒNG', [
+    ['nhan_vien_ke_toan', 'Nhân viên kế toán văn phòng', { nu: 1, ao: '#7a5aa0', vay: '#33414f', toc: 'duoi', mau: '#2b2226', do: 'nut', giay: '#17171c' }, 'n'],
+    ['nhan_vien_van_phong', 'Nhân viên văn phòng', { ao: '#f2c14e', quan: '#33414f', toc: 'nam', mau: '#2b2226', do: 'nut', giay: '#2b2b2b' }, 'n'],
+    ['lao_cong_van_phong', 'Lao công văn phòng', { nu: 1, ao: '#5b8a72', quan: '#4a4338', toc: 'bob', mau: '#8d8780', do: 'tapde', td: '#c9d4dc', bung: 1.08, giay: '#3a3340' }, 'n'],
+    ['bao_ve_ca_dem_vp', 'Bảo vệ ca đêm văn phòng', { ao: '#2f4a5a', quan: '#26303a', toc: 'mu', mau: '#8d8780', do: 'nut', ria: '#8d8780', bung: 1.1, giay: '#2b2b2b' }, 'cuoi'],
+  ]],
   ['CỔ TRANG · XUYÊN KHÔNG', [
     ['hoang_de', 'Hoàng đế', { ao: '#e8b42e', vay: '#e8b42e', vien: '#a8201e', toc: 'vua', do: 'bao', theu: '#a8201e', ria: '#1d1816', rau2: 1 }, 'lanh'],
     ['hoang_hau', 'Hoàng hậu', { nu: 1, son: '#b3162a', ao: '#b01f2e', vay: '#b01f2e', vien: '#e8b42e', toc: 'phuong', do: 'bao', theu: '#e8b42e' }, 'vua'],
