@@ -1,0 +1,79 @@
+TÊN: Drone Giao Thuốc Trong Đêm Mưa
+NHẠC: tram_lang
+VAI: Duyên = điều dưỡng trạm y tế; Khang = kỹ thuật viên drone; Bé Na = bé gái bên sông; Ông Bảy = ông cụ bên sông; Drone = drone giao thuốc
+# Khoa học viễn tưởng/AI/robot vòng mới, nhân vật gốc hư cấu. Khác phim 2 robot ký ức thư viện và phim 11 máy bán nước biết tên: drone giao thuốc qua sông đêm mưa cầu ngập, đèn đỏ pin yếu gieo cảnh 1, bé Na cầm đèn pin dẫn đường cảnh 2, công nghệ cần người cầm đèn. Dọc 9:16, nhạc trầm lắng. Hộp thuốc giao xuyên suốt: Khang cầm cảnh 1 trao Drone, Drone kẹp cảnh 2, trao Ông Bảy cảnh 3. Drone không nói, chỉ đèn tín hiệu.
+
+CẢNH: sân trạm y tế đêm
+CÓ: Duyên (lo); Khang (lo); Drone (cười)
+KỂ: Đêm mưa lớn, cầu qua sông ngập sâu, xe máy không qua được nữa.
+Duyên (lo): Khang ơi, ông Bảy bên kia sông gọi, thuốc tối nay ông để quên ở trạm.
+Khang (lo): Cầu ngập tới lan can rồi chị, em chạy xe qua là trôi luôn đó.
+Duyên (lo): Thuốc huyết áp của ông phải uống đúng giờ tối nay mới yên tâm.
+Duyên (nghiêm): Trong hộp chị để sẵn giấy hướng dẫn, ông đọc là uống đúng liều.
+CẦM: Khang | hộp thuốc giao | THUỐC ÔNG BẢY
+Khang (cười): Vậy để drone bay qua sông, hộp thuốc em kẹp chặt dưới bụng nó.
+TRAO: Khang -> Drone | hộp thuốc giao | 2.4
+Duyên (lo): Mưa gió thế này, drone có lạc đường giữa sông không Khang?
+CẦM: Khang | điều khiển drone | ĐANG BAY
+Khang (lo): Em lái theo màn hình, nhưng pin chỉ còn một nửa thôi chị.
+Khang (nghiêm): Đèn xanh là ổn, đèn đỏ chớp là pin yếu, phải hạ xuống ngay.
+Duyên (cười): Chị gọi nhà ông rồi, bé Na cầm đèn pin chờ sẵn ở sân nhà ông.
+Duyên (lo): Bé nhấp đèn ba lần, drone thấy ánh sáng là bay về phía sân.
+Khang (cười): Có người cầm đèn dẫn đường thì em yên tâm cho nó bay rồi.
+Khang (nghiêm): Gió mạnh thì em bay thấp, bám theo hàng cây ven sông cho chắc.
+KỂ: Drone cất cánh khỏi bãi đáp, đèn xanh nhấp nháy trong màn mưa.
+CẤT: Khang | điều khiển drone
+CẢNH: bờ sông đêm mưa
+CÓ: Bé Na (lo); Drone (lo)
+KỂ: Giữa sông, gió tạt ngang làm drone chao đảo trên mặt nước.
+CẦM: Bé Na | đèn pin | ĐÈN PIN
+Bé Na (lo): Drone ơi, đèn của bạn đỏ rồi, bạn sắp hết pin phải không?
+Bé Na (nghiêm): Đừng rơi xuống sông nhé, thuốc của ông Bảy còn ở dưới bụng bạn.
+KỂ: Bé Na giơ đèn pin lên cao, nhấp sáng ba lần như đã hẹn.
+Bé Na (cười): Đây này, sân nhà ông Bảy ở phía đèn của mình đây này!
+Bé Na (nghiêm): Một, hai, ba, mình nhấp đèn ba lần nữa cho bạn thấy rõ nhé!
+Bé Na (lo): Bay chậm thôi, gió mạnh lắm, mình chạy theo đèn dẫn bạn về.
+KỂ: Drone nghiêng cánh, lần theo vệt sáng đèn pin qua bờ bên kia.
+Bé Na (cười): Đúng rồi, cứ theo đèn của mình, sắp tới sân nhà ông rồi!
+CẢNH: sân nhà ông bảy đêm
+CÓ: Ông Bảy (lo); Bé Na (cười); Drone (cười)
+KỂ: Trong sân nhà ông Bảy, drone hạ thấp dần, đèn chuyển sang xanh.
+Ông Bảy (lo): Trời đất, cái máy bay nhỏ này mang thuốc qua sông thật hả con?
+TRAO: Drone -> Ông Bảy | hộp thuốc giao | 2.4
+Ông Bảy (cười): Đúng hộp thuốc của ông rồi, cảm ơn con, cảm ơn cái drone.
+Bé Na (cười): Đèn nó đỏ giữa sông đó ông, con nhấp đèn pin nó mới tìm được sân.
+Ông Bảy (cười): Không có con cầm đèn, chắc thuốc của ông trôi theo nước rồi.
+Ông Bảy (lo): Tay ông run run, con đứng cạnh nhắc ông uống đúng viên nhé.
+CẤT: Bé Na | đèn pin
+Bé Na (cười): Chị Duyên dặn ông uống thuốc đúng giờ, mai nước rút chị qua thăm.
+Ông Bảy (nghiêm): Ừ, ông uống ngay đây, con với bé Na đừng lo nữa nhé.
+KỂ: Drone chớp đèn xanh hai lần rồi bay về phía trạm y tế.
+CẤT: Ông Bảy | hộp thuốc giao
+CẢNH: sân trạm y tế sáng
+CÓ: Duyên (cười); Khang (cười); Bé Na (cười)
+KỂ: Sáng hôm sau, nước rút, cầu qua sông hiện ra trở lại.
+CẦM: Khang | điều khiển drone | PIN 8%
+Khang (lo): Drone về tới trạm lúc pin còn tám phần trăm, suýt nữa là rơi.
+Duyên (nghiêm): Từ nay mưa bão là không cho drone bay một mình nữa nghe Khang.
+CẦM: Bé Na | giấy tờ | CẢM ƠN
+Bé Na (cười): Ông Bảy viết thư cảm ơn trạm, con mang qua cầu cho chị đây.
+TRAO: Bé Na -> Duyên | giấy tờ | 2.4
+Duyên (cười): Ông cảm ơn cả bé Na cầm đèn pin nữa này, bé giỏi lắm.
+Khang (cười): Em sẽ gắn thêm đèn dẫn đường hai bờ sông và pin dự phòng.
+Khang (nghiêm): Bay đêm mưa phải có người chờ ở đầu bên kia mới được cất cánh.
+ĐẶT: Khang | điều khiển drone
+Bé Na (cười): Vậy lần sau drone bay, con vẫn ra sân nhấp đèn cho nó nhé?
+Duyên (cười): Ừ, nhưng phải có người lớn đứng cạnh con mới được nghe chưa.
+CẤT: Duyên | giấy tờ
+CẢNH: sân nhà ông bảy sáng
+CÓ: Ông Bảy (cười); Bé Na (cười); Drone (cười)
+KỂ: Chiều hôm đó, drone bay thử một vòng trên sân nhà ông Bảy.
+CẦM: Ông Bảy | hộp quà | BÁNH ÍT
+Ông Bảy (cười): Bé Na, hộp bánh ít này ông gói cảm ơn con cầm đèn đêm qua.
+TRAO: Ông Bảy -> Bé Na | hộp quà | 2.4
+Bé Na (cười): Con cảm ơn ông, bánh này con chia cho cả nhà ăn cùng nhé.
+Ông Bảy (cười): Drone bay qua sông giỏi thật, nhưng ông nhớ ánh đèn của con hơn.
+Ông Bảy (cười): Mai mốt trạm gắn đèn hai bờ, ông ra sân xem drone bay tiếp.
+Bé Na (cười): Lần sau đèn đỏ, bạn cứ nhìn đèn của mình là về được nhà nhé!
+KỂ: Drone chớp đèn xanh trên cao, như gật đầu chào hai ông cháu.
+KỂ: Công nghệ bay qua được con sông, nhưng người cầm đèn mới dẫn nó về nhà.
