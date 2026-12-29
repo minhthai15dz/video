@@ -1,10 +1,10 @@
 TÊN: Máy Bán Nước Biết Tên Tôi
 NHẠC: tram_lang
 VAI: Phong = sinh viên nam ở trọ; Dũng = bạn cùng phòng sinh viên; Chị Lan = chị quản lý xóm trọ
-# Khoa học viễn tưởng/AI vòng mới: máy bán nước tự động + dữ liệu thẻ sinh viên, không robot hình người. Nhân vật Phong, Dũng, chị Lan là nhân vật hư cấu, không khẳng định fact công nghệ của hãng nào. Máy bán nước cố định đầu hành lang mọi cảnh, màn hình có dòng chữ nhỏ gợi ý theo lịch sử mua. Manh mối gieo trước: quẹt thẻ, dòng chữ nhỏ, tiền mặt máy im, bạn cùng phòng mượn thẻ mua hộ.
+# Khoa học viễn tưởng/AI vòng mới: máy bán nước tự động + dữ liệu thẻ sinh viên, không robot hình người. Nhân vật Phong, Dũng, chị Lan là nhân vật hư cấu, không khẳng định fact công nghệ của hãng nào. Máy bán nước cố định đầu hành lang mọi cảnh, màn hình có dòng chữ nhỏ gợi ý theo lịch sử mua. Manh mối gieo trước: quẹt thẻ, dòng chữ nhỏ, tiền mặt máy im, bạn cùng phòng mượn thẻ mua hộ. Dàn cảnh v2: thứ tự CÓ xếp người đối thoại bên trái, Phong luôn bên phải sát máy để tay thẻ/tiền/lon chạm khe máy; cảnh 3 người Dũng giữa hàng sau so le, chị Lan trái, Phong phải.
 
 CẢNH: hành lang xóm trọ
-CÓ: Phong (ngơ); Dũng (cười)
+CÓ: Dũng (cười); Phong (ngơ)
 KỂ: Máy bán nước chào đúng tên tôi, dù tôi mới chuyển đến hôm qua.
 Phong (lo): Khát quá, mua lon nước cam uống cho tỉnh người đã.
 CẦM: Phong | thẻ sinh viên | THẺ SINH VIÊN
@@ -22,7 +22,7 @@ Dũng (cười): Ai mua nó cũng chào đúng tên, riết rồi chẳng ai dá
 CẤT: Phong | lon nước
 KỂ: Tối đó, Phong quyết định ra thử lại cái máy một lần nữa.
 CẢNH: hành lang xóm trọ
-CÓ: Phong (nghiêm); Chị Lan (lo)
+CÓ: Chị Lan (lo); Phong (nghiêm)
 KỂ: Tối đó hành lang vắng, Phong đứng trước máy bán nước một mình.
 CẦM: Phong | thẻ sinh viên | THẺ SINH VIÊN
 Phong (nghiêm): Lần này mình quẹt thẻ nhưng chọn món khác hẳn xem sao.
@@ -42,7 +42,7 @@ CẤT: Phong | tiền
 CẤT: Phong | lon nước
 Phong (cười): Đúng rồi chị, bí mật nằm ở cái thẻ sinh viên này đây.
 CẢNH: hành lang xóm trọ
-CÓ: Phong (nghiêm); Dũng (lo)
+CÓ: Dũng (lo); Phong (nghiêm)
 KỂ: Về phòng hỏi dồn bạn cùng phòng, Phong vẫn chưa hết nghi ngờ.
 Phong (nghiêm): Dũng, tớ mới chuyển đến, sao máy biết món quen của tớ?
 Dũng (lo): Ờ thì... tuần trước tớ có mượn thẻ của cậu mấy lần.
@@ -59,7 +59,7 @@ Phong (nghiêm): Có dòng chữ nhỏ xíu ở góc màn hình này Dũng ơi.
 Dũng (ngơ): Chữ gì vậy, từ trước đến giờ tớ chưa đọc bao giờ.
 KỂ: Dòng chữ nhỏ ấy chính là thứ cả xóm chưa ai đọc kỹ.
 CẢNH: hành lang xóm trọ
-CÓ: Phong (nghiêm); Dũng (ngơ); Chị Lan (cười)
+CÓ: Chị Lan (cười); Dũng (ngơ); Phong (nghiêm)
 Phong (nghiêm): Đây này, "tài khoản thẻ sinh viên, gợi ý theo lịch sử mua".
 Dũng (ngơ): Lịch sử mua ở trường á, vậy máy lấy dữ liệu từ thẻ hả?
 Chị Lan (cười): Đúng rồi, máy này trường đặt cho sinh viên ở xóm trọ.
@@ -78,7 +78,7 @@ Phong (cười): Được rồi, lấy lon nước này xong là yên tâm ngủ
 CẤT: Phong | lon nước
 Chị Lan (cười): Hiểu rồi thì hết đồn máy đọc suy nghĩ nhé hai đứa.
 CẢNH: hành lang xóm trọ
-CÓ: Phong (cười); Dũng (cười); Chị Lan (cười)
+CÓ: Chị Lan (cười); Dũng (cười); Phong (cười)
 KỂ: Sáng hôm sau, Phong lại ra máy bán nước đầu hành lang.
 CẦM: Phong | tiền | TIỀN MẶT
 Phong (cười): Hôm nay mình trả tiền mặt, máy khỏi biết mình là ai.
