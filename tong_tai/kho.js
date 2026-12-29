@@ -167,6 +167,11 @@ const KHO = [
   ['KINH DỊ · PHÒNG NHẠC TRƯỜNG', [
     ['giao_vien_am_nhac', 'Giáo viên âm nhạc', { nu: 1, ao: '#7a1f3a', vay: '#4a2436', toc: 'bob', mau: '#3b2a24', do: 'nut', khuyen: '#ffd24a', giay: '#17171c' }, 'cuoi'],
   ]],
+  ['THANH MAI TRÚC MÃ · QUÁN CHÈ ĐẦU NGÕ', [
+    ['co_giao_tre', 'Cô giáo trẻ', { nu: 1, ao: '#e08ab0', vay: '#7a3a5a', toc: 'dai', mau: '#3b2a24', do: 'nut', kinh: 1, khuyen: '#ffd24a', giay: '#7a2a44' }, 'cuoi'],
+    ['thanh_nien_di_lam_xa', 'Thanh niên đi làm xa mới về', { ao: '#2f6f8f', quan: '#33414f', toc: 'nam', mau: '#2a2320', do: 'hoodie', balo: '#e07b39', giay: '#f4f4f0' }, 'cuoi'],
+    ['ba_ban_che', 'Bà bán chè đầu ngõ', { nu: 1, da: '#fbe9d6', ao: '#8c4f6b', quan: '#3a3340', toc: 'bui', mau: '#c9c2b8', do: 'tapde', td: '#fff3d6', giay: '#7a4a2a' }, 'cuoi'],
+  ]],
   ['CỔ TRANG · XUYÊN KHÔNG', [
     ['hoang_de', 'Hoàng đế', { ao: '#e8b42e', vay: '#e8b42e', vien: '#a8201e', toc: 'vua', do: 'bao', theu: '#a8201e', ria: '#1d1816', rau2: 1 }, 'lanh'],
     ['hoang_hau', 'Hoàng hậu', { nu: 1, son: '#b3162a', ao: '#b01f2e', vay: '#b01f2e', vien: '#e8b42e', toc: 'phuong', do: 'bao', theu: '#e8b42e' }, 'vua'],
