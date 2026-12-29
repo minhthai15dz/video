@@ -1,0 +1,74 @@
+# THỜI LƯỢNG: 90
+TÊN: Túi Vàng Và Cây Khế
+NHẠC: tat
+HIỆU ỨNG: tắt
+VAI: Em = người em Cây khế; Anh = người anh Cây khế; Vợ em = vợ người em; Chim = chim thần
+
+CẢNH: Vườn khế, sáng | Em; Vợ em (hái khế, cầm quả khế); Chim (ăn khế)
+KỂ: Một con chim khổng lồ đang ăn sạch khế trong vườn.
+[Vợ em: che miệng, ngạc nhiên]
+KỂ: Lạ hơn nữa, nó vừa hứa trả vàng cho từng quả!
+Em (buồn, chắp tay): Chim ơi, vợ chồng tôi chỉ còn cây khế này.
+Chim (bình thường, vỗ cánh): May túi ba gang, sáng mai ta đưa đi lấy vàng.
+Vợ em (cười, gật đầu): Mình cứ làm đúng lời chim dặn nhé.
+
+CẢNH: Trong nhà tranh, bếp lửa, đêm | Em; Vợ em
+Em (buồn, ngồi): Anh nhận hết ruộng vườn, mình chỉ còn căn lều.
+Vợ em (bình thường, may túi, cầm túi ba gang): Mình chăm cây tốt, cây sẽ nuôi mình.
+KỂ: Nàng khâu túi, đo đi đo lại đúng ba gang.
+Em (cười, cầm túi ba gang): Đủ dùng là được, mình chẳng lấy thêm đâu.
+
+CẢNH: Biển mây, sáng | Em (cưỡi chim); Chim (vỗ cánh)
+KỂ: Chim cõng em bay qua biển, dưới chân là những dải mây trắng.
+Em (ngạc nhiên, cưỡi chim): Kìa, hòn đảo sáng như nắng!
+Chim (bình thường, vỗ cánh): Đến nơi rồi, con cứ lấy vừa đủ nhé.
+
+CẢNH: Đảo vàng, sáng | Em; Chim
+Em (ngạc nhiên, che miệng): Vàng nằm khắp nơi, cứ như những viên sỏi!
+[Em: nhặt vàng, bình thường, cầm túi ba gang]
+KỂ: Em nhặt vừa đầy túi rồi buộc miệng thật chặt.
+Em (cười, cầm túi vàng): Tôi lấy đủ rồi, chim đưa tôi về nhé.
+Chim (cười, vỗ cánh): Biết đủ thì chuyến về sẽ nhẹ nhàng.
+
+CẢNH: Chợ quê xưa, sáng | Em; Vợ em; Anh
+[Vợ em: đưa tay, cười, cầm tiền]
+KỂ: Hai vợ chồng mua gạo giúp những nhà thiếu ăn.
+Anh (ngạc nhiên, chỉ tay): Chú lấy đâu ra tiền thế?
+Em (bình thường, đưa tay): Chim ăn khế rồi trả vàng cho em.
+Anh (cười, chống nạnh): Đổi cây khế lấy nhà và ruộng của anh nhé?
+Em (bình thường, gật đầu): Nếu anh muốn, vợ chồng em đồng ý.
+
+CẢNH: Vườn khế, sáng | Anh; Chim (ăn khế)
+Anh (mừng rỡ, đưa tay): Cứ ăn đi, khế nhà tôi ngọt lắm!
+Chim (bình thường, vỗ cánh): Nhớ may túi ba gang, đừng lấy quá nhiều.
+[Anh: may túi, tham lam, cầm túi lớn]
+KỂ: Anh lại may túi lớn, giấu thêm nhiều ngăn bên trong.
+Anh (vênh, cầm túi lớn): Chuyến này, mình phải lấy thật nhiều vàng!
+
+CẢNH: Đảo vàng, sáng | Anh; Chim
+[Anh: nhét vàng, tham lam, cầm túi lớn]
+KỂ: Anh nhét vàng đầy túi, đầy cả những ngăn giấu kín.
+Anh (vênh, nhét vàng, cầm túi lớn): Còn chỗ nào trống, ta nhét nốt!
+Chim (buồn, lắc đầu): Nặng quá rồi, anh hãy để bớt lại.
+Anh (vênh, lắc đầu): Ta vẫn còn mang được!
+
+CẢNH: Biển mây, sáng | Anh (cưỡi chim, cầm túi lớn); Chim (chao cánh)
+KỂ: Vừa rời đảo, chim chao cánh vì chiếc túi quá nặng.
+Anh (ngạc nhiên, cưỡi chim): Quay lại! Tôi bỏ vàng xuống ngay đây!
+Chim (bình thường, chao cánh): Ta sẽ đưa anh về bãi cát.
+
+CẢNH: Đảo vàng, sáng | Anh; Chim
+[Anh: trút vàng, ngượng ngùng, cầm túi lớn]
+KỂ: Anh trút hết vàng, cúi đầu trước chim.
+Anh (buồn, cúi chào): Tôi chỉ xin được trở về nhà.
+Chim (bình thường, gật đầu): Vậy thì lên lưng ta, lần này giữ thật chắc.
+
+CẢNH: Vườn khế, chiều | Anh; Em
+Anh (buồn, cúi chào): Anh tham quá, suýt làm chim không bay nổi.
+Em (cười, gật đầu): Cây vẫn còn đây, anh chăm nó nhé.
+[Anh: tưới cây, bình thường, cầm xô nước]
+KỂ: Lần đầu tiên, anh tự xách nước tưới từng gốc cây.
+Anh (cười, đưa tay): Vụ sau, anh mang khế sang cho hai em.
+
+KẾT: Túi vừa đủ thì nhẹ | Lòng biết đủ thì vui
+

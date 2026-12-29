@@ -16,8 +16,8 @@ veCanh=function(S,g,cam,people,t,o={}){
   const pos=n.d.vt,anchor=pj(cam,pos),ratio=anchor[2]/500;
   if(ratio<=0)continue;
   const base=pj(cam,[pos[0],0,pos[2]]);
-  g.save();g.fillStyle='rgba(5,5,20,.30)';g.beginPath();
-  g.ellipse(base[0],base[1],Math.max(1,anchor[2]*.29*n.d.sc),Math.max(1,anchor[2]*.055),0,0,Math.PI*2);g.fill();g.restore();
+  if(!n.khongBong){g.save();g.fillStyle='rgba(5,5,20,.30)';g.beginPath();
+  g.ellipse(base[0],base[1],Math.max(1,anchor[2]*.29*n.d.sc),Math.max(1,anchor[2]*.055),0,0,Math.PI*2);g.fill();g.restore();}
   N.anh(N.tS,n.ao||aoCua(n.vai));
   const image=N.ve(fixed,{...n.d,vt:[0,0,3]},n.mat(),{vien:6,khongBaLo:n.balo?0:1,vai:VAI[n.vai]||VAI.nam,non:n.non,MS:[1,1,1],MB:[.92,.93,1],RIM:[.9,.8,.7]});
   g.drawImage(image,anchor[0]-W*.5*ratio,anchor[1]-1650*ratio,W*ratio,H*ratio);

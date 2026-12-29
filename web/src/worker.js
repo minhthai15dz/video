@@ -432,8 +432,8 @@ export default {
         if (!r.ok) return new Response('Không có', { status: 404 });
         return new Response(r.body, { headers: { 'content-type': (am[1] ? 'text/javascript' : 'text/plain') + '; charset=utf-8', 'cache-control': 'private, max-age=300' } });
       }
-      if(p==='/p25/may25d.js'||p==='/p25/mau.txt'){
-        const r=await rawFile(env,p.endsWith('.js')?'phim25d/may25d.js':'phim25d/mau.txt');
+      if(['/p25/may25d.js','/p25/mau.txt','/p25/cay_khe.js','/p25/cay_khe.txt'].includes(p)){
+        const r=await rawFile(env,'phim25d/'+p.slice('/p25/'.length));
         return new Response(r.body,{status:r.status,headers:{'content-type':p.endsWith('.js')?'text/javascript; charset=utf-8':'text/plain; charset=utf-8','cache-control':'no-cache'}});
       }
       {
