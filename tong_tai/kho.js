@@ -114,6 +114,12 @@ const KHO = [
     ['quan_ly_xom_tro', 'Chị quản lý xóm trọ', { nu: 1, ao: '#8a5aa8', quan: '#3a3340', toc: 'bui', mau: '#2b2226', do: 'hoa', giay: '#2b2b2b' }, 'cuoi'],
     ['sinh_vien_nu', 'Sinh viên nữ ở trọ', { nu: 1, ao: '#e08ab0', quan: '#4f6fa3', toc: 'duoi', mau: '#2b2226', do: 'hoodie', balo: '#7a4a8c', giay: '#f4f4f0' }, 'cuoi'],
   ]],
+  ['XÓM TRỌ · MÁY MAY', [
+    ['tho_may_nu', 'Thợ may nữ xóm trọ', { nu: 1, ao: '#2f8f7a', quan: '#3a3340', toc: 'bui', mau: '#2b2226', do: 'hoa', giay: '#2b2b2b' }, 'cuoi'],
+    ['cong_nhan_ca_dem', 'Công nhân ca đêm', { ao: '#5a6b7a', quan: '#33414f', toc: 'nam', mau: '#1d1816', do: 'hoodie', giay: '#2b2b2b' }, 'cuoi'],
+    ['ba_chu_tro', 'Bà chủ trọ', { nu: 1, da: '#fbe9d6', ao: '#7a4a6b', quan: '#3a3340', toc: 'bui', mau: '#8a7f74', do: 'hoa', giay: '#7a4a2a' }, 'cuoi'],
+    ['co_dau_xom_tro', 'Cô dâu xóm trọ', { nu: 1, ao: '#ffffff', vay: '#f7eef4', toc: 'dai', mau: '#2b2226', do: 'dam', xoe: 1, giay: '#fff' }, 'cuoi'],
+  ]],
   ['QUÊ · GIẾNG LÀNG', [
     ['be_gai_que', 'Bé gái quê', { nu: 1, be: .72, ao: '#e0607a', vay: '#f2c14e', toc: 'haibim', do: 'dam', xoe: 1, giay: '#7a4a2a' }, 'cuoi'],
     ['ong_lao_que', 'Ông lão quê', { da: '#f6dfc6', ao: '#6b7a5a', quan: '#4a4338', toc: 'hoi', mau: '#c9c2b8', do: 'nut', ria: '#c9c2b8', giay: '#5a3a22' }, 'cuoi'],
