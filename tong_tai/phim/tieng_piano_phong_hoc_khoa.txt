@@ -1,0 +1,96 @@
+TÊN: Tiếng Piano Trong Phòng Học Đã Khóa
+NHẠC: tram_lang
+# Kinh dị hư cấu vòng mới: tiếng piano ba nốt trầm trong phòng nhạc đã khóa, manh mối tiếng chuông nhỏ sau nốt nhạc + lông trắng khe cửa + dấu chân nhỏ trong bụi phím + lưới ô thông gió rách gieo trước, lời giải mèo của trường chui qua ô thông gió, nhảy tủ sách xuống phím thấp. Nhân vật gốc hư cấu, không khẳng định ma quỷ có thật, không máu me, kiểm chứng an toàn cùng người lớn, không vào phòng tối một mình, sửa lưới bằng thang có người giữ. Dọc 9:16.
+VAI: Nhi = học sinh nữ; Bác Lực = bác bảo vệ trường; Cô Duyên = giáo viên âm nhạc
+
+CẢNH: hành lang trường tối trước phòng nhạc
+CÓ: Nhi (lo); Bác Lực (nghiêm)
+KỂ: Tối thứ sáu, Nhi quay lại trường lấy áo khoác để quên và nghe tiếng piano trong phòng nhạc đã khóa.
+Nhi (lo): Bác Lực ơi, trong phòng nhạc có người đang đánh đàn kìa bác.
+Bác Lực (nghiêm): Không thể nào, bác vừa khóa cửa phòng nhạc lúc sáu giờ tối.
+KỂ: Ba nốt trầm vang lên chậm rãi, rồi một tiếng chuông rất nhỏ leng keng theo sau.
+Nhi (ngơ): Bác nghe không, sau tiếng đàn còn có tiếng chuông nữa.
+Bác Lực (lo): Bác nghe rõ, mà chìa khóa phòng nhạc vẫn nằm trong tay bác đây.
+CẦM: Bác Lực | chìa khóa | PHÒNG NHẠC
+Nhi (lo): Hay là có ai trốn trong phòng từ chiều tới giờ hả bác?
+Bác Lực (nghiêm): Chiều nay bác kiểm tra phòng rồi mới khóa, không có ai ở trong.
+KỂ: Nhi cúi xuống khe cửa và thấy mấy sợi lông trắng mắc ở mép cửa.
+Nhi (ngơ, chỉ tay): Dưới khe cửa có lông trắng này bác, giống lông mèo quá.
+Bác Lực (ngơ): Mèo Mướp của trường hay quanh quẩn ở dãy phòng này lắm.
+Nhi (lo): Nhưng mèo thì làm sao vào được phòng đã khóa hả bác?
+Bác Lực (nghiêm): Tối nay không vào một mình, sáng mai bác gọi cô Duyên cùng kiểm tra.
+CẤT: Bác Lực | chìa khóa
+KỂ: Ba nốt trầm vang thêm một lần nữa, rồi phòng nhạc im bặt.
+
+CẢNH: phòng nhạc buổi sáng kiểm tra dấu chân
+CÓ: Nhi (nghiêm); Bác Lực (nghiêm); Cô Duyên (ngơ)
+KỂ: Sáng hôm sau, cô Duyên mở cửa phòng nhạc và cả ba cùng bước vào kiểm tra.
+Cô Duyên (ngơ): Piano vẫn nguyên chỗ cũ, khăn phủ đàn đã tuột xuống một nửa.
+Nhi (nghiêm, chỉ tay): Cô ơi, trên phím đàn có lớp bụi và mấy dấu chân rất nhỏ.
+Bác Lực (ngơ): Dấu chân bốn ngón, đi từ đầu phím thấp tới giữa đàn.
+Cô Duyên (lo): Ghế piano cũng dính lông trắng, đúng màu lông của mèo Mướp.
+Nhi (ngơ): Vậy tối qua mèo ở trong phòng này thật sao cô?
+Bác Lực (nghiêm): Nhưng cửa khóa, cửa sổ cũng chốt chặt, mèo vào bằng đường nào?
+KỂ: Cô Duyên ngẩng lên ô thông gió trên cao và thấy lưới chắn bị rách một góc.
+Cô Duyên (ngơ, chỉ tay): Lưới ô thông gió rách từ tuần trước, cô định báo sửa mà quên mất.
+Nhi (nghiêm): Tủ sách kê sát piano, từ ô thông gió nhảy xuống tủ rồi xuống phím được.
+Bác Lực (cười): Mèo Mướp đeo chuông cổ, tiếng chuông nhỏ tối qua là của nó.
+Cô Duyên (cười): Nó nhảy lên phím thấp nên mới nghe đúng ba nốt trầm.
+Nhi (lo): Nhưng mình phải chứng minh được, không thì em vẫn sợ lắm cô.
+Bác Lực (nghiêm): Tối nay mình kiểm chứng cùng nhau, bác sửa lưới luôn một thể.
+
+CẢNH: phòng nhạc buổi tối đèn mờ kiểm chứng
+CÓ: Nhi (lo); Bác Lực (nghiêm); Cô Duyên (nghiêm)
+KỂ: Tối hôm đó, ba người ngồi yên trong phòng nhạc, đèn để mờ và cửa khép hờ.
+Cô Duyên (nghiêm): Mình ngồi yên nhé, nghe tiếng động thì bác Lực mới bật đèn sáng.
+Nhi (lo): Em ngồi cạnh cô, tay em run quá trời luôn rồi nè.
+Bác Lực (nghiêm): Bác mang khay cá ra sân, đặt ngay dưới ô thông gió đây.
+CẦM: Bác Lực | khay cá | CÁ
+KỂ: Bác Lực đặt khay cá xuống sân, rồi quay vào ngồi cạnh cửa phòng nhạc.
+CẤT: Bác Lực | khay cá
+Nhi (ngơ): Sao lâu vậy mà chưa nghe tiếng đàn nào hết vậy cô?
+Cô Duyên (nghiêm): Kiên nhẫn một chút, mèo chỉ vào khi phòng thật yên tĩnh.
+KỂ: Bỗng ba nốt trầm vang lên, và tiếng chuông nhỏ leng keng ngay sau đó.
+Nhi (lo): Tiếng đàn kìa cô, đúng ba nốt tối hôm qua luôn.
+Bác Lực (nghiêm): Bác bật đèn đây, hai cô trò nhìn về phía piano nhé.
+
+CẢNH: phòng nhạc buổi tối đèn sáng mèo trên phím
+CÓ: Nhi (ngơ); Bác Lực (nghiêm); Cô Duyên (cười)
+KỂ: Đèn sáng lên, mèo Mướp đang đứng trên phím đàn, chuông cổ còn rung nhẹ.
+Cô Duyên (cười): Đúng là Mướp rồi, nó từ tủ sách nhảy xuống phím đàn.
+Nhi (cười): Hóa ra nghệ sĩ piano nửa đêm là một chú mèo.
+
+CẢNH: sân trường buổi tối mèo ăn cá sửa lưới
+CÓ: Nhi (cười); Bác Lực (nghiêm); Cô Duyên (cười)
+KỂ: Bác Lực mở rộng cửa phòng nhạc, mèo Mướp chạy thẳng ra sân tới khay cá.
+Nhi (cười): Mướp ăn cá ngon lành, chắc nó đói từ chiều tới giờ.
+Bác Lực (nghiêm): Giờ bác sửa lưới ô thông gió, cô Duyên giữ thang giúp bác nhé.
+Cô Duyên (nghiêm): Bác cẩn thận, em giữ thang chắc rồi, Nhi đứng xa ra một chút.
+KỂ: Bác Lực thay tấm lưới mới, ô thông gió kín lại như ban đầu.
+
+CẢNH: sân trường buổi tối ổ mèo lưới mới
+CÓ: Nhi (ngơ); Bác Lực (cười); Cô Duyên (cười)
+Nhi (ngơ): Vậy từ nay Mướp không chui vào phòng nhạc được nữa hả bác?
+Bác Lực (cười): Không vào được, nhưng bác làm cho nó cái ổ ở góc sân này.
+KỂ: Cô Duyên bước ra sân, trên tay cầm khăn phủ piano.
+Cô Duyên (cười): Cô phủ khăn lại cho piano, bụi cũng không bám lên phím nữa.
+CẦM: Cô Duyên | khăn phủ piano | PIANO
+Nhi (cười): Mai em mang thêm hộp giấy lót ổ cho Mướp ngủ ấm hơn.
+Bác Lực (cười): Ổ có mái che, khay cá để cạnh ổ, khỏi vào phòng đàn nữa.
+CẤT: Cô Duyên | khăn phủ piano
+Cô Duyên (nghiêm): Lần sau nghe tiếng lạ, mình kiểm tra cùng người lớn như hôm nay nhé.
+Nhi (cười): Dạ, kiểm tra rõ ràng rồi em mới hết sợ được.
+KỂ: Mèo Mướp ăn xong, cuộn tròn trong ổ mới và ngủ ngon lành.
+
+CẢNH: phòng nhạc sáng thứ hai yên tĩnh
+CÓ: Nhi (cười); Cô Duyên (cười); Bác Lực (cười)
+KỂ: Sáng thứ hai, phòng nhạc yên tĩnh, chỉ còn tiếng đàn của Nhi tập bài mới.
+Nhi (cười): Cô ơi, em đánh đúng ba nốt trầm của nghệ sĩ Mướp rồi nè.
+Cô Duyên (cười): Hay đấy, nhưng lần sau nhớ phủ khăn piano sau khi tập nhé.
+Bác Lực (cười): Đêm qua bác trực, phòng nhạc im ru, Mướp ngủ ngoan trong ổ.
+Nhi (ngơ): Vậy là tiếng piano nửa đêm đã có lời giải rõ ràng rồi.
+Cô Duyên (nghiêm): Mọi tiếng động lạ đều nên kiểm chứng trước khi kết luận.
+Bác Lực (cười): Bác kiểm tra lưới thông gió mỗi tuần, không để rách nữa đâu.
+Nhi (cười): Bạn từng nghe tiếng động lạ trong trường mình chưa, kể mình nghe nhé!
+Cô Duyên (cười): Nhớ đăng ký kênh để xem câu chuyện bí ẩn tiếp theo của tụi mình nhé!
+KẾT: Tiếng piano nửa đêm là mèo Mướp | Kiểm chứng trước khi kết luận
