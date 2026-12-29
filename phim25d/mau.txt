@@ -1,0 +1,14 @@
+TÊN: Căn phòng sáng lúc nửa đêm
+NHẠC: tat
+HIỆU ỨNG: bụi, sương, đèn chớp
+VAI: Tôi = nam; Bà chủ = ba_chu
+CẢNH: phòng trọ, đêm | Tôi (xem điện thoại)
+KỂ: Đúng nửa đêm, điện thoại báo tiền phòng đã được thanh toán.
+KỂ: Người chuyển tiền lại mang tên tôi, nhưng ngày gửi là mười năm trước. | Tôi (ngạc nhiên, xem điện thoại)
+CẢNH: nhà bà chủ, đêm | Tôi; Bà chủ
+Bà chủ (buồn): Căn phòng đó đã đóng cửa mười năm rồi.
+Tôi (ngạc nhiên): Nhưng tối qua cháu còn ngủ trong đó.
+Bà chủ (chỉ tay): Cháu nhìn kỹ tấm ảnh trên tường đi.
+KỂ: Người đứng cạnh bà trong ảnh có khuôn mặt giống hệt tôi.
+KẾT: Ai đang thuê căn phòng ấy? | Câu chuyện hoàn toàn hư cấu
+
