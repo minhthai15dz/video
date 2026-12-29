@@ -146,6 +146,12 @@ const KHO = [
     ['ong_cu_ben_song', 'Ông cụ bên sông', { da: '#f6dfc6', ao: '#6b7a5a', quan: '#4a4338', toc: 'hoi', mau: '#c9c2b8', do: 'nut', ria: '#c9c2b8', giay: '#5a3a22' }, 'cuoi'],
     ['drone_giao_thuoc', 'Drone giao thuốc', { da: '#dfe6ee', ao: '#2f9e8f', quan: '#33414f', toc: 'anten', do: 'nut', drone: 1, giay: '#33414f' }, 'cuoi'],
   ]],
+  ['TRINH THÁM · BẾN XE VALI', [
+    ['co_gai_ve_que', 'Cô gái về quê', { nu: 1, ao: '#e0607a', quan: '#4f6fa3', toc: 'duoi', mau: '#3b2a24', do: 'hoodie', balo: '#f2c14e', giay: '#f4f4f0' }, 'cuoi'],
+    ['nhan_vien_ben_xe', 'Nhân viên bến xe', { nu: 1, ao: '#2f6f8f', quan: '#26365a', toc: 'bob', mau: '#2b2226', do: 'nut', kinh: 1, giay: '#17171c' }, 'n'],
+    ['thanh_nien_ao_den', 'Thanh niên áo đen', { ao: '#23242b', quan: '#2b2b33', toc: 'cua', mau: '#1d1816', do: 'hoodie', giay: '#17171c' }, 'n'],
+    ['ba_ban_nuoc_ben_xe', 'Bà bán nước bến xe', { nu: 1, da: '#fbe9d6', ao: '#7a4a6b', quan: '#3a3340', toc: 'bui', mau: '#8a7f74', do: 'hoa', giay: '#7a4a2a' }, 'cuoi'],
+  ]],
   ['CỔ TRANG · XUYÊN KHÔNG', [
     ['hoang_de', 'Hoàng đế', { ao: '#e8b42e', vay: '#e8b42e', vien: '#a8201e', toc: 'vua', do: 'bao', theu: '#a8201e', ria: '#1d1816', rau2: 1 }, 'lanh'],
     ['hoang_hau', 'Hoàng hậu', { nu: 1, son: '#b3162a', ao: '#b01f2e', vay: '#b01f2e', vien: '#e8b42e', toc: 'phuong', do: 'bao', theu: '#e8b42e' }, 'vua'],
