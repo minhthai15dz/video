@@ -152,6 +152,12 @@ const KHO = [
     ['thanh_nien_ao_den', 'Thanh niên áo đen', { ao: '#23242b', quan: '#2b2b33', toc: 'cua', mau: '#1d1816', do: 'hoodie', giay: '#17171c' }, 'n'],
     ['ba_ban_nuoc_ben_xe', 'Bà bán nước bến xe', { nu: 1, da: '#fbe9d6', ao: '#7a4a6b', quan: '#3a3340', toc: 'bui', mau: '#8a7f74', do: 'hoa', giay: '#7a4a2a' }, 'cuoi'],
   ]],
+  ['KỲ ẢO · CÂY ĐA ĐẦU LÀNG', [
+    ['be_gai_goc_da', 'Bé gái dưới gốc đa', { nu: 1, be: .74, ao: '#e0607a', vay: '#f2c14e', toc: 'haibim', do: 'dam', xoe: 1, giay: '#c0392b' }, 'cuoi'],
+    ['ong_giu_cay', 'Ông lão giữ cây', { da: '#f6dfc6', ao: '#7a5a3a', quan: '#4a4338', toc: 'hoi', mau: '#e9e5dd', do: 'nut', ria: '#e9e5dd', gay: 1, giay: '#5a3a22' }, 'cuoi'],
+    ['ky_su_cau_duong', 'Kỹ sư cầu đường', { nu: 1, ao: '#e07b39', quan: '#33414f', toc: 'duoi', mau: '#2b2226', do: 'tapde', td: '#f2c14e', giay: '#17171c' }, 'n'],
+    ['truong_thon', 'Trưởng thôn', { da: '#f6dfc6', ao: '#3f6f8f', quan: '#3a3340', toc: 'nam', mau: '#4b4643', do: 'nut', giay: '#2b2b2b' }, 'n'],
+  ]],
   ['CỔ TRANG · XUYÊN KHÔNG', [
     ['hoang_de', 'Hoàng đế', { ao: '#e8b42e', vay: '#e8b42e', vien: '#a8201e', toc: 'vua', do: 'bao', theu: '#a8201e', ria: '#1d1816', rau2: 1 }, 'lanh'],
     ['hoang_hau', 'Hoàng hậu', { nu: 1, son: '#b3162a', ao: '#b01f2e', vay: '#b01f2e', vien: '#e8b42e', toc: 'phuong', do: 'bao', theu: '#e8b42e' }, 'vua'],
