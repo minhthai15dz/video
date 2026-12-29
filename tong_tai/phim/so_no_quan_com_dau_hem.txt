@@ -1,0 +1,107 @@
+TÊN: Sổ Nợ Quán Cơm Đầu Hẻm
+NHẠC: tram_lang
+VAI: Thắm = chủ quán cơm nữ; Đạt = thợ sửa xe trẻ; Cô Lệ = cô Lệ hàng xóm
+# Đời thường/xóm trọ, nhân vật Thắm/Đạt/Cô Lệ là nhân vật gốc hư cấu của xưởng. Dọc 9:16, nhạc trầm lắng. Mũ bảo hiểm của Đạt đặt cố định ở góc quán mọi cảnh: mỗi cảnh có lệnh CẦM/ĐẶT rõ để vật hiện đúng chỗ, không tự xuất hiện/biến mất.
+
+CẢNH: quán cơm đầu hẻm
+CÓ: Thắm (cười); Đạt (lo); Cô Lệ (nghiêm)
+KỂ: Ăn cơm ghi sổ ba tháng, rồi một ngày anh ta biến mất khỏi xóm trọ.
+Đạt (lo): Chị Thắm ơi, cho em ghi sổ bữa này nữa được không chị?
+Thắm (cười): Được, ngồi xuống ăn đi, cuối tháng lãnh lương trả chị một thể.
+CẦM: Thắm | sổ nợ | SỔ NỢ
+MỞ: Thắm | sổ nợ
+Thắm (cười): Ghi tên với số phòng rõ ràng vào sổ cho chị nhé Đạt.
+Đạt (cười): Dạ, em ghi rõ đây, phòng mười hai, không trốn đi đâu được.
+ĐÓNG: Thắm | sổ nợ mở
+CẤT: Thắm | sổ nợ
+Cô Lệ (nghiêm): Thắm ơi, cho ghi sổ hoài, lỡ nó quỵt rồi bỏ trốn thì sao?
+Thắm (cười): Em nhìn người quen rồi chị Lệ, Đạt không phải hạng đó đâu.
+KỂ: Ăn xong, Đạt tự rửa bát của mình và xếp ghế ngay ngắn lại.
+CẦM: Đạt | mũ bảo hiểm
+Đạt (cười): Em để mũ bảo hiểm ở quán nhé chị, mai em ghé sớm ăn sáng.
+ĐẶT: Đạt | mũ bảo hiểm
+Thắm (cười): Ừ, cứ để góc kia, mai chị để phần cơm cho em.
+Cô Lệ (ngơ): Ăn ghi sổ mà còn rửa bát xếp ghế, thằng này lạ thật.
+KỂ: Nhưng cuối tháng đó, xưởng sửa xe cắt ca và Đạt mất việc.
+CẢNH: quán cơm đầu hẻm
+CÓ: Thắm (lo); Đạt (lo)
+KỂ: Tối đó Đạt đến quán muộn, tay không, mặt cúi gằm xuống đất.
+Đạt (lo): Chị Thắm, em mất việc rồi, tháng này em chưa trả chị được.
+Thắm (lo): Rồi em ăn uống sao, có chỗ nào nhận làm chưa Đạt?
+Đạt (lo): Em xin được ca đêm ở xưởng xa, nhưng phải một tháng mới có lương.
+Thắm (cười): Vậy cứ ăn ở đây, chị ghi sổ, có lương rồi trả chị sau.
+Đạt (ngơ): Em nợ ba tháng rồi, chị không sợ em bỏ trốn thật sao?
+Thắm (cười): Người định trốn thì không đến thú nhận trước như em đâu.
+CẦM: Thắm | sổ nợ | SỔ NỢ
+MỞ: Thắm | sổ nợ
+KỂ: Thắm mở sổ ghi thêm một dòng, Đạt lén ghi gì đó ở cuối trang.
+ĐÓNG: Thắm | sổ nợ mở
+CẤT: Thắm | sổ nợ
+CẦM: Đạt | mũ bảo hiểm
+Đạt (lo): Mai em đi sớm, mũ bảo hiểm em vẫn để ở góc quán nhé chị.
+ĐẶT: Đạt | mũ bảo hiểm
+Thắm (cười): Ừ, mũ còn đây thì chị biết em còn quay lại.
+Đạt (cười): Em cảm ơn chị, có lương là em về trả đủ không thiếu một đồng.
+KỂ: Sáng hôm sau, phòng mười hai khóa cửa và Đạt biến mất.
+CẢNH: quán cơm đầu hẻm
+CÓ: Thắm (lo); Cô Lệ (nghiêm)
+KỂ: Một tháng trôi qua, Đạt không ghé quán lấy một lần nào nữa.
+Cô Lệ (nghiêm): Thấy chưa Thắm, chị nói rồi, nó quỵt nợ bỏ trốn mất rồi.
+CẦM: Thắm | mũ bảo hiểm
+Thắm (lo): Chị đừng nói vậy, mũ bảo hiểm của nó vẫn còn ở góc quán kìa.
+ĐẶT: Thắm | mũ bảo hiểm
+Cô Lệ (nghiêm): Cái mũ cũ thì đáng bao nhiêu, tiền cơm ba tháng mới lớn.
+CẦM: Thắm | sổ nợ | SỔ NỢ
+MỞ: Thắm | sổ nợ
+KỂ: Thắm mở sổ nợ ra xem, bỗng thấy dòng chữ lạ ở cuối trang.
+Thắm (ngơ): Đây là chữ của Đạt, nó ghi địa chỉ xưởng ca đêm ở đây này.
+Thắm (cười): Nó còn ghi, em không trốn, có lương em về trả chị.
+Cô Lệ (ngơ): Trời, nó ghi từ hôm nào mà chị không hay biết gì hết?
+Thắm (cười): Hôm nó đến thú nhận mất việc, nó lén ghi lúc em mở sổ.
+ĐÓNG: Thắm | sổ nợ mở
+CẤT: Thắm | sổ nợ
+KỂ: Từ hôm đó, tối nào Thắm cũng để một phần cơm ở bàn góc quán.
+CẦM: Thắm | đĩa cơm | ĐỂ PHẦN
+Thắm (cười): Chị ghi vào sổ rồi, Đạt, để phần, hôm nay chưa tính tiền.
+ĐẶT: Thắm | đĩa cơm
+Cô Lệ (lo): Lỡ nó không về nữa thì phần cơm này ai ăn hả Thắm?
+Thắm (cười): Thì chị ăn, còn niềm tin của chị thì chị giữ đến cùng.
+CẢNH: quán cơm đầu hẻm
+CÓ: Thắm (ngơ); Đạt (lo); Cô Lệ (ngơ)
+KỂ: Tối cuối tháng, một bóng người gầy gò đứng ở cửa quán cơm.
+Đạt (lo): Chị Thắm, em về rồi, em về trả nợ cho chị đây.
+CẦM: Đạt | tiền | TIỀN TRẢ NỢ
+Đạt (cười): Đủ ba tháng tiền cơm, chị đếm lại giúp em với nhé.
+TRAO: Đạt -> Thắm | tiền | 2.4
+Thắm (ngơ): Em làm ca đêm cả tháng, sao không gọi về báo chị một tiếng?
+Đạt (lo): Điện thoại em hư màn hình, em sợ gọi về chị lại lo thêm.
+Cô Lệ (lo): Đạt ơi, cô lỡ đồn con quỵt nợ, cô xin lỗi con nhiều nhé.
+Đạt (cười): Dạ không sao cô, con biến mất cả tháng, ai mà không nghi.
+ĐẶT: Thắm | tiền
+CẦM: Thắm | sổ nợ | SỔ NỢ
+MỞ: Thắm | sổ nợ
+Thắm (cười): Chị gạch tên em khỏi sổ nợ, từ nay ăn là trả tiền mặt nhé.
+ĐÓNG: Thắm | sổ nợ mở
+CẤT: Thắm | sổ nợ
+Đạt (cười): Chị cho em phụ rửa chén buổi tối một tháng để cảm ơn chị.
+Thắm (cười): Được, nhưng ăn cơm thì chị vẫn để phần như cũ đấy.
+CẦM: Đạt | mũ bảo hiểm
+Đạt (cười): Mũ bảo hiểm của em vẫn ở góc quán, chị giữ kỹ thật đấy.
+ĐẶT: Đạt | mũ bảo hiểm
+Thắm (cười): Mũ còn ở đây thì người còn quay lại, chị tin vậy mà.
+KỂ: Cô Lệ nhìn cuốn sổ đã gạch, bỗng thấy mình nợ một lời xin lỗi.
+CẢNH: quán cơm đầu hẻm
+CÓ: Thắm (cười); Đạt (cười); Cô Lệ (cười)
+KỂ: Từ tối đó, quán cơm đầu hẻm có thêm một người phụ rửa chén.
+CẦM: Thắm | mũ bảo hiểm
+ĐẶT: Thắm | mũ bảo hiểm
+CẦM: Đạt | hộp cơm | HỘP CƠM
+Đạt (cười): Hộp cơm này em mang về cho bạn cùng phòng mới mất việc.
+Thắm (cười): Ghi sổ cho bạn ấy đi, chị nhìn người quen rồi mà.
+Cô Lệ (cười): Lần này cô không đồn nữa đâu, cô tin mắt nhìn của Thắm.
+ĐẶT: Đạt | hộp cơm
+Đạt (cười): Hồi đó nếu chị không cho ghi sổ, em đã nhịn đói đi làm rồi.
+Thắm (cười): Sổ nợ của chị không chỉ ghi tiền, nó ghi cả lòng tin nữa.
+Đạt (cười): Còn bạn, bạn đã từng ăn cơm ghi sổ ở quán nào chưa?
+Cô Lệ (cười): Bình luận kể chị em nghe và đăng ký xem phim sau nhé.
+KẾT: Người định trốn không để lại mũ bảo hiểm và địa chỉ | Sổ nợ quán cơm ghi tiền, nhưng giữ người bằng lòng tin
