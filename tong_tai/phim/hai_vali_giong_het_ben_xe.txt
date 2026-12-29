@@ -1,0 +1,88 @@
+TÊN: Hai Chiếc Vali Giống Hệt Ở Bến Xe
+NHẠC: tram_lang
+VAI: Linh = cô gái về quê; Chị Hà = nhân viên bến xe; Nam = thanh niên áo đen; Bà Năm = bà bán nước bến xe
+# Trinh thám/bí ẩn vòng mới, nhân vật Linh/Chị Hà/Nam/Bà Năm là nhân vật gốc hư cấu. Dọc 9:16, nhạc trầm lắng. Kho mới: nền bến xe buổi sáng (sảnh ghế chờ, xe khách qua cửa kính), bến xe ghế chờ (vệt bánh vali qua vũng nước hướng bãi xe), quầy vé bến xe, bến xe buổi chiều, cổng bến xe (xe khách cửa mở); vai cô gái về quê, nhân viên bến xe, thanh niên áo đen, bà bán nước bến xe; đồ vali vàng thẻ đỏ có chuông, vali vàng thẻ xanh, vé xe khách, khăn buộc vali. Manh mối công bằng: thẻ đỏ/thẻ xanh và chuông leng keng gieo cảnh 1, vệt bánh hướng bãi xe cảnh 2, thẻ xanh ghi tên và số ghế cảnh 3; kết ấm cầm nhầm quay lại trả, không kết tội oan.
+
+CẢNH: bến xe buổi sáng
+CÓ: Linh (cười); Chị Hà (nghiêm); Nam (lo)
+KỂ: Hai chiếc vali vàng giống hệt nhau, chỉ khác màu thẻ tên.
+CẦM: Linh | vali vàng thẻ đỏ | THẺ ĐỎ
+Linh (cười): Vali của em thẻ đỏ, móc chuông nhỏ kêu leng keng này chị.
+Chị Hà (nghiêm): Em để cạnh ghế chờ, xe về quê mười phút nữa mới chạy.
+CẦM: Nam | vali vàng thẻ xanh | THẺ XANH
+Nam (lo): Xe của cháu sắp chạy, cháu ngồi chờ ngay ghế này ạ.
+KỂ: Nam đặt vali thẻ xanh xuống, ngay cạnh vali thẻ đỏ của Linh.
+ĐẶT: Nam | vali vàng thẻ xanh
+ĐẶT: Linh | vali vàng thẻ đỏ
+Linh (cười): Em ra mua chai nước, chị Hà trông giúp em một lát nhé.
+Chị Hà (cười): Ừ, em đi nhanh, đừng để lỡ chuyến xe về quê.
+KỂ: Loa bến xe gọi chuyến của Nam, anh vội đứng dậy kéo vali.
+CẦM: Nam | vali vàng thẻ đỏ | THẺ ĐỎ
+Nam (lo): Chết, xe sắp chạy rồi, mình phải ra bãi ngay thôi.
+KỂ: Nam kéo chiếc vali thẻ đỏ đi, chuông kêu leng keng theo bước chân.
+
+CẢNH: bến xe ghế chờ
+CÓ: Linh (lo); Chị Hà (nghiêm); Bà Năm (nghiêm)
+KỂ: Linh mua nước quay lại ghế chờ, vali thẻ đỏ đã biến mất.
+Linh (lo): Chị Hà ơi, vali thẻ đỏ của em đâu mất rồi chị?
+Chị Hà (nghiêm): Bình tĩnh đã, vali vàng còn đây nhưng thẻ này màu xanh.
+CẦM: Chị Hà | vali vàng thẻ xanh | THẺ XANH
+Linh (lo): Đây không phải của em, vali em có chuông kêu leng keng.
+Chị Hà (nghiêm): Vậy ai đó đã kéo vali thẻ đỏ đi khỏi ghế chờ.
+Linh (giận): Anh áo đen ngồi cạnh em, chắc anh ấy lấy trộm rồi!
+Chị Hà (nghiêm): Chưa có bằng chứng, đừng kết tội người ta vội em.
+KỂ: Trên sàn sảnh chờ có vệt bánh vali qua vũng nước còn ướt.
+Chị Hà (nghiêm, chỉ tay): Vệt bánh hướng ra bãi xe khách, không hướng cổng bến.
+Linh (ngơ): Ra bãi xe ạ, trộm thì phải chạy ra cổng chứ chị?
+Bà Năm (nghiêm): Bà bán nước thấy cậu áo đen kéo vali vàng chạy rất vội.
+Bà Năm (cười): Vali cậu ấy kéo kêu leng keng, bà còn tưởng chuông xe.
+Linh (sốc): Leng keng là chuông vali của em, vậy anh ấy cầm nhầm?
+ĐẶT: Chị Hà | vali vàng thẻ xanh
+
+CẢNH: quầy vé bến xe
+CÓ: Linh (lo); Chị Hà (nghiêm); Bà Năm (cười)
+KỂ: Ba người ra quầy vé, kiểm tra chuyến xe của Nam vừa chạy.
+CẦM: Chị Hà | vé xe khách | CHUYẾN 9 GIỜ
+Chị Hà (nghiêm): Chuyến chín giờ của cậu ấy vừa rời bến mười phút.
+Linh (lo): Mười phút rồi, vali của em theo xe đi xa mất thôi.
+Chị Hà (cười): Vali thẻ xanh còn ở đây, người cầm nhầm sẽ quay lại.
+Bà Năm (cười): Ai cầm nhầm cũng phải quay lại lấy vali của mình chứ.
+Linh (ngơ): Nhưng lỡ anh ấy cố ý lấy, rồi bỏ vali mình lại thì sao?
+Chị Hà (nghiêm): Bỏ vali thẻ xanh lại khác nào để tên tuổi ở bến xe.
+KỂ: Thẻ xanh ghi rõ tên Nam và số ghế chuyến chín giờ.
+Bà Năm (cười): Cậu ấy mua nước chỗ bà, còn hỏi kỹ xe về huyện nào.
+Linh (thương): Em suýt kết tội oan anh ấy, chỉ vì anh mặc áo đen.
+Chị Hà (cười): Nghi ngờ thì kiểm manh mối, đừng vội kết luận em nhé.
+ĐẶT: Chị Hà | vé xe khách
+KỂ: Ngoài bãi xe chợt có tiếng chuông leng keng đang đến gần.
+Linh (sốc): Tiếng chuông đó, đúng chuông trên vali của em rồi chị!
+
+CẢNH: bến xe buổi chiều
+CÓ: Nam (lo); Linh (ngơ); Chị Hà (cười)
+KỂ: Nam kéo vali thẻ đỏ quay lại sảnh chờ, thở hổn hển.
+Nam (lo): Em ơi, anh cầm nhầm vali của em, anh xin lỗi em nhé.
+TRAO: Nam -> Linh | vali vàng thẻ đỏ | 2.4
+Linh (ngơ): Anh quay lại thật ạ, em tưởng vali mất luôn rồi cơ.
+Nam (lo): Lên xe nghe chuông leng keng lạ, anh mới nhìn thẻ đỏ.
+Nam (nghiêm): Vali anh thẻ xanh không có chuông, anh xuống trạm kế quay lại.
+Chị Hà (cười): Cậu quay lại đổi vali, vậy là rõ cầm nhầm rồi đấy.
+CẦM: Chị Hà | vali vàng thẻ xanh | THẺ XANH
+TRAO: Chị Hà -> Nam | vali vàng thẻ xanh | 2.4
+Nam (cười): Đúng vali thẻ xanh của cháu, cảm ơn chị giữ giúp cháu.
+Linh (lo): Em xin lỗi anh, lúc nãy em suýt nói anh lấy trộm.
+Nam (cười): Hai vali giống hệt nhau, anh cũng suýt trách mình mất vali.
+KỂ: Vali thẻ đỏ còn nguyên, quà quê trong vali không hề xáo trộn.
+
+CẢNH: cổng bến xe
+CÓ: Linh (cười); Nam (cười); Chị Hà (cười)
+KỂ: Trước giờ xe chạy, chị Hà đưa Linh chiếc khăn hồng buộc vali.
+CẦM: Chị Hà | khăn buộc vali | KHĂN HỒNG
+TRAO: Chị Hà -> Linh | khăn buộc vali | 2.4
+Linh (cười): Em buộc khăn hồng lên tay kéo, nhìn xa cũng nhận ra ngay.
+Chị Hà (cười): Thêm thẻ tên ghi rõ, kéo vali nhớ nhìn thẻ trước nhé.
+Nam (cười): Anh cũng buộc dây xanh vào vali thẻ xanh của anh đây.
+KỂ: Hai chiếc vali vàng đứng cạnh nhau, khăn hồng và thẻ xanh rõ ràng.
+Linh (cười): Cầm nhầm thì quay lại trả, đừng để người ta lo lắng nhé.
+Nam (cười): Còn bạn, vali của bạn đã có dấu riêng để nhận ra chưa?
+Chị Hà (cười): Bình luận kể tụi mình nghe và đăng ký xem phim sau nhé.
+KẾT: Kéo vali nhớ nhìn thẻ tên trước | Buộc khăn màu làm dấu riêng
