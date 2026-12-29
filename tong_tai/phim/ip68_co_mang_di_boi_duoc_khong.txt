@@ -1,0 +1,79 @@
+TÊN: IP68 Có Mang Đi Bơi Được Không?
+NHẠC: nhe_nhang
+VAI: Duy = khách mua điện thoại; Vy = khách sửa điện thoại nữ; Chị Hân = kỹ thuật viên nữ
+# Tin công nghệ đã kiểm chứng 29/12/2026 (hồ sơ phim 18: Apple Support 108039, Samsung Support IP68). Nhân vật Duy/Vy/chị Hân là nhân vật gốc hư cấu. Dọc 9:16, nhạc nhẹ nhàng. Không nhắc thương hiệu trong thoại, không khẳng định IP68 là chống nước tuyệt đối.
+CẢNH: hồ bơi
+CÓ: Duy (cười); Vy (lo)
+KỂ: Điện thoại ghi IP68, vậy mang xuống hồ bơi quay dưới nước được không?
+CẦM: Duy | điện thoại | IP68
+Duy (cười): Máy em IP68 này, xuống hồ quay dưới nước luôn nhé Vy.
+Vy (lo): Khoan đã Duy, IP68 không phải giấy phép đi bơi đâu.
+Duy (ngơ): Thông số ghi ngâm một mét rưỡi trong ba mươi phút mà.
+Vy (nghiêm): Đó là điều kiện thử của máy em, không phải mọi hồ mọi lúc.
+Duy (lo): Máy em còn từng rơi, góc này hơi móp nữa cơ.
+Vy (nghiêm): Thế càng không nên thử, gioăng chống nước có thể đã hở.
+KỂ: Duy khựng lại ngay mép hồ, chiếc máy vẫn khô trên tay.
+Duy (ngơ): Vậy IP68 thật ra bảo vệ được những gì hả Vy?
+Vy (lo): Hôm qua cậu còn định cầm máy vào phòng tắm nghe nhạc nữa.
+Vy (cười): Mang qua tiệm chị Hân hỏi cho rõ rồi hãy xuống nước.
+CẢNH: tiệm sửa điện thoại
+CÓ: Duy (ngơ); Vy (cười); Chị Hân (cười)
+TRAO: Duy -> Chị Hân | điện thoại | 2.4 | IP68
+CẦM: Chị Hân | thẻ chuẩn chống nước | IP68
+Chị Hân (cười): IP là chuẩn đo khả năng chống bụi và nước xâm nhập vào máy.
+Chị Hân (nghiêm): Số sáu là chống bụi, số tám là ngâm sâu hơn một mét.
+Duy (ngơ): Sâu bao nhiêu cũng được, miễn là IP68 hả chị?
+Chị Hân (nghiêm): Không, độ sâu và thời gian do hãng công bố cho từng máy.
+Chị Hân (cười): Có máy công bố một phẩy năm mét trong ba mươi phút.
+Chị Hân (cười): Máy khác lại công bố tới sáu mét trong ba mươi phút.
+Duy (ngơ): Cùng IP68 mà giới hạn khác nhau nhiều thế ạ?
+Chị Hân (nghiêm): Đúng, phải đọc thông số máy mình, đừng đọc mỗi hai con số.
+Chị Hân (nghiêm): Bài thử làm trong phòng thí nghiệm, nước ngọt, điều kiện kiểm soát.
+Chị Hân (cười): Chuẩn thấp hơn như IP67 là một mét trong ba mươi phút.
+Duy (ngơ): Nhưng hồ bơi cũng là nước, khác gì nước trong phòng thử hả chị?
+ĐẶT: Chị Hân | thẻ chuẩn chống nước
+CẢNH: tiệm sửa điện thoại
+CÓ: Duy (lo); Vy (nghiêm); Chị Hân (nghiêm)
+KỂ: Chị Hân chỉ vào chiếc máy của Duy, rồi chỉ ra những thứ bài thử không có.
+Chị Hân (nghiêm): Nước hồ có clo, nước biển có muối, đều khác nước ngọt thử nghiệm.
+Chị Hân (nghiêm): Xà phòng, nước nóng và hơi phòng xông cũng nằm ngoài bài thử.
+Duy (ngơ): Em chỉ bơi nhẹ nhàng, không lặn sâu đâu chị.
+Chị Hân (nghiêm): Bơi làm nước chuyển động, vòi sen tia mạnh cũng ép lên gioăng.
+Vy (lo): Máy của Duy còn từng rơi móp góc nữa chị Hân ạ.
+Chị Hân (nghiêm): Rơi, hư hỏng hay mòn theo thời gian đều làm giảm kháng nước.
+Duy (lo): Nếu nước vào máy thật thì có được bảo hành không chị?
+Chị Hân (nghiêm): Có hãng ghi rõ hỏng do chất lỏng không thuộc bảo hành thường.
+Duy (ngơ): Vậy IP68 hóa ra chẳng có tác dụng gì hả chị?
+Chị Hân (cười): Không, nó giúp máy có cơ hội qua cơn mưa, nước bắn, rơi nước ngọt.
+Chị Hân (nghiêm): Nhưng đó là cơ hội, không phải bảo đảm sống sót mọi lần.
+Chị Hân (cười): Dính nước ngọt thì lau khô bằng khăn mềm, đừng để ướt lâu.
+Chị Hân (nghiêm): Dính chất lỏng khác, có hãng khuyên rửa nhẹ nước máy rồi lau khô.
+Chị Hân (nghiêm): Máy chưa khô hẳn thì đừng mở khay sim vội nhé Duy.
+TRAO: Chị Hân -> Duy | điện thoại | 2.4 | IP68 KHÔ
+CẢNH: hồ bơi
+CÓ: Duy (ngơ); Vy (cười)
+CẦM: Vy | túi chống nước | TÚI CHỐNG NƯỚC
+Duy (ngơ): Thế muốn quay cảnh dưới nước thì làm sao hả Vy?
+TRAO: Vy -> Duy | túi chống nước | 2.4 | TÚI CHỐNG NƯỚC
+Vy (cười): Dùng túi chống nước riêng, kiểm miệng túi đóng kín trước đã.
+KỂ: Duy cho máy vào túi, đóng kín miệng túi rồi mới bước tới mép hồ.
+CẤT: Duy | điện thoại
+Duy (ngơ): Nếu máy bị ướt, về nhà cắm sạc luôn có sao không?
+Vy (nghiêm): Đừng, lau khô máy và chờ cổng sạc khô hẳn mới cắm cáp.
+Vy (nghiêm): Có hãng khuyên chờ ít nhất năm giờ trước khi cắm cáp sạc.
+Duy (lo): Em toàn vẩy mạnh rồi lấy máy sấy nóng thổi cho nhanh khô.
+Vy (nghiêm): Đừng sấy nóng hay chọc vào cổng, để chỗ khô thoáng, quạt mát thôi.
+Duy (ngơ): Loa rè rè sau khi ướt có phải máy hỏng rồi không?
+Vy (cười): Chưa chắc, nước đọng ở loa cũng làm tiếng rè và nhỏ đi.
+Vy (nghiêm): Lau khô, để máy khô tự nhiên rồi mới kiểm tra lại.
+CẢNH: hồ bơi
+CÓ: Duy (cười); Vy (cười)
+CẦM: Vy | khăn khô | KHĂN KHÔ
+Duy (cười): Hiểu rồi, IP68 giống áo mưa chứ không phải đồ lặn.
+Vy (cười): Đúng, nó phòng sự cố chứ không mời nước vào máy.
+Duy (cười): Mưa hay nước bắn thì đỡ lo, đi bơi thì dùng túi riêng.
+Vy (nghiêm): Máy từng rơi nứt càng tránh ngâm thử cho vui nhé Duy.
+Vy (cười): Trước chuyến đi, đọc kỹ độ sâu và thời gian hãng công bố nhé.
+Duy (cười): Còn bạn, bạn từng mang máy IP68 xuống hồ bơi chưa?
+Vy (cười): Bình luận thật lòng và đăng ký xem phim sau nhé.
+KẾT: IP68 là kháng nước có điều kiện | Đi bơi hãy dùng túi chống nước riêng
