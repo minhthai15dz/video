@@ -1,0 +1,78 @@
+TÊN: Tiếng Máy May Lúc Ba Giờ Sáng
+NHẠC: tram_lang
+VAI: Hiền = thợ may nữ xóm trọ; Tuấn = công nhân ca đêm; Bà Tư = bà chủ trọ; Mai = cô dâu xóm trọ
+# Đời thường/xóm trọ vòng mới, nhân vật Hiền/Tuấn/Bà Tư/Mai là nhân vật gốc hư cấu. Khác phim 1 gói hàng lừa đảo và phim 10 sổ nợ: mâu thuẫn tiếng ồn máy may đêm, nút thắt váy cưới sửa gấp, cả xóm cùng giúp. Dọc 9:16, nhạc trầm lắng. Váy cưới là vật xuyên suốt: Hiền cầm cảnh 2, đặt bàn cảnh 4, cầm trao Mai cảnh 5, không tự xuất hiện/biến mất.
+
+CẢNH: sân xóm trọ đêm
+CÓ: Tuấn (lo); Hiền (lo)
+KỂ: Ba giờ sáng, cả xóm trọ bị đánh thức bởi tiếng máy may phòng số năm.
+Tuấn (lo): Hiền ơi, ba giờ sáng rồi, máy may của em kêu cả xóm không ngủ được.
+Hiền (lo): Anh Tuấn, em xin lỗi, em may nốt đêm nay thôi, mai là xong rồi.
+Tuấn (nghiêm): Anh làm ca đêm, sáng mới chợp mắt được một chút thôi em.
+Tuấn (lo): Mai anh còn phải vào xưởng sớm, người mệt rã rời rồi Hiền.
+Hiền (lo): Em biết, nhưng bộ đồ này sáng mai người ta cần gấp lắm anh.
+Tuấn (nghiêm): Đồ của ai mà gấp đến mức may xuyên đêm vậy hả Hiền?
+Hiền (lo): Anh vào phòng em nhìn một cái là hiểu ngay thôi anh Tuấn.
+KỂ: Tuấn theo Hiền vào căn phòng trọ nhỏ, đèn bàn vẫn sáng trưng.
+CẢNH: phòng may đêm
+CÓ: Hiền (lo); Tuấn (ngơ)
+CẦM: Hiền | váy cưới | VÁY CƯỚI
+Hiền (lo): Đây là váy cưới của Mai phòng số bảy, sáng mai Mai làm lễ rồi.
+Tuấn (ngơ): Mai sắp cưới thật hả, sao cả xóm không ai nghe nói gì hết?
+Hiền (lo): Mai thuê váy cũ, tối qua thử mới biết rách đường chỉ sau lưng.
+Hiền (lo): Tiệm thuê váy đóng cửa rồi, Mai khóc, em nhận sửa giúp Mai.
+Tuấn (lo): Sao Mai không nói với bà Tư, bà quen tiệm váy đầu hẻm mà?
+Hiền (lo): Mai ngại, sợ bà mắng thuê váy cũ làm gì cho khổ.
+Tuấn (lo): Sửa một đường chỉ thôi mà, sao phải may cả đêm vậy Hiền?
+Hiền (lo): Váy cũ vải mỏng, em phải lót thêm lớp trong, không là rách tiếp.
+ĐẶT: Hiền | váy cưới
+Tuấn (cười): Thảo nào ba giờ sáng máy vẫn kêu, anh trách oan em rồi.
+KỂ: Ngoài sân, tiếng dép của bà chủ trọ đã dừng ngay trước cửa phòng.
+CẢNH: sân xóm trọ đêm
+CÓ: Bà Tư (nghiêm); Hiền (lo); Tuấn (lo)
+Bà Tư (nghiêm): Hiền, xóm trọ có quy định, sau mười một giờ đêm không làm ồn.
+Hiền (lo): Dạ con biết, con xin bà cho con may nốt đêm nay thôi bà.
+Bà Tư (nghiêm): Ba đêm nay rồi, hàng xóm than với bà không biết bao nhiêu lần.
+Bà Tư (nghiêm): Phòng bên có em bé mới sinh, nó khóc theo tiếng máy luôn đó.
+Tuấn (lo): Bà Tư ơi, Hiền may váy cưới cho Mai, sáng mai Mai làm lễ rồi.
+Bà Tư (ngơ): Mai phòng bảy cưới hả, sao bà là chủ trọ mà không biết?
+KỂ: Cửa phòng số bảy mở ra, Mai bước ra với đôi mắt đỏ hoe.
+CÓ: Bà Tư (nghiêm); Mai (lo); Hiền (lo)
+Mai (lo): Dạ con xin lỗi bà, tại con mà chị Hiền bị cả xóm trách.
+Mai (lo): Con không có tiền thuê váy mới, váy cũ rách, con sợ lắm bà.
+Mai (lo): Sáng mai họ nhà trai tới sớm, con không biết mặc gì nữa bà.
+Bà Tư (lo): Trời đất, chuyện lớn vậy mà hai đứa giấu bà làm gì hả?
+Hiền (lo): Tụi con sợ bà la làm ồn, nên định lặng lẽ may cho xong thôi.
+Bà Tư (cười): Giấu bà thì được, chứ giấu cả xóm sao nổi hả hai đứa?
+KỂ: Bà Tư xắn tay áo, quay vào phòng lấy hộp kim chỉ của mình ra.
+CẢNH: phòng may đêm
+CÓ: Bà Tư (cười); Hiền (cười); Tuấn (cười)
+CẦM: Bà Tư | hộp kim chỉ | HỘP KIM CHỈ
+Bà Tư (cười): Hồi trẻ bà may váy cưới cho cả xóm này, để bà đơm nút cho.
+TRAO: Bà Tư -> Tuấn | hộp kim chỉ | 2.4
+Tuấn (cười): Vậy con giữ hộp kim chỉ, bà với Hiền cứ may đi ạ.
+CẦM: Hiền | váy cưới | GẦN XONG
+Hiền (cười): Bà đơm nút, con may lớp lót, vậy là kịp trước trời sáng rồi.
+ĐẶT: Hiền | váy cưới
+CẦM: Bà Tư | bàn ủi | BÀN ỦI
+Bà Tư (cười): May xong bà ủi phẳng cho, cô dâu mặc váy phải thẳng thớm chứ.
+ĐẶT: Bà Tư | bàn ủi
+Tuấn (cười): Anh pha cà phê cho cả phòng, đêm nay không ai ngủ nữa rồi.
+Bà Tư (cười): Pha cho bà ly ít đường thôi, bà còn đơm nút tới sáng.
+CẤT: Tuấn | hộp kim chỉ
+KỂ: Tiếng máy may lại vang lên, lần này cả xóm cùng thức với nó.
+CẢNH: sân xóm trọ sáng
+CÓ: Mai (cười); Hiền (cười); Bà Tư (cười)
+KỂ: Sáu giờ sáng, váy cưới đã sửa xong, trắng tinh dưới nắng sớm.
+CẦM: Hiền | váy cưới | VÁY CƯỚI
+Hiền (cười): Xong rồi Mai ơi, lớp lót mới chắc lắm, em yên tâm làm lễ nhé.
+TRAO: Hiền -> Mai | váy cưới | 2.4
+Mai (cười): Em cảm ơn chị Hiền, cảm ơn bà Tư, em không biết nói sao nữa.
+Bà Tư (cười): Cảm ơn thì để dành, cưới xong về xóm trọ đãi bà chè đậu xanh.
+Tuấn (cười): Anh mất một đêm ngủ, đổi lại được ăn chè, vậy là lời rồi.
+Mai (cười): Dạ, cưới xong con về đãi cả xóm, không thiếu một ai đâu ạ.
+Bà Tư (nghiêm): Nhưng từ nay, may đêm phải báo bà trước, nghe rõ chưa Hiền?
+Tuấn (cười): Báo trước thì anh chuẩn bị cà phê, không gõ cửa trách nữa.
+Hiền (cười): Dạ rõ ạ, lần sau con báo bà trước, không giấu nữa đâu bà.
+KỂ: Từ hôm đó, xóm trọ có thêm một quy định mới rất lạ.
+KỂ: Ai có việc gấp ban đêm, cứ gõ cửa bà Tư, cả xóm sẽ cùng thức.
