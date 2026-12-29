@@ -1,0 +1,78 @@
+TÊN: Đáp Án In Ở Mặt Sau Đề Thi
+NHẠC: nhe_nhang
+VAI: Ngân = học sinh nữ; Khôi = học sinh nam; Cô Lan = cô giáo
+# Hư cấu thi cử học đường vòng mới: đáp án in lỗi mặt sau đề thi thử, báo cô trước giờ làm bài, đề dự phòng niêm phong gieo cảnh 1 mở cảnh 2, thẻ công thức ba bước đọc-vẽ-kiểm gieo cảnh 3 cất trước khi thi, dùng trong phòng thi cảnh 4. Không cổ vũ gian lận. Dọc 9:16, nhạc nhẹ nhàng.
+
+CẢNH: lớp học đề lỗi
+CÓ: Ngân (ngơ); Khôi (lo); Cô Lan (nghiêm)
+KỂ: Năm phút trước giờ thi thử, Ngân lật tờ đề và thấy mặt sau in sẵn đáp án.
+CẦM: Ngân | tờ đề thi | ĐÁP ÁN MÃ A
+Ngân (ngơ): Khôi ơi, mặt sau tờ đề của mình in sẵn đáp án này.
+Khôi (lo): Suỵt, đừng nói to, cả lớp nghe thấy bây giờ.
+KỂ: Trên bàn giáo viên, phong bì đề dự phòng vẫn còn niêm phong.
+Cô Lan (nghiêm): Các em kiểm tra số trang, chưa ai được viết vào bài.
+Ngân (lo): Đề mặt trước mã A, đáp án mặt sau cũng ghi mã A.
+Khôi (lo): Vậy là đáp án thật, cậu chỉ cần chép là điểm cao.
+Ngân (nghiêm): Nhưng điểm đó không phải của mình.
+Khôi (lo): Học bổng chỉ còn một suất, cậu quên rồi à?
+KỂ: Ngân nhìn tờ đề, tay run, rồi giơ tay thật cao.
+Ngân (nghiêm): Thưa cô, em có việc cần báo trước khi làm bài ạ.
+Cô Lan (nghiêm): Em mang tờ đề lên đây, cả lớp giữ trật tự nhé.
+CẢNH: lớp học mở đề dự phòng
+CÓ: Ngân (lo); Khôi (lo); Cô Lan (nghiêm)
+KỂ: Ngân mang tờ đề lên, trao cho cô Lan ngay trước bàn giáo viên.
+TRAO: Ngân -> Cô Lan | tờ đề thi | 2.4
+Cô Lan (nghiêm): Đúng là đáp án của mã đề A, in ở mặt sau.
+Ngân (lo): Em chưa xem đáp án, chỉ vừa lật thấy dòng đầu ạ.
+Cô Lan (cười): Cô tin em, may là em báo trước khi giờ thi bắt đầu.
+Khôi (lo): Thưa cô, nếu đổi đề, lớp mình có bị trừ thời gian không ạ?
+Cô Lan (nghiêm): Không, phong bì đề dự phòng ở đây để dùng lúc này.
+KỂ: Cô kiểm tra nhanh chồng đề còn lại, nhiều tờ cũng in lỗi mặt sau.
+Cô Lan (nghiêm): Giấy in thử của tổ bộ môn bị kẹp nhầm vào khay giấy.
+Ngân (ngơ): Vậy cả lớp sẽ làm đề dự phòng phải không cô?
+Cô Lan (nghiêm): Đúng, cô thu toàn bộ đề cũ, giờ thi tính lại từ đầu.
+CẤT: Cô Lan | tờ đề thi
+KỂ: Cô đặt đề cũ cạnh chồng đề lỗi, mở niêm phong phong bì đề dự phòng trước lớp.
+CẢNH: lớp học chờ phát đề
+CÓ: Ngân (lo); Khôi (lo); Cô Lan (nghiêm)
+KỂ: Trong lúc chờ phát đề mới, lớp học xôn xao bàn tán.
+Khôi (lo): Mấy bạn trách cậu làm mất cơ hội điểm cao đấy.
+Ngân (nghiêm): Mình nghe rồi, nhưng im lặng thì mình không yên lòng.
+Khôi (lo): Mình cũng sợ, điểm thi thử này xét suất đội tuyển.
+Ngân (lo): Cậu sợ điểm thấp, mình sợ mất suất học bổng.
+KỂ: Ngân lấy thẻ công thức tự làm, đặt giữa hai bàn học.
+CẦM: Ngân | thẻ công thức | ĐỌC - VẼ - KIỂM
+Ngân (cười): Còn mười phút, mình ôn theo ba bước đọc, vẽ, kiểm nhé.
+Khôi (ngơ): Cậu giảng câu hình này đi, mình hay vẽ thiếu đường phụ.
+Ngân (nghiêm): Trước hết gạch dữ kiện, sau đó vẽ hình, cuối cùng kiểm đơn vị.
+Khôi (cười): Hóa ra mình toàn nhảy thẳng vào tính nên hay sai.
+Cô Lan (nghiêm): Đề dự phòng đã sẵn sàng, các em cất tài liệu ôn tập.
+CẤT: Ngân | thẻ công thức
+CẢNH: lớp học phòng thi
+CÓ: Ngân (nghiêm); Khôi (nghiêm); Cô Lan (nghiêm)
+KỂ: Chuông reo, cả lớp bắt đầu làm đề dự phòng trong im lặng.
+KỂ: Câu đầu vừa sức, Ngân làm chậm rãi từng bước một.
+KỂ: Đến câu hình khó, Ngân gạch dữ kiện rồi vẽ đường phụ.
+Cô Lan (nghiêm): Còn mười lăm phút, các em kiểm tra lại bài làm.
+KỂ: Khôi định liếc sang bài Ngân, rồi tự cúi xuống giấy của mình.
+KỂ: Cậu vẽ lại hình, sửa một phép tính sai ở dòng cuối.
+KỂ: Ngân kiểm tra đơn vị và phát hiện mình thiếu một ý nhỏ.
+Cô Lan (nghiêm): Hết giờ, các em đặt bút xuống và nộp bài từ cuối lớp.
+Khôi (cười): Câu hình mình làm được phần đầu, không liếc bài cậu đâu.
+Ngân (cười): Mình cũng chưa chắc câu cuối, nhưng bài này là của mình.
+Cô Lan (cười): Cô đã ghi nhận việc báo đề lỗi, các em yên tâm về lớp.
+CẢNH: lớp học bảng kết quả
+CÓ: Ngân (cười); Khôi (cười); Cô Lan (cười)
+KỂ: Sáng hôm sau, cô Lan mang bảng kết quả thi thử vào lớp.
+Cô Lan (cười): Ngân được tám phẩy năm, đủ điều kiện vào vòng xét học bổng.
+Ngân (cười): Em không cao nhất lớp, nhưng em mừng vì bài làm thật.
+Cô Lan (cười): Khôi được bảy phẩy bảy mươi lăm, tiến bộ rõ ở câu hình.
+Khôi (cười): Em tự vẽ đường phụ như cách Ngân ôn hôm qua ạ.
+Ngân (cười): Vậy là mười phút ôn tập không hề phí chút nào.
+Khôi (cười): Từ tuần sau, cho mình vào nhóm học của cậu nhé.
+Cô Lan (nghiêm): Điểm số quan trọng, nhưng trung thực mới giữ được cơ hội lâu dài.
+KỂ: Ngân cầm thẻ công thức, mỉm cười nhìn bảng kết quả trên bảng.
+CẦM: Ngân | thẻ công thức | ĐỌC - VẼ - KIỂM
+Ngân (cười): Còn bạn, thấy đáp án in sẵn sau đề thi, bạn sẽ báo cô hay im lặng?
+Ngân (cười): Bình luận lựa chọn của bạn và đăng ký xem câu chuyện học đường sau nhé.
+KẾT: Đáp án in sẵn sau đề thi | Báo cô hay im lặng?
