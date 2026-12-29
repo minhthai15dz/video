@@ -1,0 +1,82 @@
+TÊN: Hồ Sơ Lạ Số 7: Tiếng Gõ Sau Tường
+NHẠC: tram_lang
+VAI: Hạ = học sinh nữ; Anh Khải = kỹ thuật viên tòa nhà; Chị Uyên = cư dân nữ chung cư
+# Kinh dị/SCP hư cấu vòng mới: hồ sơ lạ kiểu SCP tự chế, tiếng gõ sau tường căn hộ lúc 23 giờ 47, vệt ẩm ấm trên tường, kiểm chứng an toàn, lời giải búa nước/van giảm áp hỏng/kẹp ống lỏng/mối nối rỉ. Nhân vật Hạ/Anh Khải/Chị Uyên là nhân vật gốc hư cấu của xưởng, câu chuyện hư cấu hoàn toàn, không khẳng định ma quỷ có thật, không máu me, không hướng dẫn nguy hiểm (không tự mở tường/van chính, chỉ kỹ thuật viên tòa nhà mở panel bảo trì sau khi khóa van phụ). Dọc 9:16, nhạc tram_lang. Nền phòng căn hộ chung cư cũ 5 trạng thái (đêm/sáng/kiểm chứng/mở panel/yên tĩnh) cùng địa lý tường vệt ẩm/đồng hồ/panel; đồ tập hồ sơ lạ + hồ sơ lạ mở + dụng cụ sửa ống.
+
+CẢNH: phòng căn hộ đêm
+CÓ: Hạ (lo); Chị Uyên (lo)
+KỂ: Đêm đầu ở căn hộ mới, đúng 23 giờ 47, tường phòng Hạ vang ba tiếng gõ.
+CẦM: Hạ | tập hồ sơ lạ | HỒ SƠ LẠ SỐ 7
+Hạ (lo): Ai gõ sau tường vậy? Phòng bên là nhà chị Uyên mà.
+KỂ: Hạ áp tai vào tường, ba tiếng gõ lại vang, chậm và đều.
+Hạ (ngơ): Cộc... cộc... cộc... nghe như ai đang gọi mình.
+KỂ: Trên tường có vệt ẩm loang dài, sờ vào thấy ấm hơn chỗ khác.
+Hạ (lo): Vệt ẩm này ấm thật, mà phòng mình đâu có ống nước lộ ra.
+KỂ: Hạ gọi chị Uyên, chị chạy sang, mặt cũng tái đi.
+Chị Uyên (lo): Phòng chị cũng nghe tiếng gõ, chị tưởng em gõ gọi chị.
+Hạ (nghiêm): Em không gõ, chị cũng không gõ, vậy tiếng này từ đâu?
+KỂ: Đồng hồ chỉ 23 giờ 47, tiếng gõ dừng hẳn như chưa từng có.
+Chị Uyên (ngơ): Hôm qua phòng trống này cũng có tiếng gõ giờ này đấy.
+Hạ (nghiêm): Em sẽ ghi thành hồ sơ lạ, chưa rõ thì chưa kết luận là ma.
+CẢNH: phòng căn hộ sáng
+CÓ: Hạ (nghiêm); Anh Khải (nghiêm); Chị Uyên (ngơ)
+KỂ: Sáng hôm sau, Hạ mời anh Khải, kỹ thuật viên tòa nhà, lên xem tường.
+TRAO: Hạ -> Anh Khải | tập hồ sơ lạ | 2.4
+Hạ (nghiêm): Anh xem hồ sơ này, tiếng gõ đúng 23 giờ 47 hai đêm liền.
+Anh Khải (nghiêm): Vệt ẩm thẳng một đường dọc, giống đường ống chạy sau tường.
+Chị Uyên (ngơ): Nhưng sao ban ngày tường im re, đêm mới gõ hả anh?
+Anh Khải (nghiêm): Cho anh hỏi, tối qua mấy giờ chị dùng nước nóng?
+Chị Uyên (ngơ): Khoảng 23 giờ 30, chị tắm xong là nghe gõ luôn.
+Hạ (ngơ): Mười bảy phút sau khi tắm, ống nước nóng thì liên quan gì ạ?
+Anh Khải (nghiêm): Ống nóng lên giãn ra, nguội đi co lại, lỏng kẹp là kêu cộc.
+Hạ (lo): Nhưng sao đúng ba tiếng, đều như có người gõ vậy anh?
+Anh Khải (lo): Van giảm áp hỏng cũng làm nước dội ngược, gọi là búa nước.
+KỂ: Anh Khải chỉ nắp panel bảo trì ở góc tường, nơi thợ được phép mở.
+Anh Khải (nghiêm): Tối nay kiểm chứng an toàn, không ai tự mở tường hay van chính nhé.
+CẢNH: phòng căn hộ kiểm chứng
+CÓ: Hạ (nghiêm); Anh Khải (nghiêm); Chị Uyên (lo)
+KỂ: Tối đó, chị Uyên báo trước rồi mở nước nóng lúc 23 giờ 30.
+Hạ (nghiêm): Em ghi giờ rồi, điện thoại cũng đang ghi âm tiếng tường.
+Chị Uyên (lo): Chị tắm xong rồi, mọi người nghe kỹ phía tường này nhé.
+KỂ: Đúng 23 giờ 47, ba tiếng gõ vang lên, vệt ẩm lại ấm dần.
+Hạ (ngơ): Lại ba tiếng, đúng giờ hôm qua, không lệch phút nào.
+Anh Khải (nghiêm): Đồng hồ nước giật theo từng tiếng, áp lực đang dội ngược đấy.
+KỂ: Anh Khải đặt tay lên nắp panel, cảm nhận ống rung theo tiếng gõ.
+Anh Khải (nghiêm): Ống rung đúng nhịp gõ, tiếng phát ra từ đường ống này.
+Chị Uyên (ngơ): Vậy không phải ai gõ, mà ống nước tự kêu trong tường sao?
+Anh Khải (nghiêm): Đúng vậy, van hỏng và kẹp lỏng, cộng thêm mối nối rỉ ẩm.
+Hạ (cười): Hồ sơ lạ này sắp có lời giải rồi, may mà mình kiểm chứng.
+Anh Khải (nghiêm): Mai anh khóa van phụ, mở panel sửa, hai em đứng ngoài xem thôi.
+CẢNH: phòng căn hộ mở panel
+CÓ: Hạ (ngơ); Anh Khải (nghiêm); Chị Uyên (lo)
+KỂ: Sáng hôm sau, anh Khải khóa van phụ rồi mới mở nắp panel bảo trì.
+ĐẶT: Anh Khải | tập hồ sơ lạ
+CẦM: Anh Khải | dụng cụ sửa ống | SỬA ỐNG
+Anh Khải (nghiêm): Anh đặt hồ sơ xuống, giờ mở panel bằng dụng cụ của tòa nhà.
+KỂ: Sau panel là đường ống nước nóng, một kẹp giữ ống đã lỏng hẳn.
+Hạ (ngơ): Kẹp lỏng thế này, ống nóng giãn ra là va vào tường ạ?
+Anh Khải (nghiêm): Đúng rồi, thêm van giảm áp hỏng nên tiếng kêu thành ba nhịp.
+Chị Uyên (lo): Vệt ẩm trên tường là do mối nối này rỉ nước phải không anh?
+Anh Khải (nghiêm): Mối nối rỉ từng giọt, anh thay gioăng và siết lại kẹp ngay đây.
+KỂ: Anh Khải thay gioăng, siết kẹp, lau khô mối nối rồi mở van phụ.
+CẤT: Anh Khải | dụng cụ sửa ống
+Hạ (lo): Giờ mở nước nóng thử, liệu tường còn gõ nữa không anh?
+KỂ: Chị Uyên mở nước nóng, cả ba lắng nghe, tường vẫn im lặng.
+Chị Uyên (cười): Im thật rồi, không còn tiếng cộc cộc nào nữa.
+Anh Khải (cười): Vệt ẩm sẽ khô dần, tòa nhà sẽ sơn lại đoạn tường này sau.
+CẢNH: phòng căn hộ yên tĩnh
+CÓ: Hạ (cười); Chị Uyên (cười)
+KỂ: Đêm hôm sau, đúng 23 giờ 47, phòng Hạ vẫn yên tĩnh.
+CẦM: Hạ | tập hồ sơ lạ | HỒ SƠ LẠ SỐ 7
+Hạ (cười): 23 giờ 47 rồi, không tiếng gõ, không vệt tường ấm nữa.
+KỂ: Hạ viết dòng cuối vào hồ sơ lạ: đã giải thích bằng đường ống nước.
+MỞ: Hạ | tập hồ sơ lạ
+Chị Uyên (cười): Tối nay chị gõ hai tiếng chúc ngủ ngon, em đừng ghi hồ sơ nhé.
+Hạ (cười): Hai tiếng là chị, ba tiếng ống nước thì mình đã sửa rồi.
+KỂ: Chị Uyên về phòng bên, hai tiếng gõ nhẹ vang lên đúng như đã hẹn.
+Hạ (cười): Chúc chị ngủ ngon, hồ sơ lạ số bảy chính thức khép lại.
+ĐÓNG: Hạ | hồ sơ lạ mở
+Hạ (nghiêm): Chưa rõ tiếng động lạ thì kiểm chứng trước, đừng tự dọa mình.
+Hạ (cười): Còn bạn, nhà bạn từng có tiếng động lạ nào chưa giải thích không?
+Hạ (cười): Bình luận kể tụi mình nghe và đăng ký xem hồ sơ lạ sau nhé.
+KẾT: Tiếng gõ lạ chưa chắc là ma | Kiểm chứng an toàn, hồ sơ khép lại
