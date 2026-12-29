@@ -47,12 +47,14 @@ Khoa (lo): Trời ơi, mình khóa cột chứ có khóa xe đâu.
 KỂ: Khoa cúi đầu, chiếc xe mất vì chính tay mình khóa sót.
 Trâm (cười): Chưa mất hẳn đâu, vệt bánh vẫn còn chỉ đường cho mình.
 Khoa (nghiêm): Vào nhà xe kiểm tra trước, rồi mình đi tìm bác Tư.
-CẢNH: sân trường cột khóa xe
+CẢNH: sân trường giấy ghi chú
 CÓ: Bác Tư (cười); Trâm (ngơ); Khoa (nghiêm)
 KỂ: Quay lại cột khóa xe, Trâm chợt thấy tờ giấy dưới gốc cây.
 CẦM: Trâm | tờ giấy ghi chú | GHI CHÚ
 Trâm (ngơ): Khoa ơi, dưới gốc cây có tờ giấy ghi chú bị gió thổi rơi này.
 TRAO: Trâm -> Khoa | tờ giấy ghi chú | 2.4
+CẢNH: sân trường cột khóa xe
+CÓ: Bác Tư (cười); Trâm (ngơ); Khoa (nghiêm)
 Khoa (nghiêm): Đưa mình xem, giấy này kẹp ở cột khóa xe hả Trâm?
 Khoa (ngơ): "Xe chưa khóa vào cột, bác dắt vào nhà xe tránh mưa."
 Trâm (cười): Ký tên bác Tư kìa, vậy là xe không bị trộm đâu.
