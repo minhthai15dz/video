@@ -164,6 +164,9 @@ const KHO = [
     ['lao_cong_van_phong', 'Lao công văn phòng', { nu: 1, ao: '#5b8a72', quan: '#4a4338', toc: 'bob', mau: '#8d8780', do: 'tapde', td: '#c9d4dc', bung: 1.08, giay: '#3a3340' }, 'n'],
     ['bao_ve_ca_dem_vp', 'Bảo vệ ca đêm văn phòng', { ao: '#2f4a5a', quan: '#26303a', toc: 'mu', mau: '#8d8780', do: 'nut', ria: '#8d8780', bung: 1.1, giay: '#2b2b2b' }, 'cuoi'],
   ]],
+  ['KINH DỊ · PHÒNG NHẠC TRƯỜNG', [
+    ['giao_vien_am_nhac', 'Giáo viên âm nhạc', { nu: 1, ao: '#7a1f3a', vay: '#4a2436', toc: 'bob', mau: '#3b2a24', do: 'nut', khuyen: '#ffd24a', giay: '#17171c' }, 'cuoi'],
+  ]],
   ['CỔ TRANG · XUYÊN KHÔNG', [
     ['hoang_de', 'Hoàng đế', { ao: '#e8b42e', vay: '#e8b42e', vien: '#a8201e', toc: 'vua', do: 'bao', theu: '#a8201e', ria: '#1d1816', rau2: 1 }, 'lanh'],
     ['hoang_hau', 'Hoàng hậu', { nu: 1, son: '#b3162a', ao: '#b01f2e', vay: '#b01f2e', vien: '#e8b42e', toc: 'phuong', do: 'bao', theu: '#e8b42e' }, 'vua'],
