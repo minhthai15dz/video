@@ -139,6 +139,13 @@ const KHO = [
     ['ban_than_nu_hien_dai', 'Bạn thân nữ hiện đại', { nu: 1, ao: '#f2c14e', quan: '#4f6fa3', toc: 'bob', mau: '#2b2226', do: 'hoodie', giay: '#f4f4f0' }, 'cuoi'],
     ['ban_than_nam_hien_dai', 'Bạn thân nam hiện đại', { ao: '#5b8f6a', quan: '#3a3f4a', toc: 'cua', mau: '#2a2320', do: 'nut', giay: '#2b2b2b' }, 'cuoi'],
   ]],
+  ['KHOA HỌC VIỄN TƯỞNG · DRONE GIAO THUỐC', [
+    ['dieu_duong_tram', 'Điều dưỡng trạm y tế', { nu: 1, ao: '#2f9e8f', quan: '#33414f', toc: 'bui', mau: '#2b2226', do: 'blouse', kinh: 1, giay: '#17171c' }, 'cuoi'],
+    ['ky_thuat_drone', 'Kỹ thuật viên drone', { ao: '#2f6fbf', quan: '#33414f', toc: 'mu', mau: '#1d1816', do: 'hoodie', giay: '#2b2b2b' }, 'cuoi'],
+    ['be_gai_ben_song', 'Bé gái bên sông', { nu: 1, be: .72, ao: '#f2c14e', vay: '#e07b39', toc: 'haibim', do: 'dam', xoe: 1, giay: '#c0392b' }, 'cuoi'],
+    ['ong_cu_ben_song', 'Ông cụ bên sông', { da: '#f6dfc6', ao: '#6b7a5a', quan: '#4a4338', toc: 'hoi', mau: '#c9c2b8', do: 'nut', ria: '#c9c2b8', giay: '#5a3a22' }, 'cuoi'],
+    ['drone_giao_thuoc', 'Drone giao thuốc', { da: '#dfe6ee', ao: '#2f9e8f', quan: '#33414f', toc: 'anten', do: 'nut', drone: 1, giay: '#33414f' }, 'cuoi'],
+  ]],
   ['CỔ TRANG · XUYÊN KHÔNG', [
     ['hoang_de', 'Hoàng đế', { ao: '#e8b42e', vay: '#e8b42e', vien: '#a8201e', toc: 'vua', do: 'bao', theu: '#a8201e', ria: '#1d1816', rau2: 1 }, 'lanh'],
     ['hoang_hau', 'Hoàng hậu', { nu: 1, son: '#b3162a', ao: '#b01f2e', vay: '#b01f2e', vien: '#e8b42e', toc: 'phuong', do: 'bao', theu: '#e8b42e' }, 'vua'],
@@ -225,6 +232,7 @@ nguoi = function (g, ten, p) {
   const c = AI[ten];
   if (c.rong) { veRong(g, c, p); return; }
   if (c.ma) { veBong(g, c, p); return; }
+  if (c.drone) { veDrone(g, c, p); return; }
   _ng(g, ten, { ...p, s: (p.s || 1) * (c.be || c.to || 1) });
 };
 // Rồng con: thân uốn sóng, cánh, sừng, đuôi, vuốt — không ép tay chân người. Gốc ở mặt đất, cao ~470.
@@ -311,5 +319,42 @@ function veBong(g, c, p) {
   g.globalAlpha = 1;
   if (p.cam) { g.save(); g.translate(hx, hy); p.cam(g, a); g.restore(); }
   if (p.camTruoc) { g.save(); g.translate(hx, hy); p.camTruoc(g, a, c); g.restore(); }
+  g.restore();
+}
+
+// Drone giao hàng: thân bo tròn, 4 tay cánh quạt quay, mắt camera, đèn tín hiệu
+// theo cảm xúc (lo = đỏ chớp pin yếu, cười = xanh), càng kẹp dưới bụng cầm đồ,
+// lơ lửng trên mặt đất — không ép tay chân người. Gốc ở mặt đất, thân bay cao ~300.
+function veDrone(g, c, p) {
+  const t = p.t || 0, s = (p.s || 1) * 1.05, e = p.e || 'cuoi';
+  g.save(); g.translate(p.x, p.y);
+  g.globalAlpha = .3; elip(g, 0, 4, 120 * s, 16 * s, '#000'); g.globalAlpha = 1;
+  g.scale(s * (p.lat ? -1 : 1), s);
+  const troi = -372 + Math.sin(t * 2.4) * 14, nghieng = Math.sin(t * 1.7) * .05;
+  g.translate(0, troi); g.rotate(nghieng);
+  // 4 tay + cánh quạt quay (đĩa mờ + 2 cánh)
+  for (const [dx, dy] of [[-150, -52], [150, -52], [-128, 26], [128, 26]]) {
+    co(g, dx * .32, dy * .4, dx * .7, dy * .8, dx, dy, 22, '#33414f');
+    elip(g, dx, dy - 8, 86, 15, 'rgba(200,220,235,.4)');
+    const a = t * 34 + dx;
+    co(g, dx - Math.cos(a) * 80, dy - 8 - Math.sin(a) * 11, dx, dy - 8, dx + Math.cos(a) * 80, dy - 8 + Math.sin(a) * 11, 11, '#5a6b7d');
+    elip(g, dx, dy - 8, 15, 15, '#23283a', 5);
+  }
+  // thân bo tròn
+  duong(g, 'M-118 -38Q-118 -96 0 -100Q118 -96 118 -38Q118 34 52 52L-52 52Q-118 34 -118 -38Z', '#f4f6f8', 10);
+  duong(g, 'M-118 -38Q0 -66 118 -38L118 -8Q0 -36 -118 -8Z', '#2f9e8f', 7);
+  // mắt camera giữa thân, nhìn theo cảm xúc
+  elip(g, 0, 8, 40, 40, '#23283a', 8); elip(g, 0, 8, 24, 24, '#14546e', 5);
+  elip(g, e === 'soc' ? 0 : 6, 0, 10, 10, '#bfeaff');
+  // đèn tín hiệu: lo/thương = đỏ chớp (pin yếu), cười = xanh, sốc = vàng
+  const den = e === 'cuoi' ? '#2fbf5f' : e === 'soc' ? '#ffcf33' : '#d3222f';
+  const chop = e === 'cuoi' ? 1 : .35 + .65 * Math.abs(Math.sin(t * 5));
+  for (const dx of [-88, 88]) { g.globalAlpha = .3 * chop; elip(g, dx, 30, 26, 26, den); g.globalAlpha = 1; elip(g, dx, 30, 13, 13, den, 5); }
+  // càng kẹp dưới bụng: điểm cầm đồ
+  const hx = 0, hy = 118;
+  co(g, -34, 48, -30, 86, -14, hy - 6, 17, '#33414f'); co(g, 34, 48, 30, 86, 14, hy - 6, 17, '#33414f');
+  duong(g, `M-26 ${hy - 14}h52v20h-52z`, '#23283a', 6);
+  if (p.cam) { g.save(); g.translate(hx, hy + 6); p.cam(g, 0); g.restore(); }
+  if (p.camTruoc) { g.save(); g.translate(hx, hy + 6); p.camTruoc(g, 0, c); g.restore(); }
   g.restore();
 }
