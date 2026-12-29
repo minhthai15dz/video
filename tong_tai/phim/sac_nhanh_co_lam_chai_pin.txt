@@ -40,15 +40,15 @@ CẢNH: tiệm sửa điện thoại
 CÓ: Tuấn (ngơ); Chị Mai (cười)
 CẦM: Chị Mai | củ sạc nhanh | SẠC NHANH
 KỂ: Chị Mai cắm đầu cáp của củ sạc nhanh vào máy, chỉ số phần trăm pin.
-CẦM: Chị Mai | điện thoại | PIN 52%
+CẦM: Chị Mai | điện thoại | PIN 52% SẠC
 Tuấn (ngơ): Ơ, pin lên nhanh thế này mà chị không sợ chai à?
 Chị Mai (cười): Sạc nhanh không trực tiếp làm chai pin nếu máy thiết kế phù hợp.
 Chị Mai (cười): Bộ sạc đạt chuẩn và hệ thống quản lý năng lượng sẽ canh chừng.
 Tuấn (lo): Nhưng pin nạp nhanh thì máy phải nóng hơn chứ chị?
 Chị Mai (nghiêm): Đúng, sạc nhanh sinh nhiệt nhiều hơn, nên phải sạc chỗ mát.
-CẦM: Chị Mai | điện thoại | PIN 78%
+CẦM: Chị Mai | điện thoại | PIN 78% SẠC
 Chị Mai (cười): Khi pin đạt khoảng bảy mươi đến tám mươi phần trăm, máy giảm tốc nạp.
-CẦM: Chị Mai | điện thoại | PIN 92%
+CẦM: Chị Mai | điện thoại | PIN 92% SẠC
 Chị Mai (cười): Càng gần đầy, máy càng tự giảm dần dòng sạc xuống.
 Tuấn (ngơ): Vậy đoạn cuối sạc chậm lại là máy tự bảo vệ pin hả chị?
 Chị Mai (cười): Đúng rồi, máy nóng quá phần mềm còn giới hạn sạc trên tám mươi phần trăm.
@@ -57,6 +57,7 @@ Chị Mai (cười): Vùng dễ chịu nhất cho pin là mười sáu đến ha
 ĐẶT: Chị Mai | củ sạc nhanh
 CẢNH: tiệm sửa điện thoại
 CÓ: Tuấn (lo); Chị Mai (nghiêm)
+CẦM: Chị Mai | điện thoại | PIN 92%
 KỂ: Tuấn chợt nhớ những đêm máy nằm đầy pin trong phòng nóng.
 Tuấn (lo): Thế để pin đầy qua đêm có hại không hả chị Mai?
 Chị Mai (nghiêm): Để lâu ở mức đầy, pin mất dung lượng nhiều hơn để lưng chừng.
