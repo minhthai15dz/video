@@ -87,6 +87,7 @@ const KHO = [
     ['ban_cung_ban', 'Bạn cùng bàn', { ao: '#fff', quan: '#3a4a3a', toc: 'cua', mau: '#1d1816', do: 'nut', balo: '#e07b39', giay: '#f4f4f0' }, 'cuoi'],
     ['co_giao', 'Cô giáo', { nu: 1, ao: '#7a3a5a', vay: '#5a2a44', toc: 'bui', mau: '#3b2a24', do: 'nut', kinh: 1, giay: '#17171c' }, 'cuoi'],
     ['thay_giao', 'Thầy giáo', { ao: '#33414f', quan: '#26303a', toc: 'nam', mau: '#2a2320', do: 'nut', kinh: 1, giay: '#17171c' }, 'n'],
+    ['bao_ve_truong', 'Bác bảo vệ trường', { da: '#f6dfc6', ao: '#2f5a8c', quan: '#26365a', toc: 'mu', mau: '#8d8780', do: 'nut', ria: '#8d8780', bung: 1.08, giay: '#17171c' }, 'cuoi'],
   ]],
   ['GIỚI THIỆU TRUYỆN · TIỆM SÁCH', [
     ['nhan_vien_tiem_sach', 'Nhân viên tiệm sách', { nu: 1, ao: '#2f8f7a', vay: '#25705e', toc: 'bob', mau: '#3b2a24', do: 'nut', kinh: 1, giay: '#3a3340' }, 'cuoi'],
