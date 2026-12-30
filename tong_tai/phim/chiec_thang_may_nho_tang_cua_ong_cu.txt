@@ -1,0 +1,91 @@
+TÊN: Chiếc Thang Máy Nhớ Tầng Của Ông Cụ
+NHẠC: tram_lang
+VAI: Ông Tư = ông cụ ở tầng bảy; Ngân = cư dân trẻ chung cư sáng; Dũng = bảo vệ chung cư ca sáng; Bà Liên = bạn già viện dưỡng lão
+# Khoa học viễn tưởng/AI nhẹ ấm áp (khác phim 25 thanh mai quán chè, phim 26 AI gương kiểu tóc, phim 27 đời thường bình nước xóm trọ, phim 28 trinh thám cuốn sách thư viện, phim 29 kỳ ảo đèn lồng giấy, phim 30 kinh dị hư cấu máy giặt số 4, phim 31 thi cử/học đường hộp bút chì màu: thang máy chung cư cũ được lắp cảm biến/ứng dụng nhận diện, cứ tự dừng tầng bốn dù ông cụ ở tầng bảy, cư dân tưởng lỗi/hỏng; manh mối vết xước nút tầng bốn + hộp cơm treo tay vịn + lịch trực bảo vệ + tiếng chuông tầng bốn gieo trước, lời giải ấm hệ thống học thói quen cũ đưa cơm cho người bạn già đã chuyển đi viện dưỡng lão, kết lập lịch thăm bạn và cập nhật lịch trình mới, không ai xấu). Nhân vật gốc hư cấu, câu chuyện hư cấu hoàn toàn. Dọc 9:16, nhạc tram_lang.
+
+CẢNH: sảnh thang máy chung cư buổi sáng tự dừng tầng bốn
+CÓ: Ông Tư (lo); Ngân (ngơ); Dũng (nghiêm)
+KỂ: Chung cư cũ vừa lắp cảm biến nhận diện cho thang máy, một tuần nay thang cứ tự dừng tầng bốn lúc sáu giờ ba mươi, hộp cơm của ông Tư treo ở tay vịn cabin, nút tầng bốn xước và mòn hơn hẳn các nút khác.
+Ngân (ngơ): Lại dừng tầng bốn nữa rồi, cháu sắp trễ giờ làm mất.
+Dũng (nghiêm): Không ai bấm tầng bốn đâu, bảng điều khiển trống trơn.
+Ông Tư (lo): Thang già rồi, chắc nó nhớ nhầm đường thôi cháu ạ.
+Ngân (ngơ): Ông ở tầng bảy, sao thang cứ đưa ông xuống tầng bốn?
+Dũng (nghiêm): Từ hôm cập nhật tuần trước, sáng nào cũng đúng sáu giờ ba mươi.
+Ngân (nghiêm): Hộp cơm của ông vẫn treo ở tay vịn như mọi hôm kìa.
+Ông Tư (lo): Ừ, ông quen tay mang theo, xuống sảnh ăn sáng ấy mà.
+Dũng (nghiêm): Nút tầng bốn xước và mòn hơn hẳn các nút khác.
+Ngân (ngơ): Hệ thống mới có học thói quen người dùng không anh Dũng?
+Dũng (nghiêm): Ban quản lý nói nó tự gợi ý tầng hay đến nhất.
+Ông Tư (cười): Vậy cứ để nó dừng một chút, có sao đâu cháu.
+
+CẢNH: trong cabin thang máy nút tầng bốn mòn
+CÓ: Ông Tư (lo); Ngân (nghiêm); Dũng (nghiêm)
+KỂ: Ngân mở ứng dụng thang máy trên điện thoại, Dũng giở lịch trực bảo vệ, hộp cơm vẫn treo ở tay vịn cabin cạnh ông Tư.
+CẦM: Ngân | điện thoại ứng dụng thang máy | THANG MÁY
+CẦM: Dũng | lịch trực bảo vệ | LỊCH TRỰC
+Ngân (nghiêm): Nhật ký ghi sáu giờ ba mươi, nhận diện ông Tư, tự thêm tầng bốn.
+Dũng (nghiêm): Lịch trực của tôi cũng ghi vậy suốt mấy tháng liền.
+Ông Tư (lo): Mấy tháng liền cơ à, ông không để ý nữa rồi.
+Ngân (nghiêm): Trước đây có người bấm tầng bốn mỗi sáng, đúng giờ này.
+Dũng (nghiêm): Hộp cơm treo tay vịn cũng xuất hiện đúng chuyến đó.
+KỂ: Chuông tầng bốn vang lên, cửa thang mở ra hành lang vắng, căn hộ bốn linh hai khóa chặt, không một bóng người.
+Ngân (ngơ): Căn bốn linh hai khóa cửa, không ai ra vào cả.
+Dũng (nghiêm): Bà Liên ở căn đó chuyển đi hai tuần trước rồi.
+Ông Tư (lo): Bà ấy chuyển rồi, thang máy vẫn chưa biết chuyện.
+Ngân (nghiêm): Ông từng xuống tầng bốn mỗi sáng phải không ông?
+Ông Tư (lo): Ừ, nhưng chuyện cũ rồi, đừng làm phiền ai cháu ạ.
+CẤT: Ngân | điện thoại ứng dụng thang máy
+CẤT: Dũng | lịch trực bảo vệ
+
+CẢNH: hành lang tầng bốn căn bốn linh hai khóa
+CÓ: Ông Tư (lo); Ngân (nghiêm); Dũng (nghiêm)
+KỂ: Ba người đứng trước căn hộ bốn linh hai đang khóa, ông Tư cầm hộp cơm lấy từ tay vịn cabin, hành lang tầng bốn vắng lặng buổi sáng.
+CẦM: Ông Tư | hộp cơm | CƠM NHÀ
+Ngân (nghiêm): Ông kể cho cháu nghe về tầng bốn được không ông?
+Ông Tư (lo): Bà Liên sống một mình ở đây, chân yếu, ít xuống sân.
+Dũng (cười): Sáng nào ông cũng mang hộp cơm nóng xuống cho bà.
+Ông Tư (cười): Bà thích canh rau, ông nấu thừa một phần là mang sang.
+Ngân (nghiêm): Vì vậy nút tầng bốn mới mòn và xước như thế.
+Ông Tư (lo): Ông bấm nút ấy mỗi sáng, thành thói quen không nghĩ nữa.
+KỂ: Ông Tư chạm nhẹ chuông cửa căn bốn linh hai, tiếng chuông vang trong căn hộ trống rồi tắt hẳn.
+Dũng (nghiêm): Hai tuần trước con bà đón bà vào viện dưỡng lão.
+Ông Tư (lo): Ông có địa chỉ, nhưng ngại đường xa, sợ làm phiền bà.
+Ngân (cười): Thang máy học thói quen cũ, còn ông thì nhớ bạn cũ.
+Ông Tư (lo): Nó dừng tầng bốn, ông lại tưởng bà còn chờ cơm.
+CẤT: Ông Tư | hộp cơm
+
+CẢNH: phòng bảo vệ chung cư buổi sáng lịch trực
+CÓ: Ông Tư (lo); Ngân (cười); Dũng (nghiêm)
+KỂ: Dũng mở lịch trực bảo vệ ghi số điện thoại viện dưỡng lão bà Liên để lại, Ngân cầm điện thoại, ông Tư đặt hộp cơm lên bàn bảo vệ.
+CẦM: Dũng | lịch trực bảo vệ | LỊCH TRỰC
+CẦM: Ngân | điện thoại ứng dụng thang máy | THANG MÁY
+Ngân (cười): Cháu gọi viện dưỡng lão hỏi lịch thăm của bà Liên nhé?
+Ông Tư (lo): Hỏi khéo thôi cháu, đừng để bà phải chờ ông.
+Dũng (nghiêm): Số điện thoại bà để lại trong lịch trực đây, rõ ràng lắm.
+KỂ: Ngân gọi điện hỏi lịch thăm, đầu dây bên kia bà Liên hẹn sáng thứ bảy và hỏi hộp canh rau của ông Tư đâu.
+Ngân (cười): Bà hẹn sáng thứ bảy, còn hỏi hộp canh rau của ông đâu.
+Ông Tư (cười): Bà vẫn nhớ canh rau, vậy ông phải đi thăm thật rồi.
+Dũng (cười): Tôi ghi lịch trực mới: thứ bảy, xe chung cư, thăm bà Liên.
+Ngân (nghiêm): Cháu tắt tự dừng tầng bốn, thêm nhắc lịch thăm vào ứng dụng.
+Ông Tư (cười): Xóa lịch cũ đi, nhưng đừng xóa kỷ niệm của ông.
+KỂ: Chuông thang máy vang lên ngoài sảnh, thang đi thẳng xuống tầng trệt không dừng tầng bốn, hộp cơm vẫn để trên bàn bảo vệ.
+Ông Tư (cười): Công nghệ nhớ thói quen cũ, còn mình chọn lịch mới cháu ạ.
+CẤT: Dũng | lịch trực bảo vệ
+CẤT: Ngân | điện thoại ứng dụng thang máy
+
+CẢNH: viện dưỡng lão buổi sáng thứ bảy
+CÓ: Ông Tư (cười); Ngân (cười); Bà Liên (cười)
+KỂ: Sáng thứ bảy, Ngân đưa ông Tư tới viện dưỡng lão bằng xe chung cư, ông cầm hộp cơm nóng nấu mới, bà Liên ra sân chờ sẵn.
+CẦM: Ông Tư | hộp cơm | CƠM NHÀ
+Bà Liên (cười): Ông Tư đấy à, tôi tưởng ông quên tầng bốn rồi.
+Ông Tư (cười): Thang máy quên rồi, nhưng ông thì không quên bà.
+Ngân (cười): Thang không tự dừng tầng bốn nữa, nó nhắc lịch thăm hôm nay.
+Bà Liên (cười): Hộp cơm này thơm mùi canh rau như mọi sáng.
+Ông Tư (cười): Ông nấu thừa một phần, thói quen cũ khó bỏ lắm.
+Bà Liên (cười): Ở đây đông bạn, nhưng tôi vẫn nhớ bữa sáng với ông.
+Ngân (cười): Từ nay thứ bảy nào ông cũng có xe chung cư đưa đi.
+Ông Tư (cười): Ông sẽ mang cơm, bà chỉ cần ra sân chờ ông.
+Bà Liên (cười): Vậy tôi chờ, lần này không phải chờ sau cánh cửa khóa.
+Ngân (cười): Chung cư bạn có chiếc thang máy hay góc quen nào đầy kỷ niệm không?
+Ông Tư (cười): Nhớ đăng ký kênh để xem câu chuyện ấm áp tiếp theo nhé!
+KẾT: Công nghệ nhớ thói quen cũ | Con người chọn lịch mới để gặp nhau
