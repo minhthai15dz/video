@@ -1,0 +1,95 @@
+TÊN: Chiếc Gương Hiện Kiểu Tóc Ngày Mai
+NHẠC: nhe_nhang
+VAI: Vy = cô gái trẻ sắp phỏng vấn xin việc; Tùng = thợ cắt tóc trẻ chủ tiệm nhỏ; Cô Đào = mẹ của Vy
+# Khoa học viễn tưởng/AI nhẹ, ấm áp (khác phim 23 trinh thám hộp cơm văn phòng, phim 24 kinh dị piano phòng học khóa, phim 25 thanh mai quán chè đậu đỏ, phim 11 máy bán nước biết tên, phim 18 IP68, phim 20 drone giao thuốc, phim robot xóa ký ức: gương thông minh bản thử trong tiệm cắt tóc hiện kiểu tóc ghi chữ NGÀY MAI, manh mối ảnh mẫu tóc ngắn Vy tự lưu hai năm trước + kẹp tóc hoa cúc mẹ tặng + lịch phỏng vấn ngày mai gieo trước, lời giải gương chỉ nhắc điều Vy từng muốn và Vy tự chọn cắt hôm nay). Nhân vật gốc hư cấu, câu chuyện hư cấu hoàn toàn, công nghệ trong phim là hư cấu. Dọc 9:16, nhạc nhe_nhang. Cảnh 3 tách hai khối dựng (trước/sau khi cắt) để tóc Vy đổi từ dài buộc chặt sang ngang vai đúng lúc kéo cắt xong, vẫn là một cảnh truyện.
+
+CẢNH: tiệm cắt tóc gương ngày mai tóc nâu
+CÓ: Vy (cười); Tùng (cười)
+KỂ: Tùng vừa lắp chiếc gương thông minh bản thử trong tiệm cắt tóc nhỏ, mép gương còn dán tem ghi rõ bản thử.
+Vy (cười): Anh Tùng ơi, hôm nay em chỉ tỉa đuôi tóc thôi nhé.
+Tùng (cười): Vy ngồi ghế này, gương mới sẽ gợi ý vài kiểu cho em xem.
+KỂ: Vy ngồi xuống ghế, gương sáng lên, hiện hình Vy tóc ngắn ngang vai màu nâu sáng kèm chữ NGÀY MAI.
+Vy (ngơ): Ủa, sao gương hiện em tóc ngắn, còn ghi ngày mai vậy anh?
+Tùng (cười): Nó là bản thử dự đoán kiểu tóc, không phải máy xem tương lai đâu.
+Vy (lo): Mai em phỏng vấn xin việc, tóc dài đen này em quen rồi.
+Tùng (nghiêm): Em đặt lịch qua ứng dụng, chắc em từng tải ảnh mẫu lên đó.
+Vy (ngơ): Em chỉ bấm chọn giờ thôi, đâu có tải ảnh mẫu nào.
+KỂ: Vy tháo dây buộc tóc, kẹp tóc hình hoa cúc mẹ tặng được đặt ngay ngắn trên khay cạnh ghế.
+Vy (cười): Kẹp này mẹ tặng em hồi mới ra trường, em đeo mỗi lần có việc quan trọng.
+Tùng (nghiêm): Vậy hôm nay mình cứ tỉa đuôi như cũ, không ai ép em đổi kiểu.
+Vy (lo): Nhưng sao gương biết mai em có việc quan trọng để đổi tóc?
+Tùng (ngơ): Anh cũng chưa rõ, để anh kiểm tra lại phần cài đặt đã.
+
+CẢNH: tiệm cắt tóc cài đặt gương ảnh tự tải
+CÓ: Tùng (nghiêm); Vy (ngơ)
+KỂ: Tùng mở phần cài đặt, gương chỉ dùng ảnh khách tự tải lên và lịch hẹn khách tự ghi.
+Tùng (nghiêm): Đây nè Vy, gương lấy ảnh trong mục kiểu muốn thử của em.
+Vy (ngơ): Kiểu muốn thử nào, em không nhớ mình có lưu ảnh đó.
+CẦM: Vy | điện thoại | KIỂU MUỐN THỬ
+KỂ: Vy mở điện thoại, ảnh mẫu tóc ngắn ngang vai hiện lên, ngày lưu cách đây hai năm.
+Vy (ngơ): Đúng ảnh này, hồi đó em định cắt rồi lại thôi vì sợ.
+Tùng (cười): Gương không đoán tương lai, nó chỉ nhắc điều em từng muốn.
+Vy (lo): Tóc nâu sáng thì em chưa dám, mai em phỏng vấn nữa anh.
+Tùng (cười): Mình giữ màu đen, cắt ngang vai cho gọn, vẫn là em thôi.
+Vy (ngơ): Cắt ngang vai thì kẹp hoa cúc của mẹ còn đeo được không anh?
+Tùng (cười): Được chứ, kẹp một bên tóc là nổi hẳn, mai em cứ đeo.
+KỂ: Vy nhìn ảnh mẫu trên điện thoại, rồi nhìn mái tóc dài buộc chặt của mình trong gương thật.
+Vy (nghiêm): Hai năm rồi em cứ hẹn để mai, hôm nay em thử một lần.
+Tùng (cười): Anh cắt từng lớp chậm thôi, em muốn dừng lúc nào cứ nói.
+CẤT: Vy | điện thoại
+
+CẢNH: tiệm cắt tóc đang cắt ngang vai
+CÓ: Vy (lo); Tùng (nghiêm)
+KỂ: Tùng choàng khăn cho Vy, chải tóc suôn xuống, kẹp hoa cúc vẫn nằm trên khay cạnh ghế.
+Tùng (nghiêm): Anh cắt ngang vai, giữ màu đen như mình vừa bàn nhé.
+Vy (lo): Anh cắt chậm thôi, em nghe tiếng kéo là hồi hộp.
+CẦM: Tùng | kéo cắt tóc | TÓC NGANG VAI
+KỂ: Tiếng kéo lách cách, từng lọn tóc dài rơi xuống khăn rồi xuống sàn tiệm.
+CẤT: Tùng | kéo cắt tóc
+
+VAI: Vy = cô gái trẻ tóc ngang vai
+CẢNH: tiệm cắt tóc gương ngày mai tóc đen
+CÓ: Vy (ngơ); Tùng (cười)
+Vy (ngơ): Nhẹ đầu hẳn anh ơi, cổ em thoáng hơn nhiều rồi.
+Tùng (cười): Xong rồi, em lắc nhẹ đầu xem tóc có vào nếp không.
+KỂ: Vy lắc nhẹ đầu, tóc ngang vai đung đưa, gương thông minh sáng lên lần nữa.
+Vy (ngơ): Gương lại hiện chữ ngày mai, nhưng lần này là tóc đen ngang vai.
+Tùng (cười): Vì em vừa chọn kiểu đó hôm nay, gương cập nhật theo lựa chọn mới.
+Vy (cười): Hóa ra ngày mai trong gương là việc mình dám làm hôm nay.
+Tùng (nghiêm): Mai phỏng vấn em cứ trả lời như lúc nãy, rõ ràng và bình tĩnh.
+KỂ: Vy cầm kẹp hoa cúc trên khay, kẹp thử một bên tóc, soi mình trong gương thật.
+CẦM: Vy | kẹp tóc hoa cúc | HOA CÚC
+Vy (cười): Kẹp hoa cúc vẫn hợp, mai em đeo kẹp này đi phỏng vấn.
+CẤT: Vy | kẹp tóc hoa cúc
+
+VAI: Vy = cô gái trẻ tóc ngang vai kẹp hoa cúc
+CẢNH: tiệm cắt tóc gương hôm nay
+CÓ: Vy (cười); Tùng (cười); Cô Đào (cười)
+KỂ: Sáng hôm sau Vy ghé tiệm chỉnh tóc, tóc đen ngang vai, kẹp hoa cúc đeo một bên.
+Vy (cười): Anh Tùng xem giúp em, tóc hôm nay có vào nếp không?
+Tùng (cười): Vào nếp đẹp, kẹp hoa cúc nhìn là nhận ra Vy liền.
+KỂ: Cô Đào, mẹ của Vy, bước vào tiệm, tay cầm hộp xôi còn ấm.
+CẦM: Cô Đào | hộp xôi | CHÚC MAY MẮN
+Cô Đào (cười): Mẹ mang xôi cho con ăn sáng, phỏng vấn xong mới được đói.
+Vy (ngơ): Mẹ thấy tóc con cắt ngắn vậy có lạ không mẹ?
+Cô Đào (cười): Lạ gì, hồi trẻ mẹ cũng tóc ngang vai, cũng kẹp hoa như con.
+Tùng (ngơ): Gương sáng lên rồi, lần này nó ghi chữ hôm nay kìa Vy.
+KỂ: Trên gương, hình Vy tóc đen ngang vai đeo kẹp hoa cúc hiện đúng như ngoài thật.
+Vy (cười): Hôm nay em không trốn sau mái tóc dài nữa, em sẵn sàng rồi.
+Cô Đào (nghiêm): Con cứ là mình, mẹ ở nhà chờ tin tốt của con.
+Vy (cười): Con đi đây, chiều con ghé tiệm báo kết quả cho anh và mẹ.
+CẤT: Cô Đào | hộp xôi
+
+CẢNH: tiệm cắt tóc buổi chiều gương thường
+CÓ: Vy (cười); Tùng (cười); Cô Đào (cười)
+KỂ: Chiều cùng ngày Vy quay lại tiệm, vẫn đeo kẹp hoa cúc, mẹ Vy cũng vừa ghé tiệm chờ tin.
+Vy (cười): Em được nhận vào làm rồi, tuần sau em bắt đầu thử việc.
+Tùng (cười): Chúc mừng Vy, phỏng vấn hôm nay em trả lời tốt lắm hả?
+Vy (nghiêm): Họ hỏi về dự án của em, em bình tĩnh trả lời từng ý một.
+Cô Đào (cười): Mẹ biết con làm được, tóc mới chỉ giúp con tự tin hơn thôi.
+Tùng (ngơ): Gương bản thử còn một tuần nữa, em có muốn xem kiểu tuần sau không?
+Vy (cười): Không cần đâu anh, kiểu tiếp theo em tự chọn khi em sẵn sàng.
+KỂ: Tùng tắt chế độ dự đoán, chiếc gương trở lại là gương thường trong tiệm nhỏ.
+Vy (cười): Bạn có kiểu tóc nào lưu hai năm rồi chưa dám thử không, kể mình nghe nhé!
+Tùng (cười): Nhớ đăng ký kênh để xem câu chuyện ấm áp tiếp theo của tụi mình nhé!
+KẾT: Ngày mai trong gương | Là việc mình dám làm hôm nay
