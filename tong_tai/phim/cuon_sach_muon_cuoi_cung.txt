@@ -1,0 +1,104 @@
+TÊN: Cuốn Sách Mượn Cuối Cùng
+NHẠC: tram_lang
+VAI: Trâm = thủ thư trẻ thư viện xóm; Khôi = học sinh hay đọc sách ở thư viện; Na = học sinh mượn sách cuối cùng
+# Trinh thám/bí ẩn đời thường ấm áp (khác phim 3 đồng hồ vàng quán cà phê, phim 12 xe đạp sân trường, phim 21 hai vali bến xe, phim 23 hộp cơm văn phòng, phim 25 quán chè đậu đỏ, phim 26 gương hiện kiểu tóc ngày mai, phim 27 bình nước lọc chung xóm trọ: cuốn sách thư viện xóm mất tích khi kiểm kê, manh mối thẻ mượn dấu mờ + dấu trang lá bàng + bìa sách ướt hôm mưa gieo trước, lời giải sách được để riêng vào thùng chờ sửa bìa rồi bị quên ghi sổ, không ma quỷ). Nhân vật gốc hư cấu, câu chuyện hư cấu hoàn toàn. Dọc 9:16, nhạc tram_lang. Cảnh 2, 3, 4, 5 tách khối dựng theo trạng thái dấu trang trên xe đẩy/thùng chờ sửa bìa/sách lên kệ và xô hứng nước/sách trên quầy để đồ không tự xuất hiện hay biến mất, vẫn là 5 cảnh truyện.
+
+CẢNH: thư viện xóm nhỏ chiều kiểm kê thiếu sách
+CÓ: Trâm (lo); Khôi (nghiêm); Na (lo)
+KỂ: Chiều thứ bảy, thư viện xóm nhỏ kiểm kê sách trước ngày sửa mái dột, thùng sách chờ sửa bìa để dưới quầy, xô hứng nước còn đặt ở góc phòng.
+Trâm (lo): Khôi ơi, kệ truyện thiếu đúng một cuốn, cuốn Ngôi Sao Trên Mái Nhà.
+Khôi (ngơ): Cuốn đó tuần nào cũng có người mượn, sao lại thiếu được chị?
+Trâm (lo): Thẻ mượn ghi người mượn cuối là Na, mà dấu trả sách mờ quá.
+CẦM: Trâm | thẻ mượn sách | NGÔI SAO TRÊN MÁI NHÀ
+Khôi (nghiêm): Na nói bạn ấy đã trả hôm mưa lớn, em tin bạn ấy.
+Trâm (lo): Chị cũng không muốn nghi Na, nhưng kiểm kê thiếu sách thì thư viện khó mở lại.
+KỂ: Na bước vào thư viện, tay ôm cuốn sổ tay, mắt đỏ hoe vì nghe bạn bè bàn tán.
+Na (lo): Chị Trâm ơi, em trả sách rồi, em không giữ cuốn đó đâu.
+Trâm (nghiêm): Na bình tĩnh, kể lại hôm em trả sách cho chị nghe nào.
+Na (lo): Hôm mưa em chạy vào, bìa sách ướt một góc nên em áy náy lắm.
+Khôi (nghiêm): Bìa ướt một góc, chi tiết này quan trọng đó chị.
+Trâm (lo): Hôm đó đông người trú mưa, chị nhận sách trả liên tục nên không nhớ rõ.
+Na (lo): Em còn kẹp dấu trang lá bàng trong sách, dấu trang em tự ép đó chị.
+CẤT: Trâm | thẻ mượn sách
+
+CẢNH: thư viện xóm nhỏ chiều xe đẩy sách trả dấu trang lá bàng
+CÓ: Trâm (nghiêm); Khôi (nghiêm); Na (lo)
+KỂ: Trâm mở hộp thẻ mượn, Khôi và Na kiểm tra xe đẩy sách trả còn để cạnh quầy từ hôm mưa.
+Khôi (nghiêm): Nếu Na trả sách hôm mưa, dấu trang lá bàng phải còn quanh đây.
+Na (lo): Dấu trang màu xanh, mặt sau em vẽ ngôi sao nhỏ.
+Trâm (nghiêm): Xe đẩy này chị chưa kịp xếp hết vì hôm sau thư viện đóng sửa điện.
+KỂ: Khôi lật từng cuốn trên xe đẩy, Na đứng cạnh giữ hộp thẻ, không ai chạm vào kệ truyện.
+Khôi (cười): Đây rồi, dấu trang lá bàng kẹp trong cuốn Atlas Cho Em.
+CẦM: Khôi | dấu trang lá bàng | LÁ BÀNG
+
+CẢNH: thư viện xóm nhỏ chiều xe đẩy sách trả atlas cho em
+CÓ: Trâm (ngơ); Khôi (cười); Na (cười)
+Na (cười): Đúng dấu trang của em, mặt sau có ngôi sao em vẽ.
+Trâm (ngơ): Vậy sách của Na đã vào xe đẩy sách trả hôm mưa thật.
+Khôi (nghiêm): Dấu trang rơi sang cuốn bên cạnh khi chị xếp vội.
+Trâm (lo): Nhưng cuốn Ngôi Sao Trên Mái Nhà không còn trên xe đẩy nữa.
+Na (lo): Em nhớ bìa sách ướt, chị còn lấy khăn giấy thấm giúp em.
+Trâm (ngơ): Khăn giấy thấm bìa ướt... chị nhớ ra một việc rồi.
+
+CẢNH: thư viện xóm nhỏ chiều thùng chờ sửa bìa mở cuốn bìa xanh
+CÓ: Trâm (ngơ); Khôi (nghiêm); Na (lo)
+KỂ: Trâm cúi xuống dưới quầy, kéo thùng sách chờ sửa bìa ra giữa phòng, Khôi và Na đứng hai bên.
+Trâm (ngơ): Hôm mưa chị sợ sách ướt làm hỏng cả xe đẩy.
+Khôi (nghiêm): Nên chị để riêng cuốn bìa ướt vào thùng chờ sửa bìa phải không?
+Trâm (lo): Đúng vậy, chị định phơi khô rồi ghi vào sổ, mà đông người quá nên quên.
+Na (lo): Vậy cuốn sách em trả có thể đang trong thùng này.
+KỂ: Trâm mở nắp thùng, từng cuốn sách cũ được xếp ngay ngắn, mùi giấy khô thoang thoảng.
+Khôi (cười): Cuốn bìa xanh kia kìa chị, góc bìa còn vết nước khô.
+CẦM: Trâm | cuốn sách | NGÔI SAO TRÊN MÁI NHÀ
+
+CẢNH: thư viện xóm nhỏ chiều thùng chờ sửa bìa mở sách cũ
+CÓ: Trâm (cười); Khôi (cười); Na (cười)
+Trâm (cười): Đúng cuốn Ngôi Sao Trên Mái Nhà rồi, sách đã khô hẳn.
+Na (cười): Em trả sách thật mà, may quá chị tìm thấy rồi.
+Trâm (nghiêm): Chị xin lỗi Na, lỗi là chị quên ghi dấu trả rõ ràng.
+Khôi (ngơ): Thẻ mượn dấu mờ cũng vì hôm mưa tay chị ướt phải không chị?
+Trâm (cười): Ừ, mực nhòe nên kiểm kê mới tưởng sách chưa được trả.
+CẤT: Trâm | cuốn sách
+
+CẢNH: thư viện xóm nhỏ sáng sửa bìa sách sổ trả sách
+CÓ: Trâm (cười); Khôi (cười); Na (cười)
+KỂ: Sáng hôm sau, ba chị em sửa góc bìa sách, Trâm ghi lại thẻ mượn bằng bút mực rõ nét.
+Trâm (nghiêm): Na ký tên vào sổ trả sách giúp chị, ghi rõ ngày trả hôm mưa.
+Na (lo): Em ký xong rồi, vậy em còn được mượn sách nữa không chị?
+Trâm (cười): Được chứ, thẻ của em sạch, lỗi ghi chép là của chị.
+Khôi (cười): Em dán thêm miếng bảo vệ góc bìa, cuốn này còn được mượn dài dài.
+TRAO: Khôi -> Na | dấu trang lá bàng
+KỂ: Khôi đặt cuốn sách lên kệ truyện, Na bỏ dấu trang lá bàng vào hộp dấu trang chung cạnh quầy.
+CẤT: Na | dấu trang lá bàng
+
+CẢNH: thư viện xóm nhỏ sáng kệ truyện đủ sách hộp dấu trang
+CÓ: Trâm (nghiêm); Khôi (cười); Na (cười)
+Trâm (nghiêm): Từ nay sách bìa ướt chị sẽ ghi sổ ngay, không để quên nữa.
+Na (cười): Em tặng dấu trang cho thư viện, ai mượn sách cũng dùng được.
+Khôi (cười): Kiểm kê đủ sách rồi, thư viện sửa mái xong là mở lại được.
+Trâm (cười): Đủ một trăm phần trăm, không thiếu cuốn nào nữa.
+
+CẢNH: thư viện xóm nhỏ sáng nắng lên cất xô hứng nước
+CÓ: Trâm (cười); Khôi (cười); Na (cười)
+KỂ: Ngoài sân nắng lên, xô hứng nước được cất đi, mái thư viện bắt đầu được thợ kiểm tra.
+Na (cười): Cuối tuần em mượn cuốn Ngôi Sao Trên Mái Nhà đọc cho bà nghe nhé chị.
+Trâm (cười): Chị giữ cuốn đó cho em tới cuối tuần, hứa luôn.
+
+CẢNH: thư viện xóm nhỏ mở lại mái mới sách trên quầy
+CÓ: Trâm (cười); Na (cười); Khôi (cười)
+KỂ: Một tuần sau, thư viện xóm mở lại với mái mới, góc đọc sách sáng và khô ráo.
+Trâm (cười): Na ơi, cuốn Ngôi Sao Trên Mái Nhà chị giữ cho em đây.
+CẦM: Trâm | cuốn sách | NGÔI SAO TRÊN MÁI NHÀ
+
+CẢNH: thư viện xóm nhỏ mở lại mái mới góc đọc sách
+CÓ: Trâm (cười); Na (cười); Khôi (cười)
+Na (cười): Em cảm ơn chị, tối nay em đọc cho bà nghe chương đầu.
+TRAO: Trâm -> Na | cuốn sách
+Khôi (cười): Dấu trang lá bàng của Na đang được bạn nhỏ kia dùng kìa.
+Trâm (cười): Nhờ dấu trang đó mà chị em mình tìm ra sách bị xếp nhầm chỗ.
+Na (cười): Em vui nhất là không ai còn nghĩ em giữ sách của thư viện.
+Khôi (nghiêm): Bài học là trả sách xong nhớ nhìn dấu trả cho rõ nhé mọi người.
+Trâm (cười): Thư viện nhỏ nhưng sách nào cũng có nhà, người mượn nào cũng được tin.
+Khôi (cười): Bạn đã từng làm mất dấu trang trong cuốn sách yêu thích chưa, kể bọn mình nghe nhé!
+Na (cười): Nhớ đăng ký kênh để xem câu chuyện bí ẩn ấm áp tiếp theo nhé!
+KẾT: Sách nào cũng có nhà | Người mượn nào cũng được tin
