@@ -194,6 +194,11 @@ const KHO = [
     ['me_pho_co', 'Mẹ ở phố cổ đêm rằm', { nu: 1, da: '#fbe9d6', ao: '#c65b6b', quan: '#3a3340', toc: 'bui', mau: '#3b2a24', do: 'hoa', giay: '#7a4a2a' }, 'cuoi'],
     ['cu_gia_cuoi_ngo', 'Cụ già hàng xóm cuối ngõ phố cổ', { da: '#f6dfc6', ao: '#6b7a5a', quan: '#4a4338', toc: 'hoi', mau: '#e9e5dd', do: 'nut', ria: '#e9e5dd', gay: 1, giay: '#5a3a22' }, 'cuoi'],
   ]],
+  ['KINH DỊ · PHÒNG GIẶT 24 GIỜ', [
+    ['sinh_vien_chung_cu_giat_dem', 'Sinh viên chung cư giặt đồ rạng sáng', { ao: '#3f6f8f', quan: '#33414f', toc: 'roi', mau: '#211a18', do: 'hoodie', giay: '#f4f4f0' }, 'cuoi'],
+    ['bao_ve_chung_cu_ca_dem', 'Bảo vệ chung cư ca đêm', { da: '#f6dfc6', ao: '#2f5a8c', quan: '#26365a', toc: 'mu', mau: '#8d8780', do: 'nut', ria: '#8d8780', bung: 1.08, giay: '#17171c' }, 'cuoi'],
+    ['chu_phong_giat', 'Chủ phòng giặt tự phục vụ 24 giờ', { nu: 1, da: '#fbe9d6', ao: '#c65b6b', quan: '#33414f', toc: 'bui', mau: '#2b2226', do: 'tapde', td: '#175c5a', giay: '#2b2b2b' }, 'cuoi'],
+  ]],
   ['CỔ TRANG · XUYÊN KHÔNG', [
     ['hoang_de', 'Hoàng đế', { ao: '#e8b42e', vay: '#e8b42e', vien: '#a8201e', toc: 'vua', do: 'bao', theu: '#a8201e', ria: '#1d1816', rau2: 1 }, 'lanh'],
     ['hoang_hau', 'Hoàng hậu', { nu: 1, son: '#b3162a', ao: '#b01f2e', vay: '#b01f2e', vien: '#e8b42e', toc: 'phuong', do: 'bao', theu: '#e8b42e' }, 'vua'],
