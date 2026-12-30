@@ -184,6 +184,11 @@ const KHO = [
     ['thanh_nien_phong_doi_dien', 'Thanh niên đi làm ở phòng đối diện', { ao: '#2f7a5c', quan: '#3a3f4a', toc: 'cua', mau: '#2a2320', do: 'nut', giay: '#2b2b2b' }, 'cuoi'],
     ['bac_bao_ve_ca_dem_xom_tro', 'Bác bảo vệ ca đêm xóm trọ', { da: '#f6dfc6', ao: '#2f5a8c', quan: '#26365a', toc: 'mu', mau: '#8d8780', do: 'nut', ria: '#8d8780', bung: 1.05, giay: '#17171c' }, 'cuoi'],
   ]],
+  ['TRINH THÁM · THƯ VIỆN XÓM', [
+    ['thu_thu_tre_xom', 'Thủ thư trẻ thư viện xóm', { nu: 1, ao: '#2f8f7a', quan: '#33414f', toc: 'duoi', mau: '#2b2226', do: 'nut', kinh: 1, giay: '#f4f4f0' }, 'cuoi'],
+    ['hoc_sinh_doc_sach', 'Học sinh hay đọc sách ở thư viện', { ao: '#2f62b0', quan: '#3a3f4a', toc: 'cua', mau: '#2a2320', do: 'nut', balo: '#e07b39', giay: '#f4f4f0' }, 'cuoi'],
+    ['hoc_sinh_muon_sach', 'Học sinh mượn sách cuối cùng', { nu: 1, ao: '#e0607a', quan: '#4f6fa3', toc: 'duoi', mau: '#33241e', do: 'nut', balo: '#f2c14e', giay: '#ffffff' }, 'cuoi'],
+  ]],
   ['CỔ TRANG · XUYÊN KHÔNG', [
     ['hoang_de', 'Hoàng đế', { ao: '#e8b42e', vay: '#e8b42e', vien: '#a8201e', toc: 'vua', do: 'bao', theu: '#a8201e', ria: '#1d1816', rau2: 1 }, 'lanh'],
     ['hoang_hau', 'Hoàng hậu', { nu: 1, son: '#b3162a', ao: '#b01f2e', vay: '#b01f2e', vien: '#e8b42e', toc: 'phuong', do: 'bao', theu: '#e8b42e' }, 'vua'],
