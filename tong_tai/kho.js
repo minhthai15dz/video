@@ -223,6 +223,12 @@ const KHO = [
     ['chu_tiem_sua_xe_dau_hem', 'Chủ tiệm sửa xe đầu hẻm', { da: '#f6dfc6', ao: '#5a6b4a', quan: '#3a3340', toc: 'hoi', mau: '#a9a59d', do: 'nut', ria: '#a9a59d', bung: 1.12, giay: '#5a4632' }, 'cuoi'],
     ['nguoi_ban_xoi_bap_dau_cho', 'Người bán xôi bắp đầu chợ', { nu: 1, ao: '#c65b3a', quan: '#4a3a5e', toc: 'bui', mau: '#3b2a24', do: 'tapde', td: '#fff3d6', giay: '#7a4a2a' }, 'cuoi'],
   ]],
+  ['KỲ ẢO · LÒ BÁNH MÌ', [
+    ['tho_lam_banh_mi_tre', 'Thợ làm bánh mì trẻ ở lò bánh đầu phố', { nu: 1, ao: '#f3e2c2', quan: '#7a4a2a', toc: 'bui', mau: '#3b2a24', do: 'tapde', td: '#c65b3a', giay: '#5a3d1e' }, 'cuoi'],
+    ['anh_giao_bot_mi', 'Anh giao bột mì mỗi sáng', { ao: '#2f8f7a', quan: '#3a3f4a', toc: 'mu', mau: '#c65b3a', do: 'nut', bung: 1.05, giay: '#17171c' }, 'cuoi'],
+    ['chu_lo_banh_mi', 'Chủ lò bánh mì đầu phố', { da: '#f6dfc6', ao: '#8a6a3a', quan: '#4a3a2a', toc: 'hoi', mau: '#c9c2b8', do: 'tapde', td: '#fff3d6', ria: '#c9c2b8', bung: 1.12, giay: '#5a4632' }, 'cuoi'],
+    ['rong_nho_giu_lua', 'Rồng nhỏ giữ lửa trong ống khói', { da: '#ffb27a', ao: '#e07b39', quan: '#e07b39', toc: 'sung_rong', do: 'nut', rong: 1, be: .75, giay: '#e07b39' }, 'cuoi'],
+  ]],
   ['CỔ TRANG · XUYÊN KHÔNG', [
     ['hoang_de', 'Hoàng đế', { ao: '#e8b42e', vay: '#e8b42e', vien: '#a8201e', toc: 'vua', do: 'bao', theu: '#a8201e', ria: '#1d1816', rau2: 1 }, 'lanh'],
     ['hoang_hau', 'Hoàng hậu', { nu: 1, son: '#b3162a', ao: '#b01f2e', vay: '#b01f2e', vien: '#e8b42e', toc: 'phuong', do: 'bao', theu: '#e8b42e' }, 'vua'],
@@ -322,7 +328,7 @@ nguoi = function (g, ten, p) {
 };
 // Rồng con: thân uốn sóng, cánh, sừng, đuôi, vuốt — không ép tay chân người. Gốc ở mặt đất, cao ~470.
 function veRong(g, c, p) {
-  const t = p.t || 0, s = (p.s || 1) * 1.02, m = p.m || 0, e = p.e || 'cuoi';
+  const t = p.t || 0, s = (p.s || 1) * 1.02 * (c.be || 1), m = p.m || 0, e = p.e || 'cuoi';
   g.save(); g.translate(p.x, p.y);
   if (!p.bay) { g.globalAlpha = .28; elip(g, 0, 4, 110 * s, 15 * s, '#000'); g.globalAlpha = 1; }
   g.scale(s * (p.lat ? -1 : 1), s);
@@ -353,7 +359,7 @@ function veRong(g, c, p) {
   // đầu
   g.save(); g.translate(104, -356 + nhip); g.rotate((p.dau || 0) + Math.sin(t * 1.8) * .03);
   for (const sd of [-1, 1]) { duong(g, `M${sd * 34 - 8} -66C${sd * 58} -118 ${sd * 44} -150 ${sd * 20} -172C${sd * 52} -132 ${sd * 70} -104 ${sd * 66} -62Z`, '#f2c14e', 7); elip(g, sd * 78, -18, 20, 30, '#57b8a6', 7, sd * .5); }
-  duong(g, 'M-72 -34C-78 -96 -34 -128 22 -124C78 -120 112 -84 106 -30C102 8 128 26 118 54C104 92 40 104 -8 88C-58 72 -68 18 -72 -34Z', '#7fd8c8', 9);
+  duong(g, 'M-72 -34C-78 -96 -34 -128 22 -124C78 -120 112 -84 106 -30C102 8 128 26 118 54C104 92 40 104 -8 88C-58 72 -68 18 -72 -34Z', c.da || '#7fd8c8', 9);
   duong(g, 'M28 34C62 22 112 30 118 54C104 92 40 104 -8 88C6 62 12 46 28 34Z', '#eafaf3', 6);
   elip(g, 88, 22, 10, 7, '#2f9e8f', 4); elip(g, 62, 16, 8, 6, '#2f9e8f', 4);
   // mắt theo cảm xúc
