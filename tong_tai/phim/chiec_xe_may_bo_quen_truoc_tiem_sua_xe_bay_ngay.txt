@@ -1,0 +1,95 @@
+TÊN: Chiếc Xe Máy Bỏ Quên Trước Tiệm Sửa Xe Bảy Ngày
+NHẠC: tuoi_sang
+VAI: Vy = cô thợ sửa xe trẻ ở tiệm đầu hẻm; Khoa = anh giao hàng hay ghé tiệm bơm xe; Chú Sáu = chủ tiệm sửa xe đầu hẻm; Cô Lệ = người bán xôi bắp đầu chợ
+# Trinh thám nhẹ + hài đời thường tiệm sửa xe/chợ sáng (khác phim 25 thanh mai quán chè, phim 26 AI gương kiểu tóc, phim 27 đời thường bình nước xóm trọ, phim 28 trinh thám cuốn sách thư viện, phim 29 kỳ ảo đèn lồng giấy, phim 30 kinh dị hư cấu máy giặt số 4, phim 31 thi cử/học đường hộp bút chì màu, phim 32 AI nhẹ thang máy nhớ tầng, phim 33 kỳ ảo nhẹ thuyền giấy trên kênh: một chiếc xe máy cũ dựng trước tiệm sửa xe đúng bảy ngày không ai tới lấy, chỉ có tờ giấy kẹp dưới yên ghi chú sửa giúp cháu, chiều cháu lấy; manh mối mũ bảo hiểm vàng + móc khóa hình bắp ngô + vệt lá chuối trong giỏ sau xe + sạp xôi bắp đầu chợ đóng cửa đúng bảy ngày gieo trước, lời giải là cô Lệ bán xôi bắp về quê gấp chăm mẹ ngã, điện thoại để trong cốp xe nên không gọi về được, kết cô quay lại nhận xe và mang xôi bắp nóng cảm ơn, không ai xấu). Nhân vật gốc hư cấu, câu chuyện hư cấu hoàn toàn. Dọc 9:16, nhạc tuoi_sang.
+
+CẢNH: tiệm sửa xe đầu hẻm buổi sáng xe bỏ quên bảy ngày
+CÓ: Vy (ngơ); Khoa (cười)
+KỂ: Bảy ngày trước, một chiếc xe máy cũ được dựng trước tiệm sửa xe đầu hẻm, chìa khóa còn cắm sẵn, tờ giấy kẹp dưới yên ghi chú sửa giúp cháu, chiều cháu lấy, mũ bảo hiểm màu vàng treo trên gương, móc khóa là hình bắp ngô nhỏ, vậy mà bảy chiều liền không ai tới lấy xe.
+CẦM: Vy | tờ giấy nhắn | SỬA GIÚP
+Vy (ngơ): Anh Khoa ơi, chiếc xe này dựng trước tiệm đúng bảy ngày rồi.
+Khoa (cười): Bảy ngày mà chủ xe chưa quay lại lấy lần nào à em?
+Vy (ngơ): Giấy kẹp dưới yên chỉ ghi: chú sửa giúp cháu, chiều cháu lấy.
+Khoa (ngơ): Chiều nào cũng không thấy ai tới, lạ thật đấy em.
+Vy (nghiêm): Chìa khóa còn cắm sẵn, móc khóa lại là hình bắp ngô nhỏ.
+Khoa (ngơ): Mũ bảo hiểm màu vàng treo trên gương này, anh thấy quen quen.
+Vy (nghiêm): Giỏ nhựa sau xe còn dính vệt lá chuối khô nữa anh.
+Khoa (nghiêm): Lá chuối, bắp ngô, mũ vàng, giống đồ của người bán xôi.
+Vy (ngơ): Sạp xôi bắp đầu chợ mấy hôm nay có mở không anh?
+Khoa (nghiêm): Anh giao nếp qua đó, sạp đóng cửa đúng bảy ngày rồi.
+Vy (nghiêm): Vậy chủ chiếc xe này có thể là cô bán xôi bắp đầu chợ.
+
+CẤT: Vy | tờ giấy nhắn
+
+CẢNH: trong tiệm sửa xe sửa xong hôm đầu không mở cốp
+CÓ: Vy (nghiêm); Chú Sáu (nghiêm)
+KỂ: Chú Sáu kể sáng bảy ngày trước mở cửa tiệm đã thấy chiếc xe dựng sẵn trước cửa, xích xe bị tuột, chú sửa xong ngay hôm đó, tối nào cũng dắt xe vào trong tiệm tránh mưa, còn cốp xe thì chú không tự ý mở.
+CẦM: Chú Sáu | cờ lê | SỬA XE
+Chú Sáu (nghiêm): Sáng hôm đó chú mở cửa, xe đã dựng sẵn trước tiệm rồi.
+Vy (ngơ): Giấy ghi gọi chú là chú, chắc chủ xe quen tiệm mình.
+Chú Sáu (nghiêm): Xe tuột xích vì chở hàng nặng, chú sửa xong từ hôm đầu.
+Vy (ngơ): Vậy mà bảy chiều rồi không ai tới lấy xe hết chú.
+Chú Sáu (nghiêm): Tối nào chú cũng dắt xe vào trong, sợ mưa làm hỏng thêm.
+Vy (ngơ): Cốp xe mình có nên mở ra xem giấy tờ bên trong không chú?
+Chú Sáu (nghiêm): Không cháu, đồ của người ta, mình giữ hộ chứ không tự ý mở.
+Vy (nghiêm): Anh Khoa nói sạp xôi bắp đầu chợ đóng đúng bảy ngày.
+Chú Sáu (ngơ): Mũ vàng với móc khóa bắp ngô, đúng là cô Lệ bán xôi.
+Vy (lo): Cô Lệ có chuyện gì mà bỏ cả xe lẫn sạp vậy chú?
+Chú Sáu (nghiêm): Cháu ra chợ hỏi thăm xem, chú ở tiệm trông xe cho.
+
+CẤT: Chú Sáu | cờ lê
+
+CẢNH: chợ sáng trước sạp xôi đóng cửa nghỉ ít hôm
+CÓ: Vy (lo); Khoa (nghiêm)
+KỂ: Sạp xôi bắp đầu chợ đóng cửa, tấm bảng nhỏ treo trước sạp ghi nghỉ ít hôm, Vy và Khoa hỏi các sạp bên cạnh mới biết trưa bảy ngày trước có người báo tin mẹ cô Lệ ở quê bị ngã, cô bắt xe về quê ngay trong ngày hôm đó.
+CẦM: Khoa | sổ giao hàng | GIAO NẾP
+Vy (lo): Sạp xôi bắp đóng thật rồi, bảng ghi nghỉ ít hôm anh ạ.
+Khoa (nghiêm): Anh giao nếp cho cô Lệ mỗi tuần, chưa thấy cô nghỉ lâu vậy.
+Vy (ngơ): Mũ vàng cô hay đội bán xôi, đúng chiếc treo trên xe không anh?
+Khoa (nghiêm): Đúng rồi em, sáng nào cô cũng đội mũ vàng ra chợ sớm.
+Vy (lo): Sạp bên cạnh nói trưa hôm đó cô nhận tin mẹ ở quê bị ngã.
+Khoa (lo): Cô bắt xe về quê ngay, chắc vội quá không kịp ghé tiệm.
+Vy (ngơ): Điện thoại của cô sao không gọi về báo một tiếng vậy anh?
+Khoa (nghiêm): Trong sổ giao hàng anh có số của cô, để anh gọi thử xem.
+Vy (lo): Anh gọi đi, em lo cô gặp chuyện gì trên đường về quê.
+Khoa (lo): Thuê bao không liên lạc được, điện thoại tắt nguồn rồi em.
+Vy (nghiêm): Về báo chú Sáu giữ xe thêm, cô quay lại sẽ cần xe đi chợ.
+
+CẤT: Khoa | sổ giao hàng
+
+CẢNH: trước tiệm sửa xe chiều mưa giấy giữ hộ xe
+CÓ: Vy (lo); Khoa (nghiêm); Chú Sáu (nghiêm)
+KỂ: Chiều hôm đó mưa lớn kéo tới, chú Sáu dắt chiếc xe của cô Lệ vào sâu trong tiệm, Vy viết tờ giấy mới dán trước cửa tiệm báo xe đã sửa xong và đang được giữ hộ, phòng khi cô Lệ quay lại lúc tiệm đã đóng cửa.
+CẦM: Vy | tờ giấy nhắn | GIỮ HỘ XE
+Chú Sáu (nghiêm): Mưa lớn sắp tới rồi, dắt xe của cô Lệ vào trong đi cháu.
+Vy (lo): Xe sửa xong bảy ngày, chỉ chờ cô quay lại lấy thôi chú.
+Khoa (nghiêm): Anh gọi lại số cô Lệ rồi, vẫn không liên lạc được em ạ.
+Vy (lo): Điện thoại tắt nguồn, không biết cô để máy ở đâu nữa.
+Chú Sáu (nghiêm): Người về quê chăm mẹ ốm, mình giữ xe hộ thêm ít hôm.
+Khoa (nghiêm): Sạp xôi đóng lâu vậy, khách quen ở chợ cũng hỏi thăm cô.
+Vy (nghiêm): Em dán giấy trước tiệm: xe đã sửa xong, chú Sáu giữ hộ.
+Chú Sáu (cười): Cô về thấy giấy là yên tâm, không tưởng xe bị mất nữa.
+Khoa (cười): Mai anh ghé chợ sớm, có tin của cô Lệ anh báo ngay.
+Vy (lo): Mong mẹ cô mau khỏe để cô sớm quay lại bán xôi.
+Chú Sáu (nghiêm): Giữ xe cho người ta cũng là giữ cái nghề của họ cháu ạ.
+
+CẤT: Vy | tờ giấy nhắn
+
+CẢNH: trước tiệm sửa xe sáng hôm sau cô lệ nhận xe
+CÓ: Vy (cười); Chú Sáu (cười); Cô Lệ (cười)
+KỂ: Sáng ngày thứ tám, cô Lệ quay lại tiệm với giỏ xôi bắp còn nóng trên tay, mẹ cô ở quê đã ổn, cô nhìn chiếc xe sạch sẽ dựng trong tiệm, mũ vàng vẫn treo trên gương, mà rưng rưng cảm ơn.
+CẦM: Cô Lệ | giỏ xôi bắp | XÔI BẮP
+Cô Lệ (lo): Chú Sáu ơi, cháu quay lại rồi, xe của cháu còn đây không chú?
+Chú Sáu (cười): Còn nguyên cháu ạ, sửa xong từ hôm đầu, chú giữ hộ trong tiệm.
+Vy (cười): Tụi cháu đoán là cô nhờ mũ vàng với móc khóa bắp ngô đó.
+Cô Lệ (lo): Sáng hôm đó xe tuột xích trước tiệm, cháu viết giấy rồi đi bộ ra chợ, trưa ấy hàng xóm báo mẹ cháu ngã, cháu bắt xe về quê gấp.
+Vy (ngơ): Điện thoại của cô sao tụi cháu gọi hoài không được vậy cô?
+Cô Lệ (nghiêm): Điện thoại cháu để trong cốp xe, chìa khóa cháu để lại cho chú sửa xe.
+Chú Sáu (nghiêm): Mẹ cháu ở quê giờ đã ổn chưa, cháu về có kịp không?
+Cô Lệ (cười): Mẹ cháu ổn rồi chú, cháu mang xôi bắp nóng cảm ơn chú với cháu Vy.
+Vy (cười): Xe sửa xong rồi, mũ vàng còn treo trên gương, cô đi chợ được rồi.
+Vy (cười): Bạn đã từng được ai giữ hộ một món đồ quý như vậy chưa?
+Cô Lệ (cười): Nhớ đăng ký kênh để xem câu chuyện ấm áp tiếp theo nhé!
+CẤT: Cô Lệ | giỏ xôi bắp
+
+KẾT: Xe bỏ quên bảy ngày trước tiệm sửa xe | Cô Lệ quay lại nhận xe, xôi bắp cảm ơn
