@@ -211,6 +211,12 @@ const KHO = [
     ['bao_ve_chung_cu_ca_sang', 'Bảo vệ chung cư ca sáng', { ao: '#2f5a8c', quan: '#26365a', toc: 'mu', mau: '#2a2320', do: 'nut', bung: 1.08, giay: '#17171c' }, 'cuoi'],
     ['ba_gia_vien_duong_lao', 'Bạn già viện dưỡng lão', { nu: 1, da: '#f6dfc6', ao: '#8c4f8f', vay: '#5a3a5e', toc: 'bui', mau: '#d8d3cb', do: 'hoa', kinh: 1, giay: '#5a4632' }, 'cuoi'],
   ]],
+  ['KỲ ẢO NHẸ · KÊNH QUÊ THUYỀN GIẤY', [
+    ['co_gai_ban_hoa_sen_ven_kenh', 'Cô gái bán hoa sen ven kênh', { nu: 1, ao: '#e08ab0', quan: '#3a5a4a', toc: 'duoi', mau: '#3b2a24', do: 'hoa', giay: '#7a4a2a' }, 'cuoi'],
+    ['thanh_nien_vot_rac_kenh', 'Thanh niên vớt rác trên kênh', { ao: '#2f6fbf', quan: '#33414f', toc: 'mu', mau: '#e07b39', do: 'nut', bung: 1.05, giay: '#17171c' }, 'cuoi'],
+    ['ba_cu_cuoi_kenh', 'Bà cụ sống cuối kênh', { nu: 1, da: '#fbe9d6', ao: '#7a4a6b', vay: '#4a3a5e', toc: 'bui', mau: '#d8d3cb', do: 'hoa', kinh: 1, gay: 1, giay: '#5a4632' }, 'cuoi'],
+    ['be_gai_dau_kenh', 'Bé gái sống đầu kênh', { nu: 1, be: .72, ao: '#7ec8e3', vay: '#f2c14e', toc: 'haibim', mau: '#2b2226', do: 'dam', xoe: 1, balo: '#2f8f7a', giay: '#c0392b' }, 'cuoi'],
+  ]],
   ['CỔ TRANG · XUYÊN KHÔNG', [
     ['hoang_de', 'Hoàng đế', { ao: '#e8b42e', vay: '#e8b42e', vien: '#a8201e', toc: 'vua', do: 'bao', theu: '#a8201e', ria: '#1d1816', rau2: 1 }, 'lanh'],
     ['hoang_hau', 'Hoàng hậu', { nu: 1, son: '#b3162a', ao: '#b01f2e', vay: '#b01f2e', vien: '#e8b42e', toc: 'phuong', do: 'bao', theu: '#e8b42e' }, 'vua'],
