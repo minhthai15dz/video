@@ -189,6 +189,11 @@ const KHO = [
     ['hoc_sinh_doc_sach', 'Học sinh hay đọc sách ở thư viện', { ao: '#2f62b0', quan: '#3a3f4a', toc: 'cua', mau: '#2a2320', do: 'nut', balo: '#e07b39', giay: '#f4f4f0' }, 'cuoi'],
     ['hoc_sinh_muon_sach', 'Học sinh mượn sách cuối cùng', { nu: 1, ao: '#e0607a', quan: '#4f6fa3', toc: 'duoi', mau: '#33241e', do: 'nut', balo: '#f2c14e', giay: '#ffffff' }, 'cuoi'],
   ]],
+  ['KỲ ẢO · ĐÈN LỒNG PHỐ CỔ', [
+    ['be_gai_pho_co', 'Bé gái phố cổ làm đèn lồng', { nu: 1, be: .74, ao: '#2f8f7a', vay: '#f2c14e', toc: 'haibim', mau: '#2b2226', do: 'dam', xoe: 1, tui_vai: '#c65b6b', giay: '#c0392b' }, 'cuoi'],
+    ['me_pho_co', 'Mẹ ở phố cổ đêm rằm', { nu: 1, da: '#fbe9d6', ao: '#c65b6b', quan: '#3a3340', toc: 'bui', mau: '#3b2a24', do: 'hoa', giay: '#7a4a2a' }, 'cuoi'],
+    ['cu_gia_cuoi_ngo', 'Cụ già hàng xóm cuối ngõ phố cổ', { da: '#f6dfc6', ao: '#6b7a5a', quan: '#4a4338', toc: 'hoi', mau: '#e9e5dd', do: 'nut', ria: '#e9e5dd', gay: 1, giay: '#5a3a22' }, 'cuoi'],
+  ]],
   ['CỔ TRANG · XUYÊN KHÔNG', [
     ['hoang_de', 'Hoàng đế', { ao: '#e8b42e', vay: '#e8b42e', vien: '#a8201e', toc: 'vua', do: 'bao', theu: '#a8201e', ria: '#1d1816', rau2: 1 }, 'lanh'],
     ['hoang_hau', 'Hoàng hậu', { nu: 1, son: '#b3162a', ao: '#b01f2e', vay: '#b01f2e', vien: '#e8b42e', toc: 'phuong', do: 'bao', theu: '#e8b42e' }, 'vua'],
@@ -278,6 +283,13 @@ nguoi = function (g, ten, p) {
   if (c.ma) { veBong(g, c, p); return; }
   if (c.drone) { veDrone(g, c, p); return; }
   _ng(g, ten, { ...p, s: (p.s || 1) * (c.be || c.to || 1) });
+  if (c.tui_vai) { const z = (p.s || 1) * (c.be || c.to || 1); g.save(); g.translate(p.x, p.y); g.scale(z * (p.lat ? -1 : 1), z);
+    duong(g, 'M44 -214L-72 -118', 0, 17); duong(g, 'M44 -214L-72 -118', 0, 9, c.tui_vai);
+    [['#e0607a', -112, -176, -.18], ['#2f9e8f', -88, -186, .06], ['#5fb8d8', -64, -174, .22]].forEach(([m, x, y, r]) => { g.save(); g.translate(x, y); g.rotate(r); duong(g, 'M-13 0h26v64h-26z', m, 5); g.restore(); });
+    duong(g, 'M-132 -142Q-132 -156 -118 -156L-58 -156Q-44 -156 -44 -142L-48 -66Q-50 -52 -64 -52L-112 -52Q-126 -52 -128 -66Z', c.tui_vai, 7);
+    duong(g, 'M-132 -142L-44 -142L-48 -108L-128 -108Z', 'rgba(255,246,220,.35)', 5);
+    duong(g, 'M-88 -96l7 15l16 2l-12 11l3 16l-14 -8l-14 8l3 -16l-12 -11l16 -2Z', '#ffd93b', 4);
+    g.restore(); }
 };
 // Rồng con: thân uốn sóng, cánh, sừng, đuôi, vuốt — không ép tay chân người. Gốc ở mặt đất, cao ~470.
 function veRong(g, c, p) {
