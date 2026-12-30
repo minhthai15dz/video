@@ -1,0 +1,90 @@
+TÊN: Chiếc Thuyền Giấy Mỗi Sáng Trên Kênh
+NHẠC: nhe_nhang
+VAI: Thảo = cô gái bán hoa sen ven kênh; Bình = thanh niên vớt rác trên kênh; Bà Năm = bà cụ sống cuối kênh; Mận = bé gái sống đầu kênh
+# Kỳ ảo nhẹ + đời thường ven kênh (khác phim 25 thanh mai quán chè, phim 26 AI gương kiểu tóc, phim 27 đời thường bình nước xóm trọ, phim 28 trinh thám cuốn sách thư viện, phim 29 kỳ ảo đèn lồng giấy, phim 30 kinh dị hư cấu máy giặt số 4, phim 31 thi cử/học đường hộp bút chì màu, phim 32 AI nhẹ thang máy nhớ tầng: mỗi sáng đúng sáu giờ một chiếc thuyền giấy trôi trên kênh và luôn dừng ở bậc đá nhà bà Năm cuối kênh, trên thuyền là lời nhắn viết bút chì của bé Mận đầu kênh từ ngày cầu nhỏ qua kênh bị rào sửa; manh mối chữ bút chì không nhòe trên giấy vở ô ly ướt + hạt sen khô + giờ cố định sáu giờ + cành liễu thấp trên mặt nước gieo trước, một sáng thuyền không tới vì mắc dưới cành liễu gãy sau mưa, kết cầu mở, hai bà cháu gặp nhau và cùng thả chiếc thuyền cuối, không ai xấu). Nhân vật gốc hư cấu, câu chuyện hư cấu hoàn toàn. Dọc 9:16, nhạc nhe_nhang.
+
+CẢNH: bờ kênh buổi sáng thuyền giấy sáu giờ
+CÓ: Thảo (ngơ); Bình (nghiêm)
+KỂ: Sáu giờ sáng, Thảo bày giỏ hoa sen bên bờ kênh thì một chiếc thuyền giấy trắng trôi tới, dừng đúng bậc đá trước nhà bà Năm cuối kênh, trên thuyền là dòng chữ bút chì BÀ ƠI không hề nhòe dù giấy đã ướt, xa xa cầu nhỏ qua kênh vẫn bị rào chắn vì đang sửa.
+CẦM: Thảo | giỏ hoa sen | SEN HỒNG
+Thảo (ngơ): Anh Bình ơi, thuyền giấy này lại trôi tới nữa rồi.
+Bình (nghiêm): Sáng nào cũng đúng sáu giờ, anh vớt rác trên kênh nên biết.
+Thảo (ngơ): Giấy ướt sũng mà chữ BÀ ƠI vẫn rõ nguyên, lạ thật.
+Bình (nghiêm): Chữ viết bằng bút chì thì gặp nước cũng không nhòe đâu.
+Thảo (nghiêm): Nhưng thuyền trôi cả đoạn kênh dài, sao không mắc rác?
+Bình (ngơ): Anh cũng không hiểu, nó cứ lách qua từng đám rác mà đi.
+Thảo (ngơ): Rồi dừng đúng bậc đá nhà bà Năm, không trôi qua bao giờ.
+Bình (nghiêm): Từ ngày cầu nhỏ bị rào sửa, thuyền mới xuất hiện mỗi sáng.
+Thảo (cười): Vậy là có người ở đầu kênh gửi lời nhắn cho bà Năm.
+Bình (cười): Em mang thuyền vào cho bà đi, bà đang chờ ngoài sân kìa.
+Thảo (cười): Để em xem hôm nay thuyền giấy mang theo điều gì nhé.
+CẤT: Thảo | giỏ hoa sen
+
+CẢNH: sân nhà bà Năm ven kênh hạt sen điểm mười
+CÓ: Thảo (cười); Bà Năm (cười)
+KỂ: Bà Năm mở chiếc thuyền giấy trên bậc đá, bên trong là một hạt sen khô và lời nhắn viết bút chì: hôm nay con được điểm mười, bà nhớ ăn sáng.
+CẦM: Bà Năm | thuyền giấy | BÀ ƠI
+Bà Năm (cười): Lại hạt sen khô này, đúng là thuyền của bé Mận rồi.
+Thảo (ngơ): Mận là ai vậy bà, sao bé biết nhà bà ở cuối kênh?
+Bà Năm (cười): Mận là cháu ngoại của bà, nhà nó ở tận đầu kênh kia.
+Thảo (nghiêm): Đầu kênh cách đây cả cây số, bé gửi thuyền mỗi sáng à bà?
+Bà Năm (lo): Từ ngày cầu nhỏ rào sửa, nó không đạp xe qua thăm bà được.
+Thảo (ngơ): Mẹ bé đâu bà, sao không chở bé đi đường vòng qua thăm?
+Bà Năm (lo): Mẹ nó đi làm từ tờ mờ sáng, tối mịt mới về tới nhà.
+Thảo (cười): Nên bé gấp thuyền giấy, viết lời nhắn rồi thả xuống kênh.
+Bà Năm (cười): Hạt sen này bà cho nó mùa sen trước, nó gửi lại từng hạt.
+Thảo (ngơ): Thuyền trôi xa vậy mà chưa lần nào bị chìm hay mắc rác.
+Bà Năm (cười): Bà chỉ biết sáu giờ ra bậc đá là thuyền đã chờ sẵn rồi.
+CẤT: Bà Năm | thuyền giấy
+
+CẢNH: đầu kênh trước nhà bé Mận gấp thuyền giấy
+CÓ: Thảo (cười); Bình (nghiêm); Mận (cười)
+KỂ: Sáng hôm sau Thảo và Bình tới đầu kênh, bé Mận đang gấp thuyền từ trang giấy vở ô ly cũ, viết lời nhắn bằng bút chì rồi đặt một hạt sen khô vào giữa thuyền.
+CẦM: Mận | thuyền giấy | BÀ ƠI
+Mận (cười): Chị Thảo ơi, thuyền của em có tới nhà bà ngoại không chị?
+Thảo (cười): Tới đúng bậc đá luôn, bà còn khoe hạt sen với điểm mười nữa.
+Mận (nghiêm): Em thả thuyền lúc sáu giờ, trước khi đạp xe đi học.
+Bình (ngơ): Anh vớt rác đoạn giữa kênh mỗi sáng mà chưa từng chạm vào thuyền.
+Mận (lo): Em sợ thuyền mắc rác lắm, mà lần nào bà cũng nhận được.
+Thảo (cười): Giấy vở ô ly, bút chì, hạt sen, đúng y như chiếc thuyền hôm qua.
+Mận (cười): Hạt sen bà cho em mùa trước, em gửi lại để bà nhớ em.
+Bình (nghiêm): Nhưng đoạn kênh dưới cành liễu thấp, rác hay dồn về đó lắm.
+Mận (lo): Mẹ em nói mai cầu nhỏ mở lại, em được qua thăm bà rồi.
+Thảo (nghiêm): Tối nay đài báo mưa lớn, cành liễu yếu kia dễ gãy lắm.
+Mận (cười): Vậy em viết thêm vào thuyền là bà đừng lo, mai con qua.
+CẤT: Mận | thuyền giấy
+
+CẢNH: bờ kênh dưới cành liễu gãy thuyền mắc
+CÓ: Thảo (lo); Bình (nghiêm); Bà Năm (lo)
+KỂ: Sáng hôm sau mưa đã tạnh nhưng sáu giờ thuyền giấy không tới, bà Năm chống gậy ra bậc đá chờ mãi, Thảo và Bình đi dọc bờ kênh tìm thì thấy thuyền mắc dưới cành liễu vừa gãy chắn ngang mặt nước.
+CẦM: Bình | vợt lưới | VỢT RÁC
+Bà Năm (lo): Sáu giờ qua lâu rồi, sao thuyền của Mận chưa tới hả cháu?
+Thảo (lo): Bà cứ ngồi đây, cháu với anh Bình đi dọc kênh tìm ngay.
+Bình (nghiêm): Kia rồi, thuyền mắc dưới cành liễu gãy sau trận mưa đêm qua.
+Thảo (nghiêm): Cành gãy chắn ngang dòng nước, thuyền không lách qua được nữa.
+Bình (nghiêm): Để anh dùng vợt lưới khều nhẹ, giấy ướt rồi, phải thật khéo.
+Bà Năm (lo): Cháu khều từ từ thôi, đừng làm rách lời nhắn của Mận.
+Thảo (cười): Thuyền ra rồi bà ơi, chữ bút chì vẫn rõ, không nhòe chút nào.
+Bà Năm (cười): Đọc cho bà nghe xem hôm nay Mận nhắn điều gì vậy cháu.
+Thảo (cười): Mận viết: bà đừng lo, mai cầu mở, con mang hoa sen qua.
+Bình (cười): May là nó viết trước, chứ không bà lại lo cả buổi sáng.
+Bà Năm (cười): Vậy mai bà ra đầu cầu chờ, mang theo chè hạt sen cho nó.
+CẤT: Bình | vợt lưới
+
+CẢNH: cầu nhỏ qua kênh buổi sáng đã mở
+CÓ: Thảo (cười); Bà Năm (cười); Mận (cười)
+KỂ: Sáng hôm sau cầu nhỏ mở lại, bé Mận đạp xe qua cầu mang theo bó hoa sen hồng, bà Năm chờ sẵn ở đầu cầu với chén chè hạt sen, Thảo đứng bên bậc đá ven kênh.
+CẦM: Mận | giỏ hoa sen | SEN HỒNG
+Mận (cười): Bà ngoại ơi, con qua cầu được rồi, con mang hoa sen cho bà nè.
+Bà Năm (cười): Mận của bà đây rồi, bà chờ con ở đầu cầu từ sớm.
+Thảo (cười): Hôm nay không cần thuyền giấy nữa, hai bà cháu gặp nhau rồi.
+Mận (cười): Nhưng con vẫn gấp một chiếc thuyền cuối, thả cùng bà nhé.
+Bà Năm (cười): Ừ, thả thuyền cảm ơn con kênh đã đưa lời nhắn của con.
+Mận (nghiêm): Con viết vào thuyền là bà khỏe, con được điểm mười nữa.
+Thảo (cười): Thuyền trôi xuôi dòng rồi, lần này không cần dừng ở bậc đá.
+Bà Năm (cười): Từ mai con đạp xe qua, bà nấu chè hạt sen chờ con.
+Mận (cười): Con sẽ mang hoa sen, bà đừng ra bậc đá chờ thuyền nữa nhé.
+Thảo (cười): Quê bạn có con kênh hay chiếc cầu nhỏ nào đầy kỷ niệm không?
+Bà Năm (cười): Nhớ đăng ký kênh để xem câu chuyện ấm áp tiếp theo nhé!
+CẤT: Mận | giỏ hoa sen
+KẾT: Thuyền giấy đưa lời nhắn qua kênh | Cầu mở, hai bà cháu gặp nhau
