@@ -1,0 +1,106 @@
+TÊN: Bình Nước Lọc Chung Của Xóm Trọ
+NHẠC: nhe_nhang
+VAI: Mai = sinh viên năm cuối ôn thi; Tuấn = thanh niên đi làm ở phòng đối diện; Bác Bảy = bác bảo vệ ca đêm xóm trọ
+# Đời thường/xóm trọ ấm (khác phim 19 máy may, phim 20 drone giao thuốc, phim 21 hai vali, phim 22 cây đa, phim 23 hộp cơm văn phòng, phim 24 piano phòng học khóa, phim 25 quán chè đậu đỏ, phim 26 gương cắt tóc AI: bình nước lọc chung hành lang xóm trọ luôn đầy vào sáng sớm dù không ai nhận đã châm nước, manh mối chồng ly giấy mới + dấu dép ướt từ cầu thang + sổ trực ca đêm để quên gieo trước, lời giải bác bảo vệ ca đêm lặng lẽ châm nước và để ly giấy cho sinh viên ôn thi khuya). Nhân vật gốc hư cấu, câu chuyện hư cấu hoàn toàn. Dọc 9:16, nhạc nhe_nhang. Cảnh 2, 3, 4, 5 tách khối dựng theo trạng thái tờ phân công/bình nước/sổ trực/hộp bánh để đồ không tự xuất hiện hay biến mất, vẫn là 5 cảnh truyện.
+
+CẢNH: hành lang xóm trọ bình nước đầy sáng sớm
+CÓ: Mai (ngơ); Tuấn (cười)
+KỂ: Sáu giờ sáng, Mai ra hành lang lấy nước thì bình nước lọc chung đã đầy tới miệng, dù tối qua chỉ còn một ngụm.
+Mai (ngơ): Ủa, tối qua bình gần cạn mà, ai châm nước lúc nào vậy?
+KỂ: Bên cạnh bình nước, một chồng ly giấy xếp ngay ngắn, trên sàn còn dấu dép ướt đi từ cầu thang tới.
+CẦM: Mai | ly giấy | LY GIẤY
+Tuấn (cười): Anh ra lấy nước từ năm giờ, bình đã đầy sẵn rồi đó Mai.
+Mai (ngơ): Vậy không phải anh châm hả, em còn tưởng anh dậy sớm.
+Tuấn (nghiêm): Anh mà dậy sớm vậy thì đã không trễ ca làm hôm qua.
+Mai (lo): Ly giấy này cũng mới, tuần trước đâu có ly nào ở đây.
+CẤT: Mai | ly giấy
+Tuấn (cười): Chắc ai uống nước khuya rồi để ly lại cho người sau.
+Mai (lo): Nhưng dấu dép ướt này đi từ cầu thang, không rẽ vào phòng nào hết.
+Tuấn (ngơ): Ý em là người châm nước không ở tầng mình hả?
+Mai (nghiêm): Em ôn thi tới hai giờ sáng, lúc đó bình chỉ còn một ngụm thôi.
+Tuấn (ngơ): Hai giờ sáng anh ngủ say, nghe tiếng dép ngoài hành lang cũng không tỉnh.
+KỂ: Hai người nhìn bình nước đầy, chồng ly giấy và dấu dép ướt, chẳng ai đoán ra người tốt bụng giấu mặt.
+
+CẢNH: hành lang xóm trọ buổi tối bình nước
+CÓ: Mai (nghiêm); Tuấn (cười)
+KỂ: Tối hôm đó, Mai dán tờ phân công châm nước lên tường cạnh bình, nhưng ô ca đêm vẫn trống trơn.
+CẦM: Mai | tờ phân công | PHÂN CÔNG
+Tuấn (cười): Phân công vậy rõ rồi, mỗi phòng châm nước một ngày.
+CẤT: Mai | tờ phân công
+
+CẢNH: hành lang xóm trọ tối tờ phân công ô ca đêm trống
+CÓ: Mai (nghiêm); Tuấn (cười)
+Mai (nghiêm): Còn người châm mấy hôm nay thì sao, mình chưa cảm ơn người ta.
+Tuấn (cười): Cảm ơn ai bây giờ, hỏi cả tầng không ai nhận hết.
+Mai (nghiêm): Hay là người ta ngại, làm việc tốt mà không muốn kể.
+Tuấn (lo): Anh chỉ sợ bình đầy là do ai đó châm nước chưa lọc kỹ.
+Mai (ngơ): Nước trong veo mà anh, uống cũng không có mùi lạ.
+CẦM: Mai | ly giấy | LY GIẤY
+KỂ: Mai rót một ly nước, uống thử một ngụm, vị mát sạch như nước lọc mọi ngày.
+Tuấn (nghiêm): Vậy nước sạch, ly giấy cũng sạch, người này kỹ tính lắm.
+CẤT: Mai | ly giấy
+Mai (cười): Kỹ như người hay kiểm tra hành lang ban đêm vậy đó.
+Tuấn (ngơ): Kiểm tra hành lang ban đêm thì chỉ có bác bảo vệ ca đêm.
+Mai (cười): Bác Bảy trực ở cổng, ít khi lên tầng mình lắm anh.
+KỂ: Mai nhìn ô ca đêm trống trên tờ phân công, trong lòng bắt đầu để ý tiếng dép khuya ngoài hành lang.
+
+CẢNH: hành lang xóm trọ đêm khuya bình lưng
+CÓ: Mai (lo); Tuấn (ngơ)
+KỂ: Đêm đó Mai ôn thi trong phòng, gần hai giờ sáng lại khát nước, bình ngoài hành lang chỉ còn lưng bình.
+Mai (lo): Mai thi rồi, uống ngụm nước rồi ôn thêm một chương nữa thôi.
+KỂ: Vừa mở cửa, Mai nghe tiếng dép chậm chậm và tiếng can nước đặt nhẹ xuống sàn hành lang.
+Mai (ngơ): Ai ngoài hành lang giờ này vậy, sao nghe tiếng nước róc rách?
+
+CẢNH: hành lang xóm trọ đêm khuya bình đầy sổ trực
+CÓ: Mai (ngơ); Tuấn (ngơ)
+KỂ: Mai bước ra thì hành lang vắng tanh, chỉ còn dấu dép ướt từ bình nước đi về phía cầu thang.
+Mai (ngơ): Bình lại đầy rồi, ly giấy cũng xếp thêm một chồng mới.
+KỂ: Trên kệ cạnh bình nước có một cuốn sổ bìa xanh để quên, Mai cầm lên xem trang đang mở.
+CẦM: Mai | sổ trực ca đêm | TRỰC CA ĐÊM
+Mai (nghiêm): Sổ trực ca đêm, một giờ bốn mươi lăm kiểm tra hành lang.
+Mai (cười): Dòng dưới ghi châm nước, để ly giấy cho sinh viên ôn thi.
+KỂ: Mai nhìn dấu dép ướt còn mới, cuối cùng cũng hiểu ai đã lặng lẽ làm việc này.
+Mai (cười): Bác Bảy ơi, bác châm nước cho tụi con mấy hôm nay rồi.
+Tuấn (ngơ): Mai, hai giờ sáng em nói chuyện với ai ngoài đó vậy?
+Mai (cười): Với người tốt bụng giấu mặt, mai anh sẽ biết, giờ ngủ tiếp đi anh.
+CẤT: Mai | sổ trực ca đêm
+
+CẢNH: bàn bảo vệ cổng xóm trọ buổi sáng sớm
+CÓ: Mai (cười); Tuấn (cười); Bác Bảy (ngơ)
+KỂ: Sáng sớm hôm sau, Mai và Tuấn mang cuốn sổ trực xuống bàn bảo vệ ở cổng xóm trọ.
+CẦM: Mai | sổ trực ca đêm | TRỰC CA ĐÊM
+Mai (cười): Bác Bảy ơi, sổ trực của bác để quên trên kệ nước tầng con nè.
+Bác Bảy (ngơ): Ủa, bác để quên trên đó hồi khuya thật hả con?
+CẤT: Mai | sổ trực ca đêm
+
+CẢNH: bàn bảo vệ cổng xóm trọ sổ trực trên bàn
+CÓ: Mai (cười); Tuấn (cười); Bác Bảy (cười)
+Tuấn (cười): Bác châm nước rồi để ly giấy, sao không nói cho tụi con cảm ơn?
+Bác Bảy (cười): Bác trực đêm đi kiểm tra hành lang, tiện tay châm luôn cho tụi con.
+Mai (cười): Bác còn ghi trong sổ là để ly giấy cho sinh viên ôn thi nữa.
+Bác Bảy (nghiêm): Mấy đứa ôn thi khuya khát nước, xuống cổng mua nước thì xa.
+Tuấn (ngơ): Ly giấy bác mua bằng tiền túi của bác luôn hả bác?
+Bác Bảy (cười): Mấy chục cái ly có bao nhiêu đâu, bác mua ở tiệm tạp hóa đầu hẻm.
+Mai (lo): Bác lớn tuổi rồi, xách can nước lên tầng mỗi đêm mệt lắm.
+Bác Bảy (cười): Bác xách can nhỏ thôi, đi chậm, coi như tập thể dục ban đêm.
+Tuấn (nghiêm): Từ nay tụi con luân phiên châm nước ban ngày, bác chỉ kiểm tra thôi.
+Mai (cười): Tối nay con để bánh và trà ở bàn bảo vệ, bác trực đêm ăn cho đỡ buồn ngủ nhé.
+
+CẢNH: hành lang xóm trọ tối cuối tuần phân công luân phiên
+CÓ: Mai (cười); Tuấn (cười); Bác Bảy (cười)
+KỂ: Tối cuối tuần, hành lang xóm trọ sáng đèn, bình nước đầy, chồng ly giấy xếp ngay ngắn cạnh tờ phân công.
+Tuấn (cười): Tuần này phòng anh châm nước, tên anh ghi rõ trên tờ phân công rồi.
+Mai (cười): Em thi xong rồi, tối nay không ai phải ôn thi tới hai giờ sáng nữa.
+Bác Bảy (cười): Thi xong thì ngủ sớm đi con, thức khuya hoài không tốt đâu.
+Mai (cười): Hộp bánh và gói trà này tụi con gửi bác, cảm ơn bác mấy đêm châm nước.
+CẦM: Mai | hộp bánh | CẢM ƠN BÁC BẢY
+KỂ: Mai đặt hộp bánh và gói trà lên bàn nhỏ cạnh bình nước, tay chạm đúng hộp bánh rồi mới buông.
+CẤT: Mai | hộp bánh
+
+CẢNH: hành lang xóm trọ tối cuối tuần hộp bánh gói trà
+CÓ: Mai (cười); Tuấn (cười); Bác Bảy (cười)
+Bác Bảy (cười): Bác nhận tấm lòng, nhưng từ nay bình nước là việc chung của cả xóm nhé.
+Tuấn (cười): Nhất trí bác ơi, xóm trọ nhỏ mà thương nhau vậy là vui rồi.
+Mai (cười): Xóm trọ của bạn có ai lặng lẽ làm việc tốt như bác Bảy không, kể tụi mình nghe nhé!
+Tuấn (cười): Nhớ đăng ký kênh để xem câu chuyện ấm áp tiếp theo của xóm trọ nhé!
+KẾT: Bình nước đầy mỗi sáng | Là việc chung của cả xóm
