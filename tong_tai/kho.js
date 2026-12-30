@@ -172,6 +172,13 @@ const KHO = [
     ['thanh_nien_di_lam_xa', 'Thanh niên đi làm xa mới về', { ao: '#2f6f8f', quan: '#33414f', toc: 'nam', mau: '#2a2320', do: 'hoodie', balo: '#e07b39', giay: '#f4f4f0' }, 'cuoi'],
     ['ba_ban_che', 'Bà bán chè đầu ngõ', { nu: 1, da: '#fbe9d6', ao: '#8c4f6b', quan: '#3a3340', toc: 'bui', mau: '#c9c2b8', do: 'tapde', td: '#fff3d6', giay: '#7a4a2a' }, 'cuoi'],
   ]],
+  ['KHOA HỌC VIỄN TƯỞNG · TIỆM CẮT TÓC GƯƠNG THÔNG MINH', [
+    ['co_gai_sap_phong_van', 'Cô gái trẻ sắp phỏng vấn xin việc', { nu: 1, ao: '#2f6fbf', quan: '#26365a', toc: 'duoi', mau: '#211a18', do: 'nut', khuyen: '#ffd24a', giay: '#f4f4f0' }, 'cuoi'],
+    ['co_gai_toc_ngang_vai', 'Cô gái trẻ tóc ngang vai', { nu: 1, ao: '#2f6fbf', quan: '#26365a', toc: 'bob', mau: '#211a18', do: 'nut', khuyen: '#ffd24a', giay: '#f4f4f0' }, 'cuoi'],
+    ['co_gai_toc_ngang_vai_kep_hoa', 'Cô gái trẻ tóc ngang vai kẹp hoa cúc', { nu: 1, ao: '#2f6fbf', quan: '#26365a', toc: 'bob', mau: '#211a18', do: 'nut', khuyen: '#ffd24a', kep_hoa: 1, giay: '#f4f4f0' }, 'cuoi'],
+    ['tho_cat_toc_tre', 'Thợ cắt tóc trẻ chủ tiệm nhỏ', { ao: '#2f9e8f', quan: '#33414f', toc: 'roi', mau: '#2a2320', do: 'tapde', td: '#26365a', giay: '#2b2b2b' }, 'cuoi'],
+    ['me_cua_vy', 'Mẹ của Vy', { nu: 1, da: '#fbe9d6', ao: '#c65b6b', quan: '#3a3340', toc: 'bui', mau: '#8a7f74', do: 'hoa', giay: '#7a4a2a' }, 'cuoi'],
+  ]],
   ['CỔ TRANG · XUYÊN KHÔNG', [
     ['hoang_de', 'Hoàng đế', { ao: '#e8b42e', vay: '#e8b42e', vien: '#a8201e', toc: 'vua', do: 'bao', theu: '#a8201e', ria: '#1d1816', rau2: 1 }, 'lanh'],
     ['hoang_hau', 'Hoàng hậu', { nu: 1, son: '#b3162a', ao: '#b01f2e', vay: '#b01f2e', vien: '#e8b42e', toc: 'phuong', do: 'bao', theu: '#e8b42e' }, 'vua'],
@@ -220,6 +227,7 @@ tocTruoc = function (g, k, c = {}) {
   if (k === 'mu') { duong(g, 'M-124 -20C-124 -60 -112 -78 -100 -84L100 -84C112 -78 124 -60 124 -20L108 -70L-108 -70Z', '#2a2320', 5); duong(g, 'M-122 -74Q-128 -160 0 -166Q128 -160 122 -74Z', '#26365a', 7); duong(g, 'M-116 -78Q20 -104 150 -62Q90 -50 -116 -62Z', '#17203a', 6); elip(g, 8, -124, 17, 17, '#ffcf33', 5); }
   if (k === 'anten') { duong(g, 'M-128 -30C-140 -110 -80 -150 0 -150C80 -150 140 -110 128 -30C118 -70 96 -104 40 -112L0 -102L-40 -112C-96 -104 -118 -70 -128 -30Z', '#aebccb', 7); duong(g, 'M0 -148L0 -208', 0, 10, '#5a6b7d'); elip(g, 0, -220, 17, 17, '#ffcf33', 6); [-1, 1].forEach(s => duong(g, `M${s * 126} -52h${s * 26}v64h${-s * 26}z`, '#8fa3b8', 7)); }
   if (c.muyta) { duong(g, 'M-66 -116L-54 -170Q0 -184 54 -170L66 -116Q0 -134 -66 -116Z', '#fff', 6); g.fillStyle = '#d3222f'; g.fillRect(-6, -164, 12, 34); g.fillRect(-17, -153, 34, 12); }
+  if (c.kep_hoa) { for (let i = 0; i < 10; i++) { const a = i * Math.PI / 5; elip(g, 112 + Math.cos(a) * 26, -64 + Math.sin(a) * 26, 17, 12, '#ffffff', 4, a); } elip(g, 112, -64, 17, 17, '#ffd93b', 5); }
   if (c.voan) { duong(g, 'M-72 -120Q0 -158 72 -120L58 -150L34 -138L0 -168L-34 -138L-58 -150Z', '#eef3f8', 5); [-34, 0, 34].forEach(x => elip(g, x, -138, 5, 5, '#8fd0f5', 2)); }
 };
 mat = function (g, e, m, c, t) {
