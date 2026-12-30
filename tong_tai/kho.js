@@ -217,6 +217,12 @@ const KHO = [
     ['ba_cu_cuoi_kenh', 'Bà cụ sống cuối kênh', { nu: 1, da: '#fbe9d6', ao: '#7a4a6b', vay: '#4a3a5e', toc: 'bui', mau: '#d8d3cb', do: 'hoa', kinh: 1, gay: 1, giay: '#5a4632' }, 'cuoi'],
     ['be_gai_dau_kenh', 'Bé gái sống đầu kênh', { nu: 1, be: .72, ao: '#7ec8e3', vay: '#f2c14e', toc: 'haibim', mau: '#2b2226', do: 'dam', xoe: 1, balo: '#2f8f7a', giay: '#c0392b' }, 'cuoi'],
   ]],
+  ['ĐỜI THƯỜNG · TIỆM SỬA XE CHỢ SÁNG', [
+    ['co_tho_sua_xe_tre_dau_hem', 'Cô thợ sửa xe trẻ ở tiệm đầu hẻm', { nu: 1, ao: '#2f7a8c', quan: '#33414f', toc: 'duoi', mau: '#2b2226', do: 'tapde', td: '#5a4632', giay: '#2b2b2b' }, 'cuoi'],
+    ['anh_giao_hang_cho_sang', 'Anh giao hàng hay ghé tiệm bơm xe', { ao: '#e07b39', quan: '#3a3f4a', toc: 'mu', mau: '#2f62b0', do: 'nut', bung: 1.05, giay: '#17171c' }, 'cuoi'],
+    ['chu_tiem_sua_xe_dau_hem', 'Chủ tiệm sửa xe đầu hẻm', { da: '#f6dfc6', ao: '#5a6b4a', quan: '#3a3340', toc: 'hoi', mau: '#a9a59d', do: 'nut', ria: '#a9a59d', bung: 1.12, giay: '#5a4632' }, 'cuoi'],
+    ['nguoi_ban_xoi_bap_dau_cho', 'Người bán xôi bắp đầu chợ', { nu: 1, ao: '#c65b3a', quan: '#4a3a5e', toc: 'bui', mau: '#3b2a24', do: 'tapde', td: '#fff3d6', giay: '#7a4a2a' }, 'cuoi'],
+  ]],
   ['CỔ TRANG · XUYÊN KHÔNG', [
     ['hoang_de', 'Hoàng đế', { ao: '#e8b42e', vay: '#e8b42e', vien: '#a8201e', toc: 'vua', do: 'bao', theu: '#a8201e', ria: '#1d1816', rau2: 1 }, 'lanh'],
     ['hoang_hau', 'Hoàng hậu', { nu: 1, son: '#b3162a', ao: '#b01f2e', vay: '#b01f2e', vien: '#e8b42e', toc: 'phuong', do: 'bao', theu: '#e8b42e' }, 'vua'],
