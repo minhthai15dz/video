@@ -1,0 +1,103 @@
+TÊN: Quy Tắc Máy Giặt Số 4 Sau Nửa Đêm
+NHẠC: tram_lang
+VAI: Hiếu = sinh viên chung cư giặt đồ rạng sáng; Ông Đức = bảo vệ chung cư ca đêm; Chị Hòa = chủ phòng giặt tự phục vụ 24 giờ
+# Kinh dị/SCP hư cấu kiểu quy tắc lạ nơi công cộng ban đêm (khác phim 14 hồ sơ lạ số 7 tiếng gõ sau tường, phim 24 piano phòng học khóa, phim 27 bình nước lọc, phim 28 cuốn sách thư viện, phim 29 đèn lồng giấy: phòng giặt tự phục vụ 24 giờ dưới tầng hầm chung cư, máy giặt số 4 tự chạy lúc 1 giờ 17 sáng với một chiếc tất đỏ duy nhất quay trong lồng, tờ quy tắc dán tường dặn đừng mở cửa, bấm tạm dừng chờ đúng ba phút; lời giải hợp lý ấm áp là máy hẹn giờ vệ sinh lồng bằng nước nóng, tất đỏ của bé căn 1208 mắc sau gioăng cao su bị nước cuốn ra rồi hút vào khe, kết sửa biển quy tắc rõ ràng và trả tất cho bé). Hư cấu rõ ràng, không ma quỷ thật, không ai bị thương, nước nóng chỉ được nhắc để cảnh báo an toàn, không ai thò tay vào máy khi máy đang chạy, chỉ kẹp dài chạm khe gioăng khi máy đã dừng hẳn. Nhân vật gốc hư cấu, câu chuyện hư cấu hoàn toàn. Dọc 9:16, nhạc tram_lang. Cảnh 4 tách hai khối dựng chờ xả nước nóng và mở máy gắp tất để trạng thái máy rõ ràng, vẫn là 5 cảnh truyện.
+
+CẢNH: phòng giặt tầng hầm máy bốn tự quay tất đỏ
+CÓ: Hiếu (lo)
+Hiếu (lo): Sao máy số bốn tự quay, mà trong lồng chỉ có một chiếc tất đỏ?
+KỂ: Một giờ mười bảy phút sáng, Hiếu ôm giỏ đồ xuống phòng giặt tự phục vụ hai mươi bốn giờ dưới tầng hầm chung cư.
+CẦM: Hiếu | giỏ đồ giặt | ĐỒ GIẶT
+Hiếu (ngơ): Mình chưa bỏ đồ vào, cũng chưa quẹt thẻ giặt mà.
+KỂ: Trên tường cạnh máy số bốn dán tờ giấy ép nhựa: Sau mười hai giờ đêm, thấy máy bốn tự chạy thì đừng mở cửa.
+Hiếu (lo): Điều hai: bấm tạm dừng, chờ đúng ba phút rồi mới gọi bảo vệ.
+KỂ: Điều ba ghi đậm hơn: Đừng thò tay vào lồng giặt khi nước còn nóng.
+Hiếu (nghiêm): Tất đỏ quay vòng vòng thế này, ai dám mở chứ.
+KỂ: Hiếu đặt giỏ đồ xuống ghế dài, lấy điện thoại quay lại màn hình máy đang đếm ngược mười bốn phút.
+CẤT: Hiếu | giỏ đồ giặt
+CẦM: Hiếu | điện thoại | 01:17
+Hiếu (lo): Chẳng lẽ có người cố tình hẹn giờ trêu mình?
+KỂ: Đúng lúc ấy, chuông báo hết chu trình vang lên, nhưng lồng máy vẫn quay nhanh hơn.
+Hiếu (lo): Chuông báo xong rồi mà máy vẫn quay là sao?
+KỂ: Sau lưng Hiếu, cửa phòng giặt khẽ mở, tiếng chùm chìa khóa của bảo vệ vang lên.
+
+CẢNH: phòng giặt tầng hầm sổ trực ba đêm máy tự chạy
+CÓ: Ông Đức (nghiêm); Hiếu (ngơ)
+Ông Đức (nghiêm): Cậu Hiếu, bỏ tay khỏi nút mở cửa máy số bốn ngay.
+Hiếu (ngơ): Chú Đức, cháu chưa mở, cháu chỉ định bấm tạm dừng thôi.
+KỂ: Ông Đức đặt cuốn sổ trực lên bàn gấp đồ, mở đúng trang ghi ba đêm gần nhất.
+CẦM: Ông Đức | sổ trực | SỔ TRỰC
+Ông Đức (lo): Ba đêm rồi, cứ một giờ mười bảy là máy bốn tự chạy.
+Hiếu (lo): Trong máy chỉ có chiếc tất đỏ, sáng ra chú có thấy nó không?
+Ông Đức (nghiêm): Sáng nào chú mở máy cũng trống trơn, không một chiếc tất.
+KỂ: Hiếu đưa điện thoại cho ông Đức xem đoạn quay, hơi nước trên cửa kính làm chiếc tất lúc rõ lúc mờ.
+Hiếu (ngơ): Camera phòng giặt có quay được ai bỏ tất vào không chú?
+Ông Đức (lo): Camera chỉ thấy phòng trống, rồi máy tự sáng đèn.
+Hiếu (nghiêm): Vậy cháu đăng đoạn này lên mạng hỏi mọi người nhé.
+Ông Đức (nghiêm): Đừng đăng vội, tin ma quỷ đồn ra là cả chung cư mất ngủ.
+KỂ: Ông Đức chỉ vào dòng chữ nhỏ dưới tờ quy tắc: Máy đang vệ sinh lồng, nước nóng, chờ ba phút.
+Hiếu (ngơ): Vệ sinh lồng giặt thì sao lại có chiếc tất đỏ quay bên trong?
+
+CẢNH: phòng giặt tầng hầm tủ kỹ thuật hẹn giờ vệ sinh lồng
+CÓ: Chị Hòa (nghiêm); Hiếu (lo); Ông Đức (ngơ)
+KỂ: Ông Đức gọi điện, mười phút sau chị Hòa, chủ phòng giặt, mang hộp dụng cụ và chìa khóa tủ kỹ thuật tới.
+CẤT: Hiếu | điện thoại
+CẦM: Chị Hòa | hộp dụng cụ | DỤNG CỤ
+CẦM: Chị Hòa | chìa khóa
+Chị Hòa (nghiêm): Hai chú cháu tránh xa cửa máy một chút, để chị xem màn hình hẹn giờ.
+Hiếu (lo): Chị Hòa, máy bốn hẹn giờ tự chạy thật hả chị?
+Chị Hòa (nghiêm): Máy bốn cài vệ sinh lồng lúc một giờ mười bảy, mỗi đêm mười lăm phút.
+KỂ: Chị Hòa mở tủ kỹ thuật cạnh máy, chỉ vào bảng hẹn giờ có đèn xanh đang sáng.
+CẤT: Chị Hòa | hộp dụng cụ
+CẤT: Chị Hòa | chìa khóa
+Ông Đức (ngơ): Vậy sao ba đêm nay mới thấy chiếc tất đỏ?
+Chị Hòa (lo): Chiều qua có mẹ bé ở căn mười hai lẻ tám giặt đồ, bé làm mất một chiếc tất đỏ.
+Hiếu (ngơ): Tất bị kẹt trong máy từ chiều, sao sáng chú Đức mở không thấy?
+Chị Hòa (nghiêm): Có thể tất mắc sau gioăng cao su, nước cuốn ra khi máy quay rồi lại hút vào khe.
+KỂ: Chị Hòa đeo găng tay cách nhiệt, đặt chiếc kẹp dài và khăn khô lên bàn gấp đồ.
+Hiếu (lo): Thế tờ quy tắc đáng sợ trên tường là ai dán vậy chị?
+Chị Hòa (lo): Chị dán vội tuần trước, viết ngắn quá nên nghe như chuyện ma.
+
+CẢNH: phòng giặt tầng hầm chờ xả nước nóng ba phút
+CÓ: Chị Hòa (nghiêm); Hiếu (nghiêm); Ông Đức (lo)
+KỂ: Chị Hòa bấm tạm dừng, màn hình máy số bốn hiện ba phút chờ xả nước nóng.
+Hiếu (nghiêm): Ba phút này chính là điều hai trong tờ quy tắc phải không chị?
+Chị Hòa (nghiêm): Đúng rồi, mở sớm nước nóng trào ra là bỏng tay ngay.
+Ông Đức (lo): Chú cứ tưởng chờ ba phút là chờ nó đi khỏi.
+Chị Hòa (cười): Không có ai đi đâu cả chú, chỉ có nước nóng cần xả hết thôi.
+KỂ: Ba người đứng cách máy một thân người, nhìn đồng hồ đếm ngược về không, lồng giặt chậm dần rồi dừng hẳn.
+
+CẢNH: phòng giặt tầng hầm mở máy gắp tất khe gioăng
+CÓ: Chị Hòa (nghiêm); Hiếu (ngơ); Ông Đức (lo)
+Hiếu (ngơ): Máy dừng rồi, chiếc tất đỏ biến mất sau lớp bọt rồi chị.
+Chị Hòa (nghiêm): Giữ đèn pin giúp chị, chị kiểm tra khe gioăng cao su trước.
+KỂ: Hiếu cầm đèn pin điện thoại soi vào mép cửa, chị Hòa dùng kẹp dài gắp nhẹ trong khe gioăng.
+CẦM: Hiếu | điện thoại | ĐÈN PIN
+CẦM: Chị Hòa | kẹp dài | KẸP DÀI
+Chị Hòa (cười): Đây rồi, chiếc tất đỏ mắc cứng sau gioăng, còn kẹp theo một mẩu giấy giặt.
+CẦM: Chị Hòa | chiếc tất đỏ | CĂN 1208
+Ông Đức (ngơ): Mẩu giấy ghi căn mười hai lẻ tám, đúng nhà bé mất tất rồi.
+Hiếu (cười): Vậy máy không tự sinh ra tất, nó chỉ giấu tất kỹ quá thôi.
+KỂ: Chị Hòa bỏ chiếc tất vào túi giặt lưới, ông Đức ghi vào sổ trực để sáng mai trả lại cho mẹ bé.
+CẤT: Chị Hòa | chiếc tất đỏ
+CẤT: Chị Hòa | kẹp dài
+CẤT: Hiếu | điện thoại
+
+CẢNH: phòng giặt tầng hầm sáng đèn biển quy tắc mới
+CÓ: Chị Hòa (cười); Hiếu (cười); Ông Đức (cười)
+KỂ: Chị Hòa tháo tờ quy tắc cũ, dán biển mới chữ to rõ ràng cạnh máy số bốn.
+Chị Hòa (cười): Biển mới ghi rõ máy vệ sinh lồng, nước nóng, đừng mở cửa.
+Hiếu (cười): Thêm dòng tất lạc tìm thấy ở sổ trực nữa chị nhé.
+Ông Đức (cười): Từ mai chú hết phải canh máy giặt như canh cổng rồi.
+KỂ: Hiếu quẹt thẻ, bỏ giỏ đồ của mình vào máy số ba, chiếc máy bên cạnh bắt đầu quay êm.
+CẦM: Hiếu | giỏ đồ giặt | ĐỒ GIẶT
+CẤT: Hiếu | giỏ đồ giặt
+Hiếu (nghiêm): Cháu xóa đoạn quay định đăng, không đồn chuyện ma nữa.
+CẦM: Hiếu | điện thoại | XÓA VIDEO
+Chị Hòa (cười): Quay thì được, nhưng phải quay cả lời giải thích này nữa.
+Ông Đức (nghiêm): Quy tắc lạ mà không giải thích rõ thì ai cũng sợ.
+Hiếu (cười): Hóa ra điều đáng sợ nhất là một tờ giấy viết thiếu chữ.
+Chị Hòa (cười): Sáng mai chị giặt sạch chiếc tất rồi trả cho bé.
+Hiếu (cười): Bạn từng gặp quy tắc lạ nào ở nơi công cộng ban đêm chưa, kể mình nghe và đăng ký kênh chờ câu chuyện tiếp theo nhé!
+KỂ: Phòng giặt sáng đèn, máy số ba quay êm, còn máy số bốn yên lặng chờ đêm vệ sinh tiếp theo.
+KẾT: Điều đáng sợ nhất | Là một tờ giấy viết thiếu chữ
