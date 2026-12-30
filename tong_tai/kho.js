@@ -205,6 +205,12 @@ const KHO = [
     ['ban_truc_nhat', 'Bạn trực nhật đổi ca', { nu: 1, ao: '#ffffff', vay: '#3a4a3a', toc: 'bob', mau: '#3b2a24', do: 'nut', balo: '#e0607a', giay: '#17171c' }, 'cuoi'],
     ['giao_vien_chu_nhiem', 'Giáo viên chủ nhiệm', { nu: 1, ao: '#175c5a', vay: '#134a48', toc: 'bui', mau: '#2b2226', do: 'nut', kinh: 1, giay: '#17171c' }, 'cuoi'],
   ]],
+  ['CHUNG CƯ · THANG MÁY NHẬN DIỆN', [
+    ['ong_cu_tang_bay', 'Ông cụ ở tầng bảy', { da: '#f6dfc6', ao: '#7a5a3c', quan: '#3f352c', toc: 'hoi', mau: '#d8d3cb', do: 'nut', rau: 1, kinh: 1, giay: '#5a4632' }, 'cuoi'],
+    ['cu_dan_tre_chung_cu_sang', 'Cư dân trẻ chung cư sáng', { nu: 1, ao: '#2f8f7a', quan: '#26365a', toc: 'duoi', mau: '#2a2320', do: 'nut', balo: '#e07b39', giay: '#f4f4f0' }, 'cuoi'],
+    ['bao_ve_chung_cu_ca_sang', 'Bảo vệ chung cư ca sáng', { ao: '#2f5a8c', quan: '#26365a', toc: 'mu', mau: '#2a2320', do: 'nut', bung: 1.08, giay: '#17171c' }, 'cuoi'],
+    ['ba_gia_vien_duong_lao', 'Bạn già viện dưỡng lão', { nu: 1, da: '#f6dfc6', ao: '#8c4f8f', vay: '#5a3a5e', toc: 'bui', mau: '#d8d3cb', do: 'hoa', kinh: 1, giay: '#5a4632' }, 'cuoi'],
+  ]],
   ['CỔ TRANG · XUYÊN KHÔNG', [
     ['hoang_de', 'Hoàng đế', { ao: '#e8b42e', vay: '#e8b42e', vien: '#a8201e', toc: 'vua', do: 'bao', theu: '#a8201e', ria: '#1d1816', rau2: 1 }, 'lanh'],
     ['hoang_hau', 'Hoàng hậu', { nu: 1, son: '#b3162a', ao: '#b01f2e', vay: '#b01f2e', vien: '#e8b42e', toc: 'phuong', do: 'bao', theu: '#e8b42e' }, 'vua'],
