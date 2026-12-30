@@ -179,6 +179,11 @@ const KHO = [
     ['tho_cat_toc_tre', 'Thợ cắt tóc trẻ chủ tiệm nhỏ', { ao: '#2f9e8f', quan: '#33414f', toc: 'roi', mau: '#2a2320', do: 'tapde', td: '#26365a', giay: '#2b2b2b' }, 'cuoi'],
     ['me_cua_vy', 'Mẹ của Vy', { nu: 1, da: '#fbe9d6', ao: '#c65b6b', quan: '#3a3340', toc: 'bui', mau: '#8a7f74', do: 'hoa', giay: '#7a4a2a' }, 'cuoi'],
   ]],
+  ['ĐỜI THƯỜNG · XÓM TRỌ BÌNH NƯỚC', [
+    ['sinh_vien_nam_cuoi_on_thi', 'Sinh viên năm cuối ôn thi', { nu: 1, ao: '#d95f7e', quan: '#33414f', toc: 'duoi', mau: '#2b2226', do: 'nut', kinh: 1, giay: '#f4f4f0' }, 'cuoi'],
+    ['thanh_nien_phong_doi_dien', 'Thanh niên đi làm ở phòng đối diện', { ao: '#2f7a5c', quan: '#3a3f4a', toc: 'cua', mau: '#2a2320', do: 'nut', giay: '#2b2b2b' }, 'cuoi'],
+    ['bac_bao_ve_ca_dem_xom_tro', 'Bác bảo vệ ca đêm xóm trọ', { da: '#f6dfc6', ao: '#2f5a8c', quan: '#26365a', toc: 'mu', mau: '#8d8780', do: 'nut', ria: '#8d8780', bung: 1.05, giay: '#17171c' }, 'cuoi'],
+  ]],
   ['CỔ TRANG · XUYÊN KHÔNG', [
     ['hoang_de', 'Hoàng đế', { ao: '#e8b42e', vay: '#e8b42e', vien: '#a8201e', toc: 'vua', do: 'bao', theu: '#a8201e', ria: '#1d1816', rau2: 1 }, 'lanh'],
     ['hoang_hau', 'Hoàng hậu', { nu: 1, son: '#b3162a', ao: '#b01f2e', vay: '#b01f2e', vien: '#e8b42e', toc: 'phuong', do: 'bao', theu: '#e8b42e' }, 'vua'],
