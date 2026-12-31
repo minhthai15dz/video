@@ -229,6 +229,11 @@ const KHO = [
     ['chu_lo_banh_mi', 'Chủ lò bánh mì đầu phố', { da: '#f6dfc6', ao: '#8a6a3a', quan: '#4a3a2a', toc: 'hoi', mau: '#c9c2b8', do: 'tapde', td: '#fff3d6', ria: '#c9c2b8', bung: 1.12, giay: '#5a4632' }, 'cuoi'],
     ['rong_nho_giu_lua', 'Rồng nhỏ giữ lửa trong ống khói', { da: '#ffb27a', ao: '#e07b39', quan: '#e07b39', toc: 'sung_rong', do: 'nut', rong: 1, be: .75, giay: '#e07b39' }, 'cuoi'],
   ]],
+  ['KHOA HỌC VIỄN TƯỞNG · TRẠM THU TÍN HIỆU', [
+    ['ky_thuat_vien_tram_thu', 'Kỹ thuật viên trẻ ở trạm thu tín hiệu trên đồi', { ao: '#2b4a7a', quan: '#2a2f3a', toc: 'nam', mau: '#1c1c22', do: 'hoodie', kinh: 1, giay: '#17171c' }, 'cuoi'],
+    ['nha_thien_van_tre', 'Nhà thiên văn trẻ phụ trách lịch vệ tinh', { nu: 1, ao: '#6b4a8f', quan: '#33414f', toc: 'duoi', mau: '#241a2e', do: 'nut', kinh: 1, giay: '#3a2a4a' }, 'cuoi'],
+    ['truong_tram_thu_tin_hieu', 'Trưởng trạm thu tín hiệu từng phóng vệ tinh Mắt Sao', { da: '#f6dfc6', ao: '#4a5a4a', quan: '#3a3a32', toc: 'hoi', mau: '#c9c2b8', do: 'vest', ria: '#c9c2b8', kinh: 1, bung: 1.08, giay: '#2e2a24' }, 'cuoi'],
+  ]],
   ['CỔ TRANG · XUYÊN KHÔNG', [
     ['hoang_de', 'Hoàng đế', { ao: '#e8b42e', vay: '#e8b42e', vien: '#a8201e', toc: 'vua', do: 'bao', theu: '#a8201e', ria: '#1d1816', rau2: 1 }, 'lanh'],
     ['hoang_hau', 'Hoàng hậu', { nu: 1, son: '#b3162a', ao: '#b01f2e', vay: '#b01f2e', vien: '#e8b42e', toc: 'phuong', do: 'bao', theu: '#e8b42e' }, 'vua'],
