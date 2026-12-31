@@ -234,6 +234,11 @@ const KHO = [
     ['nha_thien_van_tre', 'Nhà thiên văn trẻ phụ trách lịch vệ tinh', { nu: 1, ao: '#6b4a8f', quan: '#33414f', toc: 'duoi', mau: '#241a2e', do: 'nut', kinh: 1, giay: '#3a2a4a' }, 'cuoi'],
     ['truong_tram_thu_tin_hieu', 'Trưởng trạm thu tín hiệu từng phóng vệ tinh Mắt Sao', { da: '#f6dfc6', ao: '#4a5a4a', quan: '#3a3a32', toc: 'hoi', mau: '#c9c2b8', do: 'vest', ria: '#c9c2b8', kinh: 1, bung: 1.08, giay: '#2e2a24' }, 'cuoi'],
   ]],
+  ['THANH MAI TRÚC MÃ · BẾN PHÀ QUÊ', [
+    ['co_gai_ban_nha_cu_ba_ngoai', 'Cô gái về quê bán căn nhà cũ của bà ngoại', { nu: 1, ao: '#d46a4a', quan: '#3a4a5c', toc: 'duoi', mau: '#2e2118', do: 'nut', giay: '#5a3d1e' }, 'cuoi'],
+    ['ban_thuo_nho_lai_pha', 'Bạn thuở nhỏ lái phà ở bến quê', { ao: '#2f7a5a', quan: '#4a4232', toc: 'mu', mau: '#8a6a3a', do: 'nut', bung: 1.04, giay: '#3a2c1e' }, 'cuoi'],
+    ['hang_xom_gia_nha_cu', 'Hàng xóm già cạnh nhà cũ của bà ngoại', { da: '#f6dfc6', ao: '#7a5a3a', quan: '#3a3a32', toc: 'hoi', mau: '#c9c2b8', do: 'vest', ria: '#c9c2b8', bung: 1.08, giay: '#2e2a24' }, 'cuoi'],
+  ]],
   ['CỔ TRANG · XUYÊN KHÔNG', [
     ['hoang_de', 'Hoàng đế', { ao: '#e8b42e', vay: '#e8b42e', vien: '#a8201e', toc: 'vua', do: 'bao', theu: '#a8201e', ria: '#1d1816', rau2: 1 }, 'lanh'],
     ['hoang_hau', 'Hoàng hậu', { nu: 1, son: '#b3162a', ao: '#b01f2e', vay: '#b01f2e', vien: '#e8b42e', toc: 'phuong', do: 'bao', theu: '#e8b42e' }, 'vua'],
