@@ -1,0 +1,94 @@
+TÊN: Tín Hiệu Ba Nhịp Lúc 21 Giờ 07 Từ Vệ Tinh Tưởng Đã Ngừng
+NHẠC: tram_lang
+VAI: Vũ = kỹ thuật viên trẻ ở trạm thu tín hiệu trên đồi; Hằng = nhà thiên văn trẻ phụ trách lịch vệ tinh; Ông Kiên = trưởng trạm thu tín hiệu từng phóng vệ tinh Mắt Sao
+
+CẢNH: phòng thu tín hiệu ban đêm ba nhịp 21 giờ 07 vệ tinh mắt sao
+CÓ: Vũ (ngơ); Hằng (nghiêm)
+KỂ: Ba đêm liền, đúng 21 giờ 07 phút, trạm thu tín hiệu trên đồi lại bắt được ba nhịp tín hiệu đều nhau từ vệ tinh Mắt Sao, chiếc vệ tinh mà cả trạm tưởng đã ngừng hoạt động từ mười năm trước.
+CẦM: Vũ | máy thu tín hiệu | TÍN HIỆU
+Vũ (ngơ): Hằng ơi, lại ba nhịp nữa, đúng 21 giờ 07 như hai đêm trước.
+Hằng (nghiêm): Ba nhịp đều nhau thế này không phải nhiễu sóng đâu Vũ.
+Vũ (ngơ): Máy ghi nguồn phát là vệ tinh Mắt Sao, mà nó ngừng lâu rồi mà.
+Hằng (nghiêm): Lịch vệ tinh của mình cũng ghi Mắt Sao đã ngừng mười năm trước.
+Vũ (lo): Hay máy thu của trạm mình hỏng, tự ghi tín hiệu ma vậy Hằng?
+Hằng (ngơ): Máy hỏng thì nhịp phải loạn, đằng này ba nhịp cách nhau y hệt.
+Vũ (nghiêm): Đúng 21 giờ 07 ba đêm liền, như có ai hẹn giờ gửi vậy.
+Hằng (ngơ): Vệ tinh còn pin yếu thì chỉ gửi được khi bay qua trạm mình thôi.
+Vũ (lo): Nếu nó còn sống thật, sao mười năm nay trạm không nghe thấy gì?
+Hằng (nghiêm): Có khi ăng-ten của trạm mình lệch hướng từ lâu rồi cũng nên.
+Vũ (nghiêm): Mai mình vào kho lưu trữ, hỏi ông Kiên chuyện vệ tinh này.
+
+CẤT: Vũ | máy thu tín hiệu
+
+CẢNH: kho lưu trữ trạm thu tín hiệu sổ nhật ký hai mươi năm hộp thư thời gian
+CÓ: Vũ (nghiêm); Ông Kiên (nghiêm)
+KỂ: Ông Kiên nghe chuyện ba nhịp tín hiệu lúc 21 giờ 07 thì lặng người, mở tủ kho lấy cuốn sổ nhật ký trạm từ hai mươi năm trước, ngày vệ tinh Mắt Sao được phóng lên quỹ đạo.
+CẦM: Ông Kiên | sổ nhật ký trạm | NHẬT KÝ
+Ông Kiên (nghiêm): Ba nhịp đều nhau lúc 21 giờ 07, ông nghe quen lắm cháu.
+Vũ (ngơ): Quen là sao hả ông, vệ tinh Mắt Sao còn hoạt động thật ạ?
+Ông Kiên (nghiêm): Hai mươi năm trước ông cùng đội phóng nó, mang theo hộp thư thời gian.
+Vũ (ngơ): Hộp thư thời gian là gì vậy ông, sao cháu chưa nghe bao giờ?
+Ông Kiên (cười): Học sinh năm đó gửi lời nhắn, hẹn khi vệ tinh yếu pin sẽ gửi về.
+Vũ (ngơ): Vậy ba nhịp là nó đang gọi trạm mình nhận gói dữ liệu ạ?
+Ông Kiên (nghiêm): Đúng vậy, pin yếu nên mỗi vòng qua trạm nó chỉ gửi được bảy phút.
+Vũ (lo): Bảy phút ngắn vậy, sao mười năm nay trạm mình không bắt được?
+Ông Kiên (nghiêm): Ăng-ten trạm lệch hai độ về phía đông từ trận bão năm đó cháu.
+Vũ (nghiêm): Cháu và Hằng sẽ chỉnh lại ăng-ten đúng hướng trong sổ nhật ký.
+Ông Kiên (lo): Nhanh lên cháu, đêm mai bão mặt trời tới là mất tín hiệu luôn.
+
+CẤT: Ông Kiên | sổ nhật ký trạm
+
+CẢNH: sân ăng-ten trên đồi la bàn lệch hai độ chỉnh đĩa ăng-ten
+CÓ: Vũ (nghiêm); Hằng (nghiêm)
+KỂ: Chiều hôm sau, Vũ và Hằng lên sân ăng-ten trên đồi, cầm la bàn đo góc đối chiếu sổ nhật ký trạm, chỉnh đĩa ăng-ten lệch hai độ về phía đông trở lại hướng cũ hai mươi năm trước.
+CẦM: Hằng | la bàn đo góc | LA BÀN
+Hằng (nghiêm): La bàn chỉ ăng-ten đang lệch đúng hai độ về phía đông Vũ.
+Vũ (nghiêm): Khớp với sổ nhật ký của ông Kiên ghi sau trận bão năm đó.
+Hằng (ngơ): Hai độ nghe nhỏ vậy mà mười năm nay mình hụt hết tín hiệu.
+Vũ (nghiêm): Vệ tinh pin yếu, lệch một chút là ba nhịp chìm trong nhiễu ngay.
+Hằng (nghiêm): Mình quay đĩa ăng-ten về hướng cũ, khóa chặt ốc này lại nhé.
+Vũ (ngơ): Máy thu dưới phòng bắt đầu kêu rõ hơn rồi kìa Hằng ơi.
+Hằng (cười): Ba nhịp rõ dần rồi, đúng là Mắt Sao còn đang gọi mình.
+Vũ (lo): Nhưng đêm nay bão mặt trời tới, mình chỉ có bảy phút thôi.
+Hằng (nghiêm): Bảy phút đủ tải gói dữ liệu nếu tín hiệu giữ nguyên thế này.
+Vũ (nghiêm): Mình chuẩn bị hộp pin dự phòng, phòng máy thu mất điện giữa chừng.
+Hằng (cười): Tối nay 21 giờ 07, cả trạm mình cùng nghe Mắt Sao nói.
+
+CẤT: Hằng | la bàn đo góc
+
+CẢNH: phòng thu tín hiệu đêm bão mặt trời bảy phút tải dữ liệu
+CÓ: Vũ (lo); Hằng (nghiêm); Ông Kiên (nghiêm)
+KỂ: Đêm đó đúng 21 giờ 07, ba nhịp tín hiệu vang lên rõ nhất trong mười năm, ngoài trời bão mặt trời làm đèn trạm chớp tắt, còn vệ tinh Mắt Sao chỉ còn bảy phút pin để gửi trọn gói dữ liệu cuối cùng.
+CẦM: Vũ | hộp pin dự phòng | PIN DỰ PHÒNG
+Vũ (lo): Ba nhịp rõ rồi, gói dữ liệu đang tải về máy thu kìa Hằng.
+Hằng (nghiêm): Bão mặt trời làm đèn chớp tắt, cậu giữ hộp pin dự phòng sẵn nhé.
+Ông Kiên (nghiêm): Bảy phút thôi các cháu, đừng để máy thu ngắt giữa chừng.
+Vũ (ngơ): Dữ liệu đầu tiên là một bức ảnh, ảnh Trái Đất chụp từ Mắt Sao.
+Hằng (cười): Ảnh rõ quá, mây trắng xoáy trên biển xanh, đẹp như tranh vậy.
+Ông Kiên (ngơ): Trong gói còn lời nhắn của học sinh hai mươi năm trước nữa kìa.
+Vũ (ngơ): Lời nhắn đầu tiên ghi: chào Trái Đất của hai mươi năm sau.
+Hằng (cười): Các bạn nhỏ năm đó giờ chắc đã lớn, có người làm ở trạm mình.
+Ông Kiên (cười): Ông cũng có một lời nhắn trong đó, hồi ông còn trẻ măng.
+Vũ (cười): Tải trọn gói rồi ông ơi, vừa kịp trước khi bão làm mất sóng.
+Hằng (nghiêm): Mắt Sao gửi xong lời chào, giờ nó được nghỉ thật rồi Vũ.
+
+CẤT: Vũ | hộp pin dự phòng
+
+CẢNH: sân trạm thu tín hiệu sáng hôm sau ảnh trái đất treo sân trạm
+CÓ: Vũ (cười); Hằng (cười); Ông Kiên (cười)
+KỂ: Sáng hôm sau, bức ảnh Trái Đất từ vệ tinh Mắt Sao được in lớn treo ở sân trạm thu tín hiệu, bên cạnh là những lời nhắn của học sinh hai mươi năm trước gửi cho tương lai.
+CẦM: Hằng | ảnh Trái Đất | TRÁI ĐẤT
+Hằng (cười): Ảnh Trái Đất từ Mắt Sao treo ở đây, ai tới trạm cũng thấy.
+Vũ (cười): Ba nhịp tín hiệu mười năm bị hụt, cuối cùng cũng có lời đáp.
+Ông Kiên (cười): Hộp thư thời gian của học sinh năm đó đã về tới nhà rồi.
+Hằng (nghiêm): Từ nay trạm mình kiểm tra hướng ăng-ten mỗi tháng một lần.
+Vũ (nghiêm): Lệch hai độ thôi mà suýt mất cả lời chào từ hai mươi năm trước.
+Ông Kiên (nghiêm): Quy tắc của trạm: nghe kỹ tín hiệu lạ, đừng vội cho là nhiễu.
+Hằng (cười): Cuối tuần này mình mở cửa trạm cho học sinh tới xem ảnh nhé.
+Vũ (cười): Biết đâu các em lại gửi một hộp thư thời gian mới lên trời.
+Ông Kiên (cười): Mắt Sao nghỉ rồi, nhưng lời chào của nó còn ở lại với trạm.
+Hằng (cười): Bạn có muốn gửi một lời nhắn cho chính mình hai mươi năm sau không?
+Vũ (cười): Nhớ đăng ký kênh để nghe câu chuyện không gian tiếp theo nhé!
+
+CẤT: Hằng | ảnh Trái Đất
+KẾT: Ba nhịp lúc 21 giờ 07 từ vệ tinh tưởng đã ngừng | Ảnh Trái Đất treo sân trạm, lời chào hai mươi năm đã về
